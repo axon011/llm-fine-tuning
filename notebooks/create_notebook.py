@@ -239,7 +239,8 @@ nb["cells"] = [
     code(CELL_5_EVAL),
 ]
 
-out_path = "C:/Users/Aravind/Desktop/workspace/GIT/llm-fine-tuning/notebooks/jd_extractor_colab.ipynb"
+import os
+out_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "jd_extractor_colab.ipynb")
 with open(out_path, "w") as f:
     json.dump(nb, f, indent=2)
 print(f"Notebook created at {out_path}")
