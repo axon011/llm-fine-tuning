@@ -39,7 +39,6 @@ def parse_args():
     p.add_argument("--max_seq_len", type=int, default=1024)
     p.add_argument("--lora_r", type=int, default=16)
     p.add_argument("--lora_alpha", type=int, default=32)
-    p.add_argument("--wandb_project", default="jd-extractor")
     return p.parse_args()
 
 
