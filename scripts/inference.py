@@ -34,7 +34,7 @@ def load_model(base_model: str, adapter: str):
     return model.eval(), AutoTokenizer.from_pretrained(base_model)
 
 
-def extract(model, tokenizer, jd_text: str, max_new_tokens: int = 640) -> str:
+def extract(model, tokenizer, jd_text: str, max_new_tokens: int = 1280) -> str:
     text = tokenizer.apply_chat_template(
         build_messages(jd_text), tokenize=False, add_generation_prompt=True)
     enc = tokenizer(text, return_tensors="pt").to(model.device)
