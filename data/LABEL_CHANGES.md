@@ -22,8 +22,7 @@ What was wrong, by kind (each example checked against the ad text and the old la
 - **Wrong work model:** `knowunity` was hybrid, the ad says 5 days/week on-site. `bending-spoons`,
   `code-compass`, `paiqo`, `sunhat` and `integritynext` were plain `remote` where the ad offers an
   office or a choice (now `flexible`).
-- **Wrong location:** `punku-ai` was Heilbronn, the ad says Cottbus; `omnora` was Frankfurt, the ad says
-  Cottbus; `ionos` and `netconomy` listed a second city that is not in the ad.
+- **Wrong location:** `punku-ai` and `omnora` named a city that the ad does not give (the ad names a different one); `ionos` and `netconomy` listed a second city that is not in the ad.
 - **Wrong language:** `code-compass`, `omnora` and `punku-ai` carry a `Language:` line saying the
   original posting was German and were labelled `English`; `semorai` was empty (the ad is English).
 - **Not a value:** `jamie` had its title slogan ("top 5% salary band in Europe") as `salary`; `sokra` had an
