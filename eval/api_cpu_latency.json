@@ -1,0 +1,47 @@
+{
+  "cpu_count": 16,
+  "runs": [
+    {
+      "id": "brex-000-software-engineer-ii-data-enablement-platform",
+      "status": 200,
+      "seconds": 53.7,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "databricks-015-ai-engineer-fde-forward-deployed-engineer",
+      "status": 200,
+      "seconds": 26.0,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "lyft-047-software-engineer-intern-frontend-summer-2027",
+      "status": 200,
+      "seconds": 17.4,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "ramp-079-software-engineer-frontend-growth",
+      "status": 200,
+      "seconds": 35.3,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "stripe-087-software-engineer-vulnerability-management",
+      "status": 200,
+      "seconds": 19.2,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "writer-132-support-engineer-uk",
+      "status": 200,
+      "seconds": 25.2,
+      "attempts": 1,
+      "title_match": false
+    }
+  ]
+}

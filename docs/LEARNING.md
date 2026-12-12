@@ -147,3 +147,20 @@ How to read it:
   gives an interval for the difference. If that interval contains 0, you cannot call a winner.
 - It covers only "which ads happened to be in the test set". It does not cover wrong labels, a different
   training seed, other kinds of ads, or other model sizes.
+
+## 9. Serving it: the API, the retry and the fake model
+
+`api/main.py::create_app` builds the web app. `POST /extract` calls `api/service.py::extract`, which
+asks the model for text, checks it with `validate` (parse the JSON, then the pydantic model
+`api/schemas.py::Extraction`), and if the check fails asks once more and then gives up with a 422 that
+carries the raw text. The retry uses sampling (`api/hf_extractor.py::HFExtractor.generate`, `retry=True`)
+because greedy decoding would return the same bad text again.
+
+The model sits behind the `Extractor` protocol in `api/service.py`. That is the trick that lets
+`tests/test_api.py` test every path with `FakeExtractor`, which returns queued strings, so the tests need
+no GPU and no download. When you change how output is validated, change the fake's strings first and watch
+the test fail.
+
+Two more files to read: `.github/workflows/ci.yml` (what runs on every push, with no torch installed) and
+`scripts/publish_adapter.py` (`build_model_card` shows how every number in the card comes from a result file;
+`--dry-run` shows the upload without doing it).

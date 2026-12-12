@@ -1,6 +1,6 @@
 # Exercises
 
-Seven small tasks, easiest first. Each says what to do and what you should see. Numbers you
+Eight small tasks, easiest first. Each says what to do and what you should see. Numbers you
 produce yourself will differ a little from the ones in the README (GPU kernels are not bit-for-bit
 identical across machines); the *direction* and rough size should match. Always run
 `python -m pytest -q` before and after a change.
@@ -68,3 +68,12 @@ Add `employment_type` (`full-time`, `part-time`, `contract`, `internship`, or `"
 Expected: `python data/check_labels.py` reports problems until every label file has the new key; after
 retraining, the new field has its own score with an interval. Compare it with
 `work_model`, which is the most similar kind of field.
+
+## 8. Reject output that is valid but useless (1 hour)
+
+Make `api/service.py::validate` raise when `required_skills` is empty and the ad text is longer than 1,500
+characters. Write the failing test first in `tests/test_api.py` with `FakeExtractor`: queue a valid
+output with `"required_skills": []`, a second one the same, and assert a 422. Then make it pass.
+Expected: `python -m pytest tests/test_api.py -q` fails before the change and passes after it, and the
+older tests still pass. Then ask yourself whether the rule is right: how many of the 50 test ads would it
+reject if the model were perfect (look at the gold labels in `data/processed/test.jsonl`)?

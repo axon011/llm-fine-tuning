@@ -230,22 +230,59 @@ Generation took about 11 minutes (zero-shot), 88 minutes (3-shot, because of the
 (fine-tuned) on the same GPU. `requirements.lock.txt` lists the exact versions of the packages that matter. To try the adapter on one
 ad: `python scripts/inference.py --file data/raw/<name>.txt`.
 
+## API
+
+```bash
+pip install -r requirements.txt -r requirements-api.txt
+JDX_ADAPTER_PATH=output/jd-extractor-qwen-0.5b-v3 uvicorn api.main:app --port 8000
+curl -s localhost:8000/health
+curl -s localhost:8000/extract -H "content-type: application/json" -d '{"text": "<paste an ad here>"}'
+```
+
+- `POST /extract` takes `{"text": ...}` (20 to 20,000 characters) and returns
+  `{"extraction": {nine fields}, "attempts": 1 or 2}`. The output is checked with pydantic (`api/schemas.py`):
+  all nine keys, strings and lists of the right type, `work_model` and `seniority` from their fixed lists.
+- If the first output is not valid, the model runs once more with sampling at temperature 0.3 (greedy would
+  repeat the same text). If that is invalid too, the API returns 422 with `reason` and `raw_output`. A 422
+  can also come from FastAPI itself when the request body is wrong; that one has no `raw_output`.
+- `GET /health` answers before the model is loaded. The model loads on the first `/extract` call.
+  Without `JDX_ADAPTER_PATH` that call returns 503.
+- The model is behind a small interface (`api/service.py::Extractor`), so `tests/test_api.py` runs the
+  schema, retry and 422 paths with a fake model. CI (`.github/workflows/ci.yml`) runs ruff and the tests on
+  a CPU runner without torch.
+- `Dockerfile` is a CPU image with the adapter mounted at run time. I could not build it here because the
+  Docker daemon was not running, so the image is untested. The same serving code was run on CPU outside
+  Docker instead: fp32 weights, no GPU, 16 CPU threads, 6 test ads one after another
+  (`eval/api_cpu_latency.json`, measured with the adapter from before the prompt change; same size, so
+  latency should not differ, but it was not re-run). The first request took 54 s including model load, the next five took 17 to
+  35 s each (mean 25 s), against 12.2 s per ad on the GPU in 4-bit. All 6 returned valid output on the first
+  attempt. Six requests is a small sample, not a benchmark. On CPU the base weights are fp32, not the 4-bit
+  weights the adapter was trained against; I did not measure what that does to accuracy.
+- Not built: authentication, rate limits, batching. The server handles one request at a time.
+
+## Publishing the adapter
+
+`python scripts/publish_adapter.py --repo-id <hf-username>/jd-extractor-qwen2-0.5b-lora --dry-run` prints what
+would be uploaded and writes the model card (`docs/MODEL_CARD.md`, built from `eval/results.json` and the
+training log). Without `--dry-run` it uploads, reading the token from `HF_TOKEN`. Nothing has been uploaded.
+
 ## Layout
 
 ```
 data/        raw ads and labels, fetch/label/check scripts, split files, labelling notes
 jdx/         schema, prompt, parsing, scoring, split (plain Python, tested without a GPU)
-scripts/     train.py, evaluate.py, inference.py, plot_loss.py, error_breakdown.py, make_results_table.py,
-             check_removed_companies.py
+api/         FastAPI app, pydantic schema, retry logic, the model wrapper
+scripts/     train.py, evaluate.py, inference.py, publish_adapter.py, plot_loss.py, error_breakdown.py,
+             make_results_table.py, check_removed_companies.py
 eval/        results.json, predictions, training log, error breakdown
-docs/        LEARNING.md (how it works), EXERCISES.md (7 tasks), loss_curve.png
+docs/        LEARNING.md (how it works), EXERCISES.md (8 tasks), MODEL_CARD.md, loss_curve.png
 tests/       scorers, parser, prompt, split, label checker, data checks, report stage
 ```
 
 ## Learn from it
 
 `docs/LEARNING.md` walks through the QLoRA settings, the chat template, greedy decoding, the scoring rules,
-the baselines and the bootstrap interval, each with a file and function to open. `docs/EXERCISES.md` has seven
+the baselines and the bootstrap interval, each with a file and function to open. `docs/EXERCISES.md` has eight
 small tasks with expected results.
 
 ## License
