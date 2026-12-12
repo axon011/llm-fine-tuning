@@ -1,0 +1,23 @@
+{
+  "title": "Software Engineer - Java Platform",
+  "company": "Snowflake",
+  "location": "Berlin",
+  "work_model": "",
+  "seniority": "",
+  "required_skills": [
+    "Java",
+    "JVM",
+    "data structures",
+    "algorithms",
+    "distributed systems",
+    "performance tuning"
+  ],
+  "nice_to_have": [
+    "multi-threading",
+    "concurrency",
+    "caching",
+    "Linux internals"
+  ],
+  "salary": "",
+  "language": "English"
+}
