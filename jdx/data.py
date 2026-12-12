@@ -18,22 +18,23 @@ MIN_TEST = 50
 
 
 def company_group(name: str) -> str:
-    """'Mistral AI' and 'mistral-ai' land in the same group; used to keep a company on one side."""
+    """'Acme AI' and 'acme-ai' land in the same group; used to keep a company on one side."""
     return re.sub(r"[^a-z0-9]+", "", name.lower())
 
 
 def load_examples(raw_dir: Path = RAW, sources_path: Path = SOURCES) -> list[dict]:
     """One row per ad: id, company_group, source, input (ad text), label (dict)."""
-    sources = json.loads(sources_path.read_text(encoding="utf-8")) if sources_path.exists() else {}
+    sources = json.loads(sources_path.read_text(encoding="utf-8"))
     rows = []
     for txt in sorted(raw_dir.glob("*.txt")):
         label = json.loads(txt.with_suffix(".json").read_text(encoding="utf-8"))
         assert list(label) == FIELDS or sorted(label) == sorted(FIELDS), txt.name
         src = sources.get(txt.stem)
+        assert src, f"{txt.stem}: every ad needs an entry (board, company, url, fetch date) in sources.json"
         rows.append({
             "id": txt.stem,
-            "company_group": company_group(src["company"] if src else label["company"]),
-            "source": src["board"] if src else "original",
+            "company_group": company_group(src["company"]),
+            "source": src["board"],
             "input": txt.read_text(encoding="utf-8").strip(),
             "label": label,
         })

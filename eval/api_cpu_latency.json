@@ -4,37 +4,44 @@
     {
       "id": "brex-000-software-engineer-ii-data-enablement-platform",
       "status": 200,
-      "seconds": 41.4,
+      "seconds": 53.7,
       "attempts": 1,
       "title_match": true
     },
     {
-      "id": "coinbase-010-senior-software-engineer-institutional-financing",
+      "id": "databricks-015-ai-engineer-fde-forward-deployed-engineer",
       "status": 200,
-      "seconds": 25.3,
+      "seconds": 26.0,
       "attempts": 1,
       "title_match": true
     },
     {
-      "id": "duolingo-034-ai-research-intern-phd",
+      "id": "lyft-047-software-engineer-intern-frontend-summer-2027",
       "status": 200,
-      "seconds": 26.1,
+      "seconds": 17.4,
       "attempts": 1,
       "title_match": true
     },
     {
-      "id": "mercura",
+      "id": "ramp-079-software-engineer-frontend-growth",
       "status": 200,
-      "seconds": 20.8,
+      "seconds": 35.3,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "stripe-087-software-engineer-vulnerability-management",
+      "status": 200,
+      "seconds": 19.2,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "writer-132-support-engineer-uk",
+      "status": 200,
+      "seconds": 25.2,
       "attempts": 1,
       "title_match": false
-    },
-    {
-      "id": "perplexity-077-member-of-technical-staff-ai-products-early-career-industry",
-      "status": 200,
-      "seconds": 23.2,
-      "attempts": 1,
-      "title_match": true
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "title": "Senior Android Engineer - KMP",
+  "company": "SumUp",
+  "location": "Berlin, Germany",
+  "work_model": "on-site",
+  "seniority": "senior",
+  "required_skills": [
+    "Android",
+    "Kotlin",
+    "Jetpack Compose",
+    "MVVM",
+    "MVI",
+    "reactive programming",
+    "Flow",
+    "Coroutines",
+    "Kotlin Multiplatform"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

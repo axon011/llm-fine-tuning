@@ -46,9 +46,6 @@ def test_split_changes_with_seed_but_never_shares_a_company():
 
 
 def test_same_company_spelled_differently_is_one_group():
-    # 'Mistral AI' appears in two original ads; they must not be separated.
-    rows = [r for r in load_examples() if r["company_group"] == "mistralai"]
-    assert len(rows) == 2
-    train, test = split_by_company(load_examples())
-    sides = {r["id"] in {t["id"] for t in test} for r in rows}
-    assert len(sides) == 1
+    from jdx.data import company_group
+
+    assert company_group("Acme AI") == company_group("acme-ai") == company_group("ACME  AI.")

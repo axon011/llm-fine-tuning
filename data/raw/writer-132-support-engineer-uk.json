@@ -1,0 +1,25 @@
+{
+  "title": "Support engineer (UK)",
+  "company": "Writer",
+  "location": "London, UK",
+  "work_model": "hybrid",
+  "seniority": "mid-level",
+  "required_skills": [
+    "technical support for an enterprise B2B SaaS organization",
+    "AWS",
+    "GCP",
+    "Python",
+    "SDKs",
+    "SSO/SCIM",
+    "Jira",
+    "Grafana",
+    "Datadog",
+    "RESTful API debugging"
+  ],
+  "nice_to_have": [
+    "GenAI",
+    "LLMs"
+  ],
+  "salary": "",
+  "language": "English"
+}
