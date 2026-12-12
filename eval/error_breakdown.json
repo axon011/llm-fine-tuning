@@ -1,0 +1,28 @@
+{
+  "n": 50,
+  "work_model": {
+    "gold_non_empty": 32,
+    "said_empty": 27,
+    "gold_empty": 18,
+    "gold_empty_pred_non_empty": 0,
+    "right": 4,
+    "said_other_value": 1
+  },
+  "seniority_confusion": {
+    "gold=entry-level pred=entry-level": 7,
+    "gold=entry-level pred=senior": 2,
+    "gold=mid-level pred=entry-level": 2,
+    "gold=mid-level pred=mid-level": 8,
+    "gold=mid-level pred=senior": 7,
+    "gold=none pred=entry-level": 3,
+    "gold=none pred=senior": 1,
+    "gold=senior pred=entry-level": 5,
+    "gold=senior pred=mid-level": 1,
+    "gold=senior pred=senior": 14
+  },
+  "location": {
+    "wrong": 16,
+    "company_name_copied_into_location": 2,
+    "work_model_word_inside_location": 6
+  }
+}

@@ -73,3 +73,19 @@ def test_few_shot_messages_build_from_training_rows():
     assert [m["role"] for m in msgs] == ["system"] + ["user", "assistant"] * 3 + ["user"]
     assert json.loads(msgs[2]["content"]) == GOLD
     assert msgs[-1]["content"] == "the new ad"
+
+
+def test_error_breakdown_counts_empty_work_model_and_company_in_location():
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    from error_breakdown import breakdown
+
+    gold = dict(GOLD, work_model="hybrid")
+    test = [{"id": "a", "output": json.dumps(gold)}, {"id": "b", "output": json.dumps(gold)}]
+    bad_a = dict(gold, work_model="", location="Acme")  # missed work_model, copied company into location
+    bad_b = dict(gold, location="Hybrid - Berlin")  # work-model word inside location
+    out = breakdown(test, {"a": json.dumps(bad_a), "b": json.dumps(bad_b)})
+    assert out["work_model"]["said_empty"] == 1 and out["work_model"]["right"] == 1
+    assert out["location"]["company_name_copied_into_location"] == 1
+    assert out["location"]["work_model_word_inside_location"] == 1
