@@ -1,870 +1,855 @@
 {
-  "json_valid": 10,
-  "json_invalid": 0,
-  "field_scores": [
-    {
-      "title": 0.0,
-      "company": 1.0,
-      "location": 0.0,
-      "work_model": 0.0,
-      "seniority": 1.0,
-      "salary": 0.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.5,
-        "recall": 0.3333333333333333,
-        "f1": 0.4
+  "test_file": "data/processed/test.jsonl",
+  "n_test": 50,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 640,
+    "seed": 1212
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "interval": "percentile 95%",
+    "unit": "test ad"
+  },
+  "scoring_note": "strict = normalized exact match for text fields, set F1 for lists; output that is not a JSON object scores 0 on every field. Predictions are parsed leniently (first '{' to last '}'); strict_json counts only outputs that were a clean JSON object.",
+  "systems": {
+    "base_zero": {
+      "n": 50,
+      "validity": {
+        "strict_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "lenient_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "mean": 0.02,
+          "ci95": [
+            0.0,
+            0.06
+          ]
+        }
       },
-      "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    },
-    {
-      "title": 0.0,
-      "company": 1.0,
-      "location": 1.0,
-      "work_model": 1.0,
-      "seniority": 0.0,
-      "salary": 0.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.125,
-        "recall": 0.16666666666666666,
-        "f1": 0.14285714285714288
-      },
-      "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    },
-    {
-      "title": 1.0,
-      "company": 0.5,
-      "location": 1.0,
-      "work_model": 1.0,
-      "seniority": 1.0,
-      "salary": 0.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.5,
-        "recall": 0.42857142857142855,
-        "f1": 0.4615384615384615
-      },
-      "nice_to_have": {
-        "precision": 0.5,
-        "recall": 0.25,
-        "f1": 0.3333333333333333
-      }
-    },
-    {
-      "title": 1.0,
-      "company": 1.0,
-      "location": 0.0,
-      "work_model": 0.0,
-      "seniority": 1.0,
-      "salary": 1.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.25,
-        "recall": 0.25,
-        "f1": 0.25
-      },
-      "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    },
-    {
-      "title": 1.0,
-      "company": 1.0,
-      "location": 1.0,
-      "work_model": 0.0,
-      "seniority": 0.0,
-      "salary": 0.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.25,
-        "recall": 0.2,
-        "f1": 0.22222222222222224
-      },
-      "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    },
-    {
-      "title": 1.0,
-      "company": 1.0,
-      "location": 1.0,
-      "work_model": 0.0,
-      "seniority": 0.0,
-      "salary": 0.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    },
-    {
-      "title": 1.0,
-      "company": 1.0,
-      "location": 1.0,
-      "work_model": 0.5,
-      "seniority": 1.0,
-      "salary": 0.0,
-      "language": 0.0,
-      "required_skills": {
-        "precision": 0.6666666666666666,
-        "recall": 0.6666666666666666,
-        "f1": 0.6666666666666666
-      },
-      "nice_to_have": {
-        "precision": 0.8,
-        "recall": 1.0,
-        "f1": 0.888888888888889
-      }
-    },
-    {
-      "title": 1.0,
-      "company": 1.0,
-      "location": 0.0,
-      "work_model": 0.5,
-      "seniority": 1.0,
-      "salary": 0.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.3333333333333333,
-        "recall": 0.14285714285714285,
-        "f1": 0.2
-      },
-      "nice_to_have": {
-        "precision": 0.6666666666666666,
-        "recall": 0.6666666666666666,
-        "f1": 0.6666666666666666
-      }
-    },
-    {
-      "title": 0.5,
-      "company": 1.0,
-      "location": 1.0,
-      "work_model": 1.0,
-      "seniority": 0.0,
-      "salary": 0.0,
-      "language": 0.5,
-      "required_skills": {
-        "precision": 0.75,
-        "recall": 0.5,
-        "f1": 0.6
-      },
-      "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    },
-    {
-      "title": 0.5,
-      "company": 1.0,
-      "location": 1.0,
-      "work_model": 0.5,
-      "seniority": 0.0,
-      "salary": 0.0,
-      "language": 1.0,
-      "required_skills": {
-        "precision": 0.6666666666666666,
-        "recall": 0.3333333333333333,
-        "f1": 0.4444444444444444
-      },
-      "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    }
-  ],
-  "examples": [
-    {
-      "input_preview": "AI SWE\nPUNKU.AI\nCottbus, Germany\nFull-time\nEntry-level (Berufseinstieg)\n\nAbout the Company:\nPUNKU.AI",
-      "expected": {
-        "title": "AI SWE",
-        "company": "PUNKU.AI",
-        "location": "Heilbronn, Germany",
-        "work_model": "on-site",
-        "seniority": "entry-level",
-        "required_skills": [
-          "Python",
-          "AI agents",
-          "LLMs"
-        ],
-        "nice_to_have": [],
-        "salary": "",
-        "language": "English"
-      },
-      "raw_output": "{\n  \"title\": \"AI Agent Platform Developer\",\n  \"company\": \"PUNKU.AI\",\n  \"location\": \"Cottbus, Germany\",\n  \"work_model\": \"full-time\",\n  \"seniority\": \"entry-level\",\n  \"required_skills\": [\n    \"Python\",\n    \"TypeScript\"\n  ],\n  \"nice_to_have\": [\n    \"LangChain\"\n  ],\n  \"salary\": \"not specified\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "AI Agent Platform Developer",
-        "company": "PUNKU.AI",
-        "location": "Cottbus, Germany",
-        "work_model": "full-time",
-        "seniority": "entry-level",
-        "required_skills": [
-          "Python",
-          "TypeScript"
-        ],
-        "nice_to_have": [
-          "LangChain"
-        ],
-        "salary": "not specified",
-        "language": "English"
-      },
-      "scores": {
-        "title": 0.0,
-        "company": 1.0,
-        "location": 0.0,
-        "work_model": 0.0,
-        "seniority": 1.0,
-        "salary": 0.0,
-        "language": 1.0,
+      "strict": {
+        "title": {
+          "mean": 0.16,
+          "ci95": [
+            0.06,
+            0.26
+          ]
+        },
+        "company": {
+          "mean": 0.86,
+          "ci95": [
+            0.76,
+            0.94
+          ]
+        },
+        "location": {
+          "mean": 0.56,
+          "ci95": [
+            0.42,
+            0.7
+          ]
+        },
+        "work_model": {
+          "mean": 0.32,
+          "ci95": [
+            0.2,
+            0.46
+          ]
+        },
+        "seniority": {
+          "mean": 0.08,
+          "ci95": [
+            0.02,
+            0.16
+          ]
+        },
         "required_skills": {
-          "precision": 0.5,
-          "recall": 0.3333333333333333,
-          "f1": 0.4
+          "mean": 0.2269,
+          "ci95": [
+            0.1579,
+            0.3031
+          ]
         },
         "nice_to_have": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
+          "mean": 0.0346,
+          "ci95": [
+            0.0044,
+            0.0764
+          ]
+        },
+        "salary": {
+          "mean": 0.08,
+          "ci95": [
+            0.02,
+            0.16
+          ]
+        },
+        "language": {
+          "mean": 0.1,
+          "ci95": [
+            0.02,
+            0.2
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.2691,
+          "ci95": [
+            0.2349,
+            0.3045
+          ]
         }
-      }
-    },
-    {
-      "input_preview": "AI / LLM Application Engineer (m/f/d)\nOMMAX\nMunich, Germany (Hybrid \u2014 offices in Munich, London, Ams",
-      "expected": {
-        "title": "AI/LLM Application Engineer",
-        "company": "OMMAX",
-        "location": "Munich, Germany",
-        "work_model": "hybrid",
-        "seniority": "entry-level",
-        "required_skills": [
-          "Python",
-          "LangChain",
-          "LangGraph",
-          "RAG",
-          "React",
-          "FastAPI"
-        ],
-        "nice_to_have": [
-          "Docker",
-          "Kubernetes"
-        ],
-        "salary": "",
-        "language": "English"
       },
-      "raw_output": "{\n  \"title\": \"AI / LLM Application Engineer\",\n  \"company\": \"OMMAX\",\n  \"location\": \"Munich, Germany\",\n  \"work_model\": \"hybrid\",\n  \"seniority\": \"mid-senior\",\n  \"required_skills\": [\n    \"Python\",\n    \"LLM frameworks\",\n    \"RAG architectures\",\n    \"Agentic workflows\",\n    \"Cloud deployment\",\n    \"Docker and CI/CD\",\n    \"React/Next.js\",\n    \"Enterprise security and IAM\"\n  ],\n  \"nice_to_have\": [\"Agentic workflows\", \"RAG architectures\"],\n  \"salary\": \"$70,000 - $125,000 per year\",\n  \"language\": \"English",
-      "parsed": {
-        "title": "AI / LLM Application Engineer",
-        "company": "OMMAX",
-        "location": "Munich, Germany",
-        "work_model": "hybrid",
-        "seniority": "mid-senior",
-        "required_skills": [
-          "Python",
-          "LLM frameworks",
-          "RAG architectures",
-          "Agentic workflows",
-          "Cloud deployment",
-          "Docker and CI/CD",
-          "React/Next.js",
-          "Enterprise security and IAM"
-        ],
-        "nice_to_have": [
-          "Agentic workflows",
-          "RAG architectures"
-        ],
-        "salary": "$70,000 - $125,000 per year",
-        "language": "English"
-      },
-      "scores": {
-        "title": 0.0,
-        "company": 1.0,
-        "location": 1.0,
-        "work_model": 1.0,
-        "seniority": 0.0,
-        "salary": 0.0,
-        "language": 1.0,
+      "lenient": {
+        "title": {
+          "mean": 0.88,
+          "ci95": [
+            0.78,
+            0.96
+          ]
+        },
+        "company": {
+          "mean": 0.86,
+          "ci95": [
+            0.76,
+            0.94
+          ]
+        },
+        "location": {
+          "mean": 0.72,
+          "ci95": [
+            0.6,
+            0.84
+          ]
+        },
+        "work_model": {
+          "mean": 0.32,
+          "ci95": [
+            0.2,
+            0.46
+          ]
+        },
+        "seniority": {
+          "mean": 0.08,
+          "ci95": [
+            0.02,
+            0.16
+          ]
+        },
         "required_skills": {
-          "precision": 0.125,
-          "recall": 0.16666666666666666,
-          "f1": 0.14285714285714288
+          "mean": 0.2562,
+          "ci95": [
+            0.182,
+            0.3385
+          ]
         },
         "nice_to_have": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
+          "mean": 0.0927,
+          "ci95": [
+            0.032,
+            0.1647
+          ]
+        },
+        "salary": {
+          "mean": 0.08,
+          "ci95": [
+            0.02,
+            0.16
+          ]
+        },
+        "language": {
+          "mean": 0.1,
+          "ci95": [
+            0.02,
+            0.2
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.3765,
+          "ci95": [
+            0.3472,
+            0.4063
+          ]
         }
+      },
+      "by_source": {
+        "ashby": {
+          "n": 14,
+          "strict_mean_of_fields": {
+            "mean": 0.2574,
+            "ci95": [
+              0.212,
+              0.3044
+            ]
+          }
+        },
+        "greenhouse": {
+          "n": 25,
+          "strict_mean_of_fields": {
+            "mean": 0.2496,
+            "ci95": [
+              0.2026,
+              0.2962
+            ]
+          }
+        },
+        "original": {
+          "n": 11,
+          "strict_mean_of_fields": {
+            "mean": 0.3281,
+            "ci95": [
+              0.234,
+              0.4279
+            ]
+          }
+        }
+      },
+      "generation": {
+        "mean_seconds_per_ad": 10.62,
+        "ads_hitting_max_new_tokens": 0,
+        "mean_prompt_tokens": 910.7
       }
     },
-    {
-      "input_preview": "Agentic AI Software Engineer\nMachine Learning Reply\nMunich, Germany (Hybrid: client site / Reply off",
-      "expected": {
-        "title": "Agentic AI Software Engineer",
-        "company": "Machine Learning Reply",
-        "location": "Munich, Germany",
-        "work_model": "hybrid",
-        "seniority": "entry-level",
-        "required_skills": [
-          "Python",
-          "Java",
-          "agentic AI",
-          "multi-step workflows",
-          "cloud platforms",
-          "FastAPI",
-          "SQL/NoSQL"
-        ],
-        "nice_to_have": [
-          "LLM frameworks",
-          "Docker",
-          "Kubernetes",
-          "client-facing skills"
-        ],
-        "salary": "",
-        "language": "English"
+    "base_few": {
+      "n": 50,
+      "validity": {
+        "strict_json": {
+          "mean": 0.58,
+          "ci95": [
+            0.44,
+            0.72
+          ]
+        },
+        "lenient_json": {
+          "mean": 0.58,
+          "ci95": [
+            0.44,
+            0.72
+          ]
+        },
+        "schema_valid": {
+          "mean": 0.48,
+          "ci95": [
+            0.34,
+            0.62
+          ]
+        }
       },
-      "raw_output": "{\n    \"title\": \"Agentic AI Software Engineer\",\n    \"company\": \"Reply\",\n    \"location\": \"Munich, Germany\",\n    \"work_model\": \"hybrid\",\n    \"seniority\": \"entry-level\",\n    \"required_skills\": [\n        \"Python\",\n        \"Java\",\n        \"Rust\",\n        \"Spring Boot\",\n        \"FastAPI\",\n        \"NoSQL\"\n    ],\n    \"nice_to_have\": [\n        \"SQL\",\n        \"Kubernetes\"\n    ],\n    \"salary\": \"N/A\",\n    \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "Agentic AI Software Engineer",
-        "company": "Reply",
-        "location": "Munich, Germany",
-        "work_model": "hybrid",
-        "seniority": "entry-level",
-        "required_skills": [
-          "Python",
-          "Java",
-          "Rust",
-          "Spring Boot",
-          "FastAPI",
-          "NoSQL"
-        ],
-        "nice_to_have": [
-          "SQL",
-          "Kubernetes"
-        ],
-        "salary": "N/A",
-        "language": "English"
-      },
-      "scores": {
-        "title": 1.0,
-        "company": 0.5,
-        "location": 1.0,
-        "work_model": 1.0,
-        "seniority": 1.0,
-        "salary": 0.0,
-        "language": 1.0,
+      "strict": {
+        "title": {
+          "mean": 0.44,
+          "ci95": [
+            0.3,
+            0.58
+          ]
+        },
+        "company": {
+          "mean": 0.56,
+          "ci95": [
+            0.42,
+            0.7
+          ]
+        },
+        "location": {
+          "mean": 0.32,
+          "ci95": [
+            0.2,
+            0.44
+          ]
+        },
+        "work_model": {
+          "mean": 0.34,
+          "ci95": [
+            0.22,
+            0.48
+          ]
+        },
+        "seniority": {
+          "mean": 0.2,
+          "ci95": [
+            0.1,
+            0.32
+          ]
+        },
         "required_skills": {
-          "precision": 0.5,
-          "recall": 0.42857142857142855,
-          "f1": 0.4615384615384615
+          "mean": 0.1188,
+          "ci95": [
+            0.0733,
+            0.1695
+          ]
         },
         "nice_to_have": {
-          "precision": 0.5,
-          "recall": 0.25,
-          "f1": 0.3333333333333333
+          "mean": 0.0578,
+          "ci95": [
+            0.0078,
+            0.1225
+          ]
+        },
+        "salary": {
+          "mean": 0.24,
+          "ci95": [
+            0.12,
+            0.36
+          ]
+        },
+        "language": {
+          "mean": 0.48,
+          "ci95": [
+            0.34,
+            0.62
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.3063,
+          "ci95": [
+            0.2272,
+            0.3853
+          ]
         }
-      }
-    },
-    {
-      "input_preview": "AI Engineer (all genders)\nellamind\nBerlin (3+ days/week on-site) or Bremen HQ\nFull-time\nEntry-level ",
-      "expected": {
-        "title": "AI Engineer",
-        "company": "ellamind",
-        "location": "Berlin / Bremen, Germany",
-        "work_model": "hybrid",
-        "seniority": "entry-level",
-        "required_skills": [
-          "Python",
-          "LLM evaluation",
-          "RAG",
-          "prompt engineering"
-        ],
-        "nice_to_have": [
-          "TypeScript",
-          "React"
-        ],
-        "salary": "60,000-100,000 EUR",
-        "language": "English"
       },
-      "raw_output": "{\n  \"title\": \"AI Engineer\",\n  \"company\": \"ellamind\",\n  \"location\": \"Berlin (3+ days/week on-site)\",\n  \"work_model\": \"full-time\",\n  \"seniority\": \"entry-level\",\n  \"required_skills\": [\n    \"python\",\n    \"evaluation-first AI\",\n    \"LLM integration\",\n    \"testing frameworks\"\n  ],\n  \"nice_to_have\": [\n    \"demos\",\n    \"async processing\",\n    \"data modeling\"\n  ],\n  \"salary\": \"60,000-100,000 EUR\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "AI Engineer",
-        "company": "ellamind",
-        "location": "Berlin (3+ days/week on-site)",
-        "work_model": "full-time",
-        "seniority": "entry-level",
-        "required_skills": [
-          "python",
-          "evaluation-first AI",
-          "LLM integration",
-          "testing frameworks"
-        ],
-        "nice_to_have": [
-          "demos",
-          "async processing",
-          "data modeling"
-        ],
-        "salary": "60,000-100,000 EUR",
-        "language": "English"
-      },
-      "scores": {
-        "title": 1.0,
-        "company": 1.0,
-        "location": 0.0,
-        "work_model": 0.0,
-        "seniority": 1.0,
-        "salary": 1.0,
-        "language": 1.0,
+      "lenient": {
+        "title": {
+          "mean": 0.54,
+          "ci95": [
+            0.4,
+            0.68
+          ]
+        },
+        "company": {
+          "mean": 0.58,
+          "ci95": [
+            0.44,
+            0.72
+          ]
+        },
+        "location": {
+          "mean": 0.56,
+          "ci95": [
+            0.42,
+            0.7
+          ]
+        },
+        "work_model": {
+          "mean": 0.34,
+          "ci95": [
+            0.22,
+            0.48
+          ]
+        },
+        "seniority": {
+          "mean": 0.2,
+          "ci95": [
+            0.1,
+            0.32
+          ]
+        },
         "required_skills": {
-          "precision": 0.25,
-          "recall": 0.25,
-          "f1": 0.25
+          "mean": 0.1455,
+          "ci95": [
+            0.0903,
+            0.2068
+          ]
         },
         "nice_to_have": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
+          "mean": 0.0857,
+          "ci95": [
+            0.0265,
+            0.1589
+          ]
+        },
+        "salary": {
+          "mean": 0.24,
+          "ci95": [
+            0.12,
+            0.36
+          ]
+        },
+        "language": {
+          "mean": 0.48,
+          "ci95": [
+            0.34,
+            0.62
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.3524,
+          "ci95": [
+            0.2637,
+            0.4398
+          ]
         }
+      },
+      "by_source": {
+        "ashby": {
+          "n": 14,
+          "strict_mean_of_fields": {
+            "mean": 0.2211,
+            "ci95": [
+              0.0787,
+              0.3741
+            ]
+          }
+        },
+        "greenhouse": {
+          "n": 25,
+          "strict_mean_of_fields": {
+            "mean": 0.3512,
+            "ci95": [
+              0.2419,
+              0.4567
+            ]
+          }
+        },
+        "original": {
+          "n": 11,
+          "strict_mean_of_fields": {
+            "mean": 0.3127,
+            "ci95": [
+              0.1512,
+              0.4786
+            ]
+          }
+        }
+      },
+      "generation": {
+        "mean_seconds_per_ad": 36.56,
+        "ads_hitting_max_new_tokens": 21,
+        "mean_prompt_tokens": 2672.7
       }
     },
-    {
-      "input_preview": "AI Engineer - Flank\n\nCompany: Flank\nLocation: Berlin, Germany\nEmployment Type: Full-time\n\nAbout: Fla",
-      "expected": {
-        "title": "AI Engineer",
-        "company": "Flank",
-        "location": "Berlin, Germany",
-        "work_model": "on-site",
-        "seniority": "mid-level",
-        "required_skills": [
-          "Python",
-          "LLM agents",
-          "RAG",
-          "document processing",
-          "evaluation frameworks"
-        ],
-        "nice_to_have": [
-          "legal domain",
-          "contract automation"
-        ],
-        "salary": "",
-        "language": "English"
+    "finetuned": {
+      "n": 50,
+      "validity": {
+        "strict_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "lenient_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
       },
-      "raw_output": "{\n  \"title\": \"AI Engineer\",\n  \"company\": \"Flank\",\n  \"location\": \"Berlin, Germany\",\n  \"work_model\": \"full-time\",\n  \"seniority\": \"assistant\",\n  \"required_skills\": [\n    \"Python\",\n    \"LLM frameworks\",\n    \"Agentic AI\",\n    \"RAG and retrieval pipelines\"\n  ],\n  \"nice_to_have\": [],\n  \"salary\": \"50K+\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "AI Engineer",
-        "company": "Flank",
-        "location": "Berlin, Germany",
-        "work_model": "full-time",
-        "seniority": "assistant",
-        "required_skills": [
-          "Python",
-          "LLM frameworks",
-          "Agentic AI",
-          "RAG and retrieval pipelines"
-        ],
-        "nice_to_have": [],
-        "salary": "50K+",
-        "language": "English"
-      },
-      "scores": {
-        "title": 1.0,
-        "company": 1.0,
-        "location": 1.0,
-        "work_model": 0.0,
-        "seniority": 0.0,
-        "salary": 0.0,
-        "language": 1.0,
+      "strict": {
+        "title": {
+          "mean": 0.9,
+          "ci95": [
+            0.8,
+            0.98
+          ]
+        },
+        "company": {
+          "mean": 0.98,
+          "ci95": [
+            0.94,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.68,
+          "ci95": [
+            0.54,
+            0.8
+          ]
+        },
+        "work_model": {
+          "mean": 0.46,
+          "ci95": [
+            0.32,
+            0.6
+          ]
+        },
+        "seniority": {
+          "mean": 0.58,
+          "ci95": [
+            0.44,
+            0.72
+          ]
+        },
         "required_skills": {
-          "precision": 0.25,
-          "recall": 0.2,
-          "f1": 0.22222222222222224
+          "mean": 0.5075,
+          "ci95": [
+            0.4267,
+            0.586
+          ]
         },
         "nice_to_have": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
+          "mean": 0.3456,
+          "ci95": [
+            0.22,
+            0.4783
+          ]
+        },
+        "salary": {
+          "mean": 0.9,
+          "ci95": [
+            0.82,
+            0.98
+          ]
+        },
+        "language": {
+          "mean": 0.94,
+          "ci95": [
+            0.86,
+            1.0
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.6992,
+          "ci95": [
+            0.6675,
+            0.731
+          ]
         }
-      }
-    },
-    {
-      "input_preview": "AI Engineer\nKnowunity\nBerlin, Germany (5 days/week on-site)\nFull-time\nEntry-level (Berufseinstieg)\n\n",
-      "expected": {
-        "title": "AI Engineer",
-        "company": "Knowunity",
-        "location": "Berlin, Germany",
-        "work_model": "hybrid",
-        "seniority": "mid-level",
-        "required_skills": [
-          "Python",
-          "LLMs",
-          "fine-tuning",
-          "RAG",
-          "evaluation"
-        ],
-        "nice_to_have": [
-          "EdTech domain"
-        ],
-        "salary": "",
-        "language": "English"
       },
-      "raw_output": "{\n  \"title\": \"AI Engineer\",\n  \"company\": \"KnowUnity\",\n  \"location\": \"Berlin, Germany\",\n  \"work_model\": \"on-site\",\n  \"seniority\": \"entry-level\",\n  \"required_skills\": [\n    \"LLM experience\",\n    \"prompt engineering\",\n    \"backend languages\",\n    \"English fluency\"\n  ],\n  \"nice_to_have\": [\n    \"German\",\n    \"Go\",\n    \"Python\",\n    \"TypeScript\"\n  ],\n  \"salary\": \"competitive\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "AI Engineer",
-        "company": "KnowUnity",
-        "location": "Berlin, Germany",
-        "work_model": "on-site",
-        "seniority": "entry-level",
-        "required_skills": [
-          "LLM experience",
-          "prompt engineering",
-          "backend languages",
-          "English fluency"
-        ],
-        "nice_to_have": [
-          "German",
-          "Go",
-          "Python",
-          "TypeScript"
-        ],
-        "salary": "competitive",
-        "language": "English"
-      },
-      "scores": {
-        "title": 1.0,
-        "company": 1.0,
-        "location": 1.0,
-        "work_model": 0.0,
-        "seniority": 0.0,
-        "salary": 0.0,
-        "language": 1.0,
+      "lenient": {
+        "title": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "company": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.88,
+          "ci95": [
+            0.78,
+            0.96
+          ]
+        },
+        "work_model": {
+          "mean": 0.46,
+          "ci95": [
+            0.32,
+            0.6
+          ]
+        },
+        "seniority": {
+          "mean": 0.58,
+          "ci95": [
+            0.44,
+            0.72
+          ]
+        },
         "required_skills": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
+          "mean": 0.5773,
+          "ci95": [
+            0.4943,
+            0.657
+          ]
         },
         "nice_to_have": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
-        }
-      }
-    },
-    {
-      "input_preview": "AI Engineer (m/w/d) - Startup\nLogicc\nHamburg, Germany (Flexible: Remote, Hybrid, or on-site)\nFull-ti",
-      "expected": {
-        "title": "AI Engineer",
-        "company": "Logicc",
-        "location": "Hamburg, Germany",
-        "work_model": "remote/hybrid/onsite",
-        "seniority": "mid-level",
-        "required_skills": [
-          "Python",
-          "LLM integration",
-          "RAG",
-          "agentic systems",
-          "model evaluation",
-          "coding agents"
-        ],
-        "nice_to_have": [
-          "C#",
-          "React",
-          "Next.js",
-          "Tailwind"
-        ],
-        "salary": "55,000-70,000 EUR",
-        "language": "German"
-      },
-      "raw_output": "{\n  \"title\": \"AI Engineer\",\n  \"company\": \"Logicc\",\n  \"location\": \"Hamburg, Germany\",\n  \"work_model\": \"Remote\",\n  \"seniority\": \"mid-level\",\n  \"required_skills\": [\n    \"Python\",\n    \"LLM integration\",\n    \"RAG\",\n    \"Tool use\",\n    \"Evals\",\n    \"agentic systems\"\n  ],\n  \"nice_to_have\": [\n    \"C#\",\n    \"React\",\n    \"Next.js\",\n    \"Tailwind\",\n    \"Wellpass\"\n  ],\n  \"salary\": \"\u20ac55,000 - \u20ac70,000\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "AI Engineer",
-        "company": "Logicc",
-        "location": "Hamburg, Germany",
-        "work_model": "Remote",
-        "seniority": "mid-level",
-        "required_skills": [
-          "Python",
-          "LLM integration",
-          "RAG",
-          "Tool use",
-          "Evals",
-          "agentic systems"
-        ],
-        "nice_to_have": [
-          "C#",
-          "React",
-          "Next.js",
-          "Tailwind",
-          "Wellpass"
-        ],
-        "salary": "\u20ac55,000 - \u20ac70,000",
-        "language": "English"
-      },
-      "scores": {
-        "title": 1.0,
-        "company": 1.0,
-        "location": 1.0,
-        "work_model": 0.5,
-        "seniority": 1.0,
-        "salary": 0.0,
-        "language": 0.0,
-        "required_skills": {
-          "precision": 0.6666666666666666,
-          "recall": 0.6666666666666666,
-          "f1": 0.6666666666666666
+          "mean": 0.3456,
+          "ci95": [
+            0.22,
+            0.4783
+          ]
         },
-        "nice_to_have": {
-          "precision": 0.8,
-          "recall": 1.0,
-          "f1": 0.888888888888889
-        }
-      }
-    },
-    {
-      "input_preview": "Applied AI Engineer (f/m/x) - MAIA\n\nLocation: Leipzig, Germany (Remote-first, fully remote within Ge",
-      "expected": {
-        "title": "Applied AI Engineer",
-        "company": "MAIA",
-        "location": "Leipzig / Remote DE",
-        "work_model": "remote",
-        "seniority": "mid-level",
-        "required_skills": [
-          "TypeScript",
-          "Go",
-          "RAG",
-          "agentic workflows",
-          "LLM integrations",
-          "PostgreSQL",
-          "vector databases"
-        ],
-        "nice_to_have": [
-          "Supabase",
-          "document analysis",
-          "LLM tracing"
-        ],
-        "salary": "75,000-85,000 EUR",
-        "language": "English"
-      },
-      "raw_output": "{\n  \"title\": \"Applied AI Engineer\",\n  \"company\": \"MAIA\",\n  \"location\": \"Leipzig, Germany\",\n  \"work_model\": \"remote-first\",\n  \"seniority\": \"mid-level\",\n  \"required_skills\": [\n    \"RAG\",\n    \"LLM\",\n    \"AI\"\n  ],\n  \"nice_to_have\": [\n    \"Supabase\",\n    \"Document Analysis\",\n    \"Automated LLM Evaluation\"\n  ],\n  \"salary\": \"\u20ac75,000 - \u20ac85,000\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "Applied AI Engineer",
-        "company": "MAIA",
-        "location": "Leipzig, Germany",
-        "work_model": "remote-first",
-        "seniority": "mid-level",
-        "required_skills": [
-          "RAG",
-          "LLM",
-          "AI"
-        ],
-        "nice_to_have": [
-          "Supabase",
-          "Document Analysis",
-          "Automated LLM Evaluation"
-        ],
-        "salary": "\u20ac75,000 - \u20ac85,000",
-        "language": "English"
-      },
-      "scores": {
-        "title": 1.0,
-        "company": 1.0,
-        "location": 0.0,
-        "work_model": 0.5,
-        "seniority": 1.0,
-        "salary": 0.0,
-        "language": 1.0,
-        "required_skills": {
-          "precision": 0.3333333333333333,
-          "recall": 0.14285714285714285,
-          "f1": 0.2
+        "salary": {
+          "mean": 0.92,
+          "ci95": [
+            0.84,
+            0.98
+          ]
         },
-        "nice_to_have": {
-          "precision": 0.6666666666666666,
-          "recall": 0.6666666666666666,
-          "f1": 0.6666666666666666
-        }
-      }
-    },
-    {
-      "input_preview": "Forward Deployed Engineer, Applied AI\nAnthropic\nMunich, Germany\n\nAbout Anthropic\nAnthropic's mission",
-      "expected": {
-        "title": "Forward Deployed Engineer, Applied AI",
-        "company": "Anthropic",
-        "location": "Munich, Germany",
-        "work_model": "hybrid",
-        "seniority": "senior",
-        "required_skills": [
-          "Python",
-          "TypeScript",
-          "LLM deployment",
-          "prompt engineering",
-          "agent development",
-          "evaluation frameworks"
-        ],
-        "nice_to_have": [
-          "financial services",
-          "healthcare",
-          "enterprise IT systems"
-        ],
-        "salary": "205,000-220,000 EUR",
-        "language": "German (C1) + English"
-      },
-      "raw_output": "{\n  \"title\": \"Forward Deployed Engineer\",\n  \"company\": \"Anthropic\",\n  \"location\": \"Munich, Germany\",\n  \"work_model\": \"hybrid\",\n  \"seniority\": \"mid-level\",\n  \"required_skills\": [\n    \"Python\",\n    \"LLM\",\n    \"agent development\",\n    \"prompt engineering\"\n  ],\n  \"nice_to_have\": [\"Java\", \"C++\"],\n  \"salary\": \"$205,000 - $220,000 EUR\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "Forward Deployed Engineer",
-        "company": "Anthropic",
-        "location": "Munich, Germany",
-        "work_model": "hybrid",
-        "seniority": "mid-level",
-        "required_skills": [
-          "Python",
-          "LLM",
-          "agent development",
-          "prompt engineering"
-        ],
-        "nice_to_have": [
-          "Java",
-          "C++"
-        ],
-        "salary": "$205,000 - $220,000 EUR",
-        "language": "English"
-      },
-      "scores": {
-        "title": 0.5,
-        "company": 1.0,
-        "location": 1.0,
-        "work_model": 1.0,
-        "seniority": 0.0,
-        "salary": 0.0,
-        "language": 0.5,
-        "required_skills": {
-          "precision": 0.75,
-          "recall": 0.5,
-          "f1": 0.6
+        "language": {
+          "mean": 0.94,
+          "ci95": [
+            0.86,
+            1.0
+          ]
         },
-        "nice_to_have": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
+        "mean_of_fields": {
+          "mean": 0.7448,
+          "ci95": [
+            0.7182,
+            0.7712
+          ]
         }
-      }
-    },
-    {
-      "input_preview": "ML Engineer - Small Language Models\nfastino.ai\nPalo Alto, California (Hybrid or Remote)\nFull-time\n\nA",
-      "expected": {
-        "title": "ML Engineer - Small Language Models",
-        "company": "fastino.ai",
-        "location": "Palo Alto, California",
-        "work_model": "hybrid/remote",
-        "seniority": "mid-level",
-        "required_skills": [
-          "Python",
-          "LLMs",
-          "AI/ML engineering",
-          "vector databases",
-          "Kubernetes",
-          "prompt engineering"
-        ],
-        "nice_to_have": [],
-        "salary": "",
-        "language": "English"
       },
-      "raw_output": "{\n  \"title\": \"ML Engineer\",\n  \"company\": \"fastino.ai\",\n  \"location\": \"Palo Alto, California\",\n  \"work_model\": \"hybrid\",\n  \"seniority\": \"full-time\",\n  \"required_skills\": [\n    \"Python\",\n    \"LLMs\",\n    \"Small Language Models\"\n  ],\n  \"nice_to_have\": [\"vector databases\", \"Kubernetes\"],\n  \"salary\": \"open\",\n  \"language\": \"English\"\n}",
-      "parsed": {
-        "title": "ML Engineer",
-        "company": "fastino.ai",
-        "location": "Palo Alto, California",
-        "work_model": "hybrid",
-        "seniority": "full-time",
-        "required_skills": [
-          "Python",
-          "LLMs",
-          "Small Language Models"
-        ],
-        "nice_to_have": [
-          "vector databases",
-          "Kubernetes"
-        ],
-        "salary": "open",
-        "language": "English"
-      },
-      "scores": {
-        "title": 0.5,
-        "company": 1.0,
-        "location": 1.0,
-        "work_model": 0.5,
-        "seniority": 0.0,
-        "salary": 0.0,
-        "language": 1.0,
-        "required_skills": {
-          "precision": 0.6666666666666666,
-          "recall": 0.3333333333333333,
-          "f1": 0.4444444444444444
+      "by_source": {
+        "ashby": {
+          "n": 14,
+          "strict_mean_of_fields": {
+            "mean": 0.7451,
+            "ci95": [
+              0.7013,
+              0.784
+            ]
+          }
         },
-        "nice_to_have": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
+        "greenhouse": {
+          "n": 25,
+          "strict_mean_of_fields": {
+            "mean": 0.6952,
+            "ci95": [
+              0.6579,
+              0.7335
+            ]
+          }
+        },
+        "original": {
+          "n": 11,
+          "strict_mean_of_fields": {
+            "mean": 0.65,
+            "ci95": [
+              0.5567,
+              0.746
+            ]
+          }
         }
+      },
+      "generation": {
+        "mean_seconds_per_ad": 13.57,
+        "ads_hitting_max_new_tokens": 0,
+        "mean_prompt_tokens": 910.7
       }
-    }
-  ],
-  "aggregate": {
-    "title": 0.7,
-    "company": 0.95,
-    "location": 0.7,
-    "work_model": 0.45,
-    "seniority": 0.5,
-    "salary": 0.1,
-    "language": 0.85,
-    "required_skills": {
-      "precision": 0.4041666666666667,
-      "recall": 0.30214285714285716,
-      "f1": 0.33877289377289377
-    },
-    "nice_to_have": {
-      "precision": 0.19666666666666668,
-      "recall": 0.19166666666666665,
-      "f1": 0.18888888888888888
     }
   },
-  "base_baseline": {
-    "json_valid": 3,
-    "json_invalid": 7,
-    "aggregate": {
-      "title": 0.6666666666666666,
-      "company": 1.0,
-      "location": 0.3333333333333333,
-      "work_model": 0.0,
-      "seniority": 0.16666666666666666,
-      "salary": 0.0,
-      "language": 0.0,
+  "paired_diff_strict": {
+    "finetuned_minus_base_few": {
+      "title": {
+        "mean_diff": 0.46,
+        "ci95": [
+          0.32,
+          0.6
+        ]
+      },
+      "company": {
+        "mean_diff": 0.42,
+        "ci95": [
+          0.28,
+          0.56
+        ]
+      },
+      "location": {
+        "mean_diff": 0.36,
+        "ci95": [
+          0.18,
+          0.54
+        ]
+      },
+      "work_model": {
+        "mean_diff": 0.12,
+        "ci95": [
+          -0.06,
+          0.3
+        ]
+      },
+      "seniority": {
+        "mean_diff": 0.38,
+        "ci95": [
+          0.22,
+          0.54
+        ]
+      },
       "required_skills": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
+        "mean_diff": 0.3888,
+        "ci95": [
+          0.2971,
+          0.4772
+        ]
       },
       "nice_to_have": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
+        "mean_diff": 0.2878,
+        "ci95": [
+          0.1605,
+          0.4202
+        ]
+      },
+      "salary": {
+        "mean_diff": 0.66,
+        "ci95": [
+          0.52,
+          0.78
+        ]
+      },
+      "language": {
+        "mean_diff": 0.46,
+        "ci95": [
+          0.32,
+          0.6
+        ]
+      },
+      "mean_of_fields": {
+        "mean_diff": 0.393,
+        "ci95": [
+          0.3115,
+          0.475
+        ]
+      }
+    },
+    "finetuned_minus_base_zero": {
+      "title": {
+        "mean_diff": 0.74,
+        "ci95": [
+          0.6,
+          0.86
+        ]
+      },
+      "company": {
+        "mean_diff": 0.12,
+        "ci95": [
+          0.04,
+          0.22
+        ]
+      },
+      "location": {
+        "mean_diff": 0.12,
+        "ci95": [
+          -0.04,
+          0.28
+        ]
+      },
+      "work_model": {
+        "mean_diff": 0.14,
+        "ci95": [
+          -0.08,
+          0.36
+        ]
+      },
+      "seniority": {
+        "mean_diff": 0.5,
+        "ci95": [
+          0.32,
+          0.66
+        ]
+      },
+      "required_skills": {
+        "mean_diff": 0.2807,
+        "ci95": [
+          0.2023,
+          0.362
+        ]
+      },
+      "nice_to_have": {
+        "mean_diff": 0.311,
+        "ci95": [
+          0.1722,
+          0.455
+        ]
+      },
+      "salary": {
+        "mean_diff": 0.82,
+        "ci95": [
+          0.7,
+          0.92
+        ]
+      },
+      "language": {
+        "mean_diff": 0.84,
+        "ci95": [
+          0.74,
+          0.94
+        ]
+      },
+      "mean_of_fields": {
+        "mean_diff": 0.4302,
+        "ci95": [
+          0.3784,
+          0.4796
+        ]
+      }
+    },
+    "base_few_minus_base_zero": {
+      "title": {
+        "mean_diff": 0.28,
+        "ci95": [
+          0.1,
+          0.4405
+        ]
+      },
+      "company": {
+        "mean_diff": -0.3,
+        "ci95": [
+          -0.46,
+          -0.14
+        ]
+      },
+      "location": {
+        "mean_diff": -0.24,
+        "ci95": [
+          -0.46,
+          -0.02
+        ]
+      },
+      "work_model": {
+        "mean_diff": 0.02,
+        "ci95": [
+          -0.14,
+          0.18
+        ]
+      },
+      "seniority": {
+        "mean_diff": 0.12,
+        "ci95": [
+          -0.02,
+          0.26
+        ]
+      },
+      "required_skills": {
+        "mean_diff": -0.1081,
+        "ci95": [
+          -0.1875,
+          -0.031
+        ]
+      },
+      "nice_to_have": {
+        "mean_diff": 0.0232,
+        "ci95": [
+          -0.0312,
+          0.0903
+        ]
+      },
+      "salary": {
+        "mean_diff": 0.16,
+        "ci95": [
+          0.02,
+          0.32
+        ]
+      },
+      "language": {
+        "mean_diff": 0.38,
+        "ci95": [
+          0.24,
+          0.52
+        ]
+      },
+      "mean_of_fields": {
+        "mean_diff": 0.0372,
+        "ci95": [
+          -0.0437,
+          0.1202
+        ]
       }
     }
   }
