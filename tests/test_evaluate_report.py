@@ -19,7 +19,7 @@ GOLD = {"title": "ML Engineer", "company": "Acme", "location": "Berlin", "work_m
 def make(tmp_path, monkeypatch, raws):
     """Write one fake test ad per entry in `raws` and the matching prediction file for 'base_zero'."""
     monkeypatch.setattr(ev, "EVAL_DIR", tmp_path)
-    test = [{"id": f"ad{i}", "source": "original" if i % 2 else "greenhouse", "input": "x",
+    test = [{"id": f"ad{i}", "source": "ashby" if i % 2 else "greenhouse", "input": "x",
              "output": json.dumps(GOLD)} for i in range(len(raws))]
     lines = [json.dumps({"id": f"ad{i}", "raw": raw, "prompt_tokens": 10, "new_tokens": 5,
                          "hit_max_new_tokens": False, "seconds": 1.0}) for i, raw in enumerate(raws)]
@@ -57,7 +57,7 @@ def test_chatty_but_correct_json_counts_as_lenient_not_strict(tmp_path, monkeypa
 
 def test_missing_prediction_is_an_error_not_a_silent_zero(tmp_path, monkeypatch):
     test = make(tmp_path, monkeypatch, [json.dumps(GOLD)] * 2)
-    test.append({"id": "ad_unpredicted", "source": "original", "input": "x", "output": json.dumps(GOLD)})
+    test.append({"id": "ad_unpredicted", "source": "ashby", "input": "x", "output": json.dumps(GOLD)})
     with pytest.raises(SystemExit):
         ev.score_system("base_zero", test)
 

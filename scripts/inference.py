@@ -1,6 +1,6 @@
 """Extract the nine fields from one job ad with the fine-tuned adapter.
 
-    python scripts/inference.py --file data/raw/example.txt
+    python scripts/inference.py --file data/raw/<name>.txt
     python scripts/inference.py --input "paste the ad text here"
 
 Uses the same chat template, system prompt, 4-bit loading and greedy decoding as scripts/evaluate.py,
