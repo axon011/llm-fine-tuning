@@ -1,0 +1,49 @@
+Senior Backend Product Software Engineer
+Dropbox
+Remote - Poland
+
+Role Description
+
+As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. You will work closely with cross-functional teams, turning innovative ideas into robust, scalable, and user-friendly features.
+
+This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities.
+
+Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here.
+
+Responsibilities
+
+- Autonomously deliver ongoing business impact across a team, product capability, or technical system.
+
+- Collaborate effectively with cross-functional teams, including product managers, designers, and other engineers.
+
+- Excellent problem-solving skills and the ability to make effective tradeoffs between technical requirements and business goals.
+
+- Mentor junior engineers and contributing to the overall growth and success of the engineering team.
+
+- Adapt to a dynamic and fast-paced work environment, with a focus on continuous learning and professional development.
+
+On-call work may be necessary occasionally to help address bugs, outages, or other operational issues, with the goal of maintaining a stable and high-quality experience for our customers.
+
+Requirements
+
+- 9+ years of experience building applications professionally.
+
+- BS degree or higher in Computer Science or a related technical field. (e.g., physics or mathematics), or equivalent technical experience.
+
+- Delivered tangible results, from conceptualization to implementation, while making significant contributions to the success of the project.
+
+- Experience in developing web applications, demonstrating a deep understanding of the intricacies involved in building robust and scalable systems.
+
+Preferred Qualifications
+
+- Contributions to open source projects or technical communities
+
+- Full-Stack Development
+
+- Technologies: JavaScript, HTML/CSS, React, Python, MySQL, Go, Java, Rust
+
+Compensation
+
+Poland Pay Range
+
+333 200 zł—450 800 zł PLN

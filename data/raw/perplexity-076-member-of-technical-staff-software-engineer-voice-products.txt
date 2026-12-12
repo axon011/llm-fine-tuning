@@ -1,0 +1,57 @@
+Member of Technical Staff (Software Engineer, Voice Products)
+Perplexity
+San Francisco
+
+About the team
+
+The Multimodal team builds the voice experiences people use every day in Perplexity: meeting transcription that turns calls into action items, dictation, voice-to-voice conversations, teammate calls, and Perplexity in Apple CarPlay. We’re a small team that ships fast, and each engineer owns products end to end.
+
+The role
+
+You’ll take voice products from a rough idea to something people rely on. You’ll decide what to build, design it, and ship it across backend services, our SDK, and client APIs, then iterate based on how people actually use it.
+
+Why Perplexity is different
+
+ - Craftsmanship. We build high quality, tasteful products targeting both the AI native and AI curious.
+
+ - Ownership. You identify the problem, design the solution and ship it.
+
+ - Entrepreneurship. We think like founders, act with urgency, and hustle to deliver for each other and our users.
+
+ - Scholarship. Work among highly talented peers, pursuing knowledge and truth, upleveling ourselves, our teams, and our products.
+
+ - Partnership. We amplify each others' strengths, break down silos, and give selflessly to help our colleagues deliver excellence
+
+What you’ll do
+
+ - Drive new products and initiatives from problem definition through launch
+
+ - Own distributed-systems problems end-to-end (e.g. session lifecycle, crash recovery, reconnection and replay, multi-region deployment, and graceful degradation under real production load).
+
+ - Integrate LLMs and speech models into production features, and measure whether they work
+
+ - Partner closely with client, infrastructure, and model teams
+
+Qualifications
+
+ - 4+ years of professional software engineering experience building backend or distributed systems.
+
+ - Strong proficiency in at least one programming language and experience writing reliable, maintainable production code (we work mostly in Rust and Python)
+
+ - Experience building and running production backend services on AWS or equivalent
+
+ - Strong product judgment and the ability to translate user problems into simple, effective technical solutions.
+
+ - Comfort working across the stack, from backend to SDKs or web frontends
+
+ - Real interest in AI products and how people use them
+
+Nice to have
+
+ - Experience with realtime audio, streaming, or WebRTC/WebSockets
+
+ - Experience shipping LLM or speech-model features
+
+ - Time at a fast-growing startup or on a high-ownership team
+
+ - Experience with agent frameworks, tool-calling architectures, or sandboxed execution environments.
