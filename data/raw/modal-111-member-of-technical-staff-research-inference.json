@@ -1,0 +1,18 @@
+{
+  "title": "Member of Technical Staff - Research, Inference",
+  "company": "Modal",
+  "location": "New York",
+  "work_model": "on-site",
+  "seniority": "",
+  "required_skills": [
+    "LLM inference",
+    "LLM serving stack",
+    "kernels",
+    "quantization",
+    "schedulers",
+    "autoscaling"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

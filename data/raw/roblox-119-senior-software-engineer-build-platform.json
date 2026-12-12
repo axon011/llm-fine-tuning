@@ -1,0 +1,23 @@
+{
+  "title": "Senior Software Engineer, Build Platform",
+  "company": "Roblox",
+  "location": "San Mateo, CA, United States",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "backend or distributed systems",
+    "C#",
+    "Java",
+    "Go",
+    "cloud infrastructure",
+    "containerized services",
+    "workflow orchestration"
+  ],
+  "nice_to_have": [
+    "LLM APIs",
+    "agent frameworks",
+    "eval pipelines"
+  ],
+  "salary": "196,750-243,290 USD",
+  "language": "English"
+}

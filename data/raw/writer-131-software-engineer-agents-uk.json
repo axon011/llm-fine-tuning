@@ -1,0 +1,24 @@
+{
+  "title": "Software engineer, agents (UK)",
+  "company": "Writer",
+  "location": "London, UK",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "Python",
+    "agentic coding",
+    "distributed systems",
+    "microservices",
+    "backend APIs",
+    "agent frameworks",
+    "LangGraph",
+    "vector databases",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "CI/CD"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

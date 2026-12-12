@@ -1,0 +1,19 @@
+{
+  "title": "Senior Software Engineer, Replit Cloud",
+  "company": "Replit",
+  "location": "Foster City, CA",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "TypeScript",
+    "React",
+    "Go"
+  ],
+  "nice_to_have": [
+    "platform as a service products",
+    "AI/agentic systems",
+    "open source project contributions"
+  ],
+  "salary": "",
+  "language": "English"
+}

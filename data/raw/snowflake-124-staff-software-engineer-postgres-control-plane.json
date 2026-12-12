@@ -1,0 +1,24 @@
+{
+  "title": "Staff Software Engineer - Postgres Control Plane",
+  "company": "Snowflake",
+  "location": "Bellevue",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Java",
+    "Python",
+    "Ruby",
+    "Go",
+    "Postgres",
+    "distributed systems",
+    "cloud networking"
+  ],
+  "nice_to_have": [
+    "WAL",
+    "replication",
+    "FedRAMP",
+    "DoD deployment"
+  ],
+  "salary": "",
+  "language": "English"
+}
