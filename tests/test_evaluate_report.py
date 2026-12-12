@@ -89,3 +89,29 @@ def test_error_breakdown_counts_empty_work_model_and_company_in_location():
     assert out["work_model"]["said_empty"] == 1 and out["work_model"]["right"] == 1
     assert out["location"]["company_name_copied_into_location"] == 1
     assert out["location"]["work_model_word_inside_location"] == 1
+
+
+def test_header_rule_copies_first_three_lines_and_leaves_the_rest_empty():
+    ad = "ML Engineer\nAcme\nBerlin\n\nWe are hiring. Python and SQL required."
+    out = ev.header_rule(ad)
+    assert (out["title"], out["company"], out["location"]) == ("ML Engineer", "Acme", "Berlin")
+    assert out["language"] == "English"
+    assert out["work_model"] == "" and out["salary"] == "" and out["required_skills"] == []
+
+
+def test_header_rule_with_no_location_line_gives_empty_location():
+    assert ev.header_rule("Engineer\nAcme\n\nBody text")["location"] == ""
+    assert ev.header_rule("Only a title")["company"] == ""
+
+
+def test_header_rule_scores_one_on_header_fields_and_zero_on_a_skills_field(tmp_path, monkeypatch):
+    monkeypatch.setattr(ev, "EVAL_DIR", tmp_path)
+    gold = dict(GOLD, work_model="", seniority="", salary="", nice_to_have=[])
+    ad = "ML Engineer\nAcme\nBerlin\n\nPython and SQL."
+    test = [{"id": "a", "source": "ashby", "input": ad, "output": json.dumps(gold)}]
+    s = ev.summarize(ev.score_system("header_rule", test))
+    assert s["strict"]["title"]["mean"] == s["strict"]["company"]["mean"] == 1.0
+    assert s["strict"]["location"]["mean"] == 1.0
+    assert s["strict"]["required_skills"]["mean"] == 0.0
+    # empty gold fields and English are right: work_model, seniority, nice_to_have, salary, language
+    assert s["strict"]["mean_of_non_header_fields"]["mean"] == round(5 / 6, 4)

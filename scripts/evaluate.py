@@ -32,7 +32,11 @@ from jdx.prompts import build_messages, pick_few_shot  # noqa: E402
 from jdx.schema import FIELDS  # noqa: E402
 from jdx.scoring import bootstrap_ci, paired_bootstrap_diff, score_example  # noqa: E402
 
-SYSTEMS = ["base_zero", "base_few", "finetuned"]
+SYSTEMS = ["base_zero", "base_few", "finetuned"]  # the three that need a model
+REPORT_SYSTEMS = ["header_rule", *SYSTEMS]  # header_rule needs no model: see header_rule()
+HEADER_FIELDS = ["title", "company", "location"]
+NON_HEADER_FIELDS = [f for f in FIELDS if f not in HEADER_FIELDS]
+MAX_NEW_TOKENS = 1280
 BASE = "Qwen/Qwen2-0.5B-Instruct"
 SEED = 1212
 EVAL_DIR = ROOT / "eval"
@@ -45,6 +49,21 @@ def read_jsonl(path: Path) -> list[dict]:
 def few_shots(train: list[dict], k: int = 3) -> list[tuple[str, dict]]:
     """The (ad text, label dict) pairs build_messages expects, from the training split only."""
     return [(r["input"], json.loads(r["output"])) for r in pick_few_shot(train, k=k)]
+
+
+def header_rule(ad_text: str) -> dict:
+    """A baseline with no model. Every ad starts with title, company and location on its first three
+    lines (they come from the job-board API), so copy them, say "English", and leave the rest empty."""
+    lines = ad_text.split("\n")
+    line = lambda i: lines[i].strip() if len(lines) > i else ""  # noqa: E731
+    return {"title": line(0), "company": line(1), "location": line(2), "work_model": "",
+            "seniority": "", "required_skills": [], "nice_to_have": [], "salary": "",
+            "language": "English"}
+
+
+def header_rule_preds(test: list[dict]) -> dict:
+    return {r["id"]: {"id": r["id"], "raw": json.dumps(header_rule(r["input"])), "prompt_tokens": 0,
+                      "new_tokens": 0, "hit_max_new_tokens": False, "seconds": 0.0} for r in test}
 
 
 def pred_path(system: str) -> Path:
@@ -123,7 +142,10 @@ def mean_ci(values, seed=0):
 
 
 def score_system(system: str, test: list[dict]) -> dict:
-    preds = {r["id"]: r for r in read_jsonl(pred_path(system))}
+    if system == "header_rule":
+        preds = header_rule_preds(test)
+    else:
+        preds = {r["id"]: r for r in read_jsonl(pred_path(system))}
     missing = [r["id"] for r in test if r["id"] not in preds]
     if missing:
         raise SystemExit(f"{system}: {len(missing)} test ads have no prediction (first: {missing[0]})")
@@ -159,6 +181,9 @@ def summarize(scored: dict) -> dict:
     for kind in ("strict", "lenient"):
         per_ex_mean = [float(np.mean([e[kind][f] for f in FIELDS])) for e in ex]
         summary[kind]["mean_of_fields"] = mean_ci(per_ex_mean)
+        # the fields that are not in the three header lines: the model has to read the body for these
+        non_header = [float(np.mean([e[kind][f] for f in NON_HEADER_FIELDS])) for e in ex]
+        summary[kind]["mean_of_non_header_fields"] = mean_ci(non_header)
     summary["by_source"] = {}
     for src in sorted({e["source"] for e in ex}):
         sub = [e for e in ex if e["source"] == src]
@@ -186,23 +211,31 @@ def paired(a: dict, b: dict) -> dict:
     mb = [float(np.mean([e["strict"][f] for f in FIELDS])) for e in eb]
     m, lo, hi = paired_bootstrap_diff(ma, mb)
     out["mean_of_fields"] = {"mean_diff": round(m, 4), "ci95": [round(lo, 4), round(hi, 4)]}
+    na = [float(np.mean([e["strict"][f] for f in NON_HEADER_FIELDS])) for e in ea]
+    nb = [float(np.mean([e["strict"][f] for f in NON_HEADER_FIELDS])) for e in eb]
+    m, lo, hi = paired_bootstrap_diff(na, nb)
+    out["mean_of_non_header_fields"] = {"mean_diff": round(m, 4), "ci95": [round(lo, 4), round(hi, 4)]}
     return out
 
 
 def report(args):
     test = read_jsonl(ROOT / args.test_file)
-    scored = {s: score_system(s, test) for s in SYSTEMS}
+    scored = {s: score_system(s, test) for s in REPORT_SYSTEMS}
     results = {
         "test_file": args.test_file,
         "n_test": len(test),
         "decoding": {"do_sample": False, "max_new_tokens": args.max_new_tokens, "seed": SEED},
         "bootstrap": {"resamples": 10000, "interval": "percentile 95%", "unit": "test ad"},
+        "header_rule_note": ("no model: copy the first three lines of the ad as title, company and location, "
+                             "say language English, leave everything else empty"),
+        "non_header_fields": NON_HEADER_FIELDS,
         "scoring_note": ("strict = normalized exact match for text fields, set F1 for lists; "
                          "output that is not a JSON object scores 0 on every field. "
                          "Predictions are parsed leniently (first '{' to last '}'); strict_json "
                          "counts only outputs that were a clean JSON object."),
-        "systems": {s: summarize(scored[s]) for s in SYSTEMS},
+        "systems": {s: summarize(scored[s]) for s in REPORT_SYSTEMS},
         "paired_diff_strict": {
+            "finetuned_minus_header_rule": paired(scored["finetuned"], scored["header_rule"]),
             "finetuned_minus_base_few": paired(scored["finetuned"], scored["base_few"]),
             "finetuned_minus_base_zero": paired(scored["finetuned"], scored["base_zero"]),
             "base_few_minus_base_zero": paired(scored["base_few"], scored["base_zero"]),
@@ -211,14 +244,14 @@ def report(args):
     out = EVAL_DIR / "results.json"
     out.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {out}")
-    print(f"{'field':<16}" + "".join(f"{s:>26}" for s in SYSTEMS))
-    for f in [*FIELDS, "mean_of_fields"]:
+    print(f"{'field':<16}" + "".join(f"{s:>26}" for s in REPORT_SYSTEMS))
+    for f in [*FIELDS, "mean_of_fields", "mean_of_non_header_fields"]:
         cells = []
-        for s in SYSTEMS:
+        for s in REPORT_SYSTEMS:
             c = results["systems"][s]["strict"][f]
             cells.append(f"{c['mean']:.2f} [{c['ci95'][0]:.2f},{c['ci95'][1]:.2f}]")
         print(f"{f:<16}" + "".join(f"{c:>26}" for c in cells))
-    for s in SYSTEMS:
+    for s in REPORT_SYSTEMS:
         v = results["systems"][s]["validity"]
         print(s, {k: v[k]["mean"] for k in v})
 
@@ -231,10 +264,10 @@ def main():
     g.add_argument("--adapter", default="output/jd-extractor-qwen-0.5b-v3")
     g.add_argument("--train_file", default="data/processed/train.jsonl")
     g.add_argument("--test_file", default="data/processed/test.jsonl")
-    g.add_argument("--max_new_tokens", type=int, default=640)
+    g.add_argument("--max_new_tokens", type=int, default=MAX_NEW_TOKENS)
     r = sub.add_parser("report")
     r.add_argument("--test_file", default="data/processed/test.jsonl")
-    r.add_argument("--max_new_tokens", type=int, default=640)
+    r.add_argument("--max_new_tokens", type=int, default=MAX_NEW_TOKENS)
     args = ap.parse_args()
     generate(args) if args.cmd == "generate" else report(args)
 
