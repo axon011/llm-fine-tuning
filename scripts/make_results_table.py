@@ -41,7 +41,8 @@ def main():
     print()
     g = {s: R["systems"][s]["generation"] for s, _ in MODELS}
     header("Generation", MODELS)
-    print("| mean prompt tokens | " + " | ".join(f"{g[s]['mean_prompt_tokens']:.0f}" for s, _ in MODELS) + " |")
+    toks = [f"{g[s]['mean_prompt_tokens']:.0f}" for s, _ in MODELS]
+    print("| mean prompt tokens | " + " | ".join(toks) + " |")
     print("| mean seconds per ad (RTX 3050 4 GB) | "
           + " | ".join(f"{g[s]['mean_seconds_per_ad']:.1f}" for s, _ in MODELS) + " |")
     print(f"| ads that hit the {cap}-token limit | "

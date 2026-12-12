@@ -54,8 +54,7 @@ def few_shots(train: list[dict], k: int = 3) -> list[tuple[str, dict]]:
 def header_rule(ad_text: str) -> dict:
     """A baseline with no model. Every ad starts with title, company and location on its first three
     lines (they come from the job-board API), so copy them, say "English", and leave the rest empty."""
-    lines = ad_text.split("
-")
+    lines = ad_text.split("\n")
     line = lambda i: lines[i].strip() if len(lines) > i else ""  # noqa: E731
     return {"title": line(0), "company": line(1), "location": line(2), "work_model": "",
             "seniority": "", "required_skills": [], "nice_to_have": [], "salary": "",
