@@ -1,0 +1,22 @@
+{
+  "title": "Senior iOS Engineer",
+  "company": "Duolingo",
+  "location": "New York, NY; Pittsburgh, PA",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Swift",
+    "data structures",
+    "algorithms",
+    "software design"
+  ],
+  "nice_to_have": [
+    "iOS",
+    "Cocoa Touch",
+    "multithreaded programming",
+    "unit testing",
+    "iOS SDK performance tools"
+  ],
+  "salary": "177,700-240,400 USD",
+  "language": "English"
+}

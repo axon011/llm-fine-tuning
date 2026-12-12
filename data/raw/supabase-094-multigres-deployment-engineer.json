@@ -1,0 +1,30 @@
+{
+  "title": "Multigres Deployment Engineer",
+  "company": "Supabase",
+  "location": "Remote, Global",
+  "work_model": "remote",
+  "seniority": "",
+  "required_skills": [
+    "Go",
+    "Kubernetes",
+    "operators",
+    "EKS",
+    "GKE",
+    "AKS",
+    "backup/restore",
+    "replication",
+    "high availability",
+    "consensus protocols",
+    "Terraform",
+    "Pulumi"
+  ],
+  "nice_to_have": [
+    "CSI storage drivers",
+    "Cilium",
+    "Istio",
+    "Vitess",
+    "open-source infrastructure"
+  ],
+  "salary": "",
+  "language": "English"
+}

@@ -1,0 +1,94 @@
+{
+  "appliedai-genai": [
+    "location 'Munich / Heilbronn, Germany' not in text"
+  ],
+  "brex-001-data-scientist-ii-applied-ml": [
+    "required_skills: 'ML frameworks' not in text"
+  ],
+  "duolingo-029-senior-ios-engineer": [
+    "nice_to_have: 'unit testing' not in text"
+  ],
+  "duolingo-032-senior-software-engineer-android-monetization": [
+    "nice_to_have: 'unit testing' not in text",
+    "nice_to_have: 'API design' not in text"
+  ],
+  "ellamind": [
+    "location 'Berlin / Bremen, Germany' not in text"
+  ],
+  "instacart-042-senior-software-engineer-fulfillment": [
+    "required_skills: 'REST/RPC API design' not in text"
+  ],
+  "integritynext": [
+    "title 'AI Engineer / Fullstack AI Engineer' not in text",
+    "required_skills: 'AWS Bedrock AgentCore' not in text",
+    "required_skills: 'AI evaluation' not in text"
+  ],
+  "jetbrains-core-engine": [
+    "required_skills: 'LLM prompt engineering' not in text"
+  ],
+  "kapa-ai": [
+    "required_skills: 'LLM evaluation' not in text"
+  ],
+  "maia": [
+    "nice_to_have: 'document analysis pipelines' not in text"
+  ],
+  "mistral-fdml": [
+    "nice_to_have: 'open-source contributions' not in text"
+  ],
+  "mistral-fullstack": [
+    "nice_to_have: 'open-source contributions' not in text"
+  ],
+  "ml-reply-agentic": [
+    "required_skills: 'ML model deployment' not in text"
+  ],
+  "mongodb-051-senior-data-analyst": [
+    "required_skills: 'consumption-based revenue data' not in text"
+  ],
+  "openai-062-re-rs-data-understanding-foundations": [
+    "required_skills: 'machine learning research' not in text"
+  ],
+  "openai-063-research-scientist": [
+    "required_skills: 'machine learning research' not in text"
+  ],
+  "perplexity-072-member-of-technical-staff-software-engineer-enterprise-ai-pr": [
+    "nice_to_have: 'enterprise products' not in text",
+    "nice_to_have: 'growth products' not in text"
+  ],
+  "perplexity-073-member-of-technical-staff-enterprise-security-engineer": [
+    "required_skills: 'SaaS security' not in text",
+    "nice_to_have: 'AI tools security' not in text"
+  ],
+  "perplexity-075-member-of-technical-staff-software-engineer-space-sandbox-pl": [
+    "required_skills: 'container runtimes' not in text"
+  ],
+  "perplexity-076-member-of-technical-staff-software-engineer-voice-products": [
+    "required_skills: 'backend systems' not in text"
+  ],
+  "pinnipedia": [
+    "location 'Berlin / Ketzin, Germany' not in text",
+    "required_skills: 'graph database' not in text"
+  ],
+  "pinterest-078-sr-machine-learning-engineer-growth-science": [
+    "nice_to_have: 'stream data processing' not in text"
+  ],
+  "rhesis-ai": [
+    "required_skills: 'NLP' not in text",
+    "nice_to_have: 'deep learning fine-tuning' not in text"
+  ],
+  "robinhood-081-software-engineering-intern-ios-summer-2027": [
+    "required_skills: 'iOS APIs' not in text"
+  ],
+  "robinhood-082-senior-full-stack-engineer-credit-cards": [
+    "required_skills: 'backend systems' not in text",
+    "required_skills: 'API design' not in text"
+  ],
+  "semorai": [
+    "location 'Heilbronn / Munich, Germany' not in text"
+  ],
+  "sunhat": [
+    "location 'Cologne / Berlin / Hamburg / Remote' not in text"
+  ],
+  "vercel-095-solutions-architect": [
+    "nice_to_have: 'cloud-native architecture' not in text"
+  ]
+}

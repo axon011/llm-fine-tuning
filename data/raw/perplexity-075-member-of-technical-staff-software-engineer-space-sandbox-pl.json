@@ -1,0 +1,28 @@
+{
+  "title": "Member of Technical Staff (Software Engineer, SPACE - Sandbox Platform)",
+  "company": "Perplexity",
+  "location": "San Francisco",
+  "work_model": "",
+  "seniority": "",
+  "required_skills": [
+    "distributed systems",
+    "system design",
+    "Linux",
+    "AWS",
+    "Kubernetes",
+    "container runtimes",
+    "VM runtimes"
+  ],
+  "nice_to_have": [
+    "Firecracker",
+    "Cloud Hypervisor",
+    "KVM",
+    "gVisor",
+    "Kata",
+    "snapshotting",
+    "Linux networking",
+    "eBPF"
+  ],
+  "salary": "",
+  "language": "English"
+}

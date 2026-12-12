@@ -1,0 +1,29 @@
+{
+  "title": "Solutions Architect",
+  "company": "Vercel",
+  "location": "London, Berlin",
+  "work_model": "hybrid",
+  "seniority": "mid-level",
+  "required_skills": [
+    "JavaScript",
+    "TypeScript",
+    "Next.js",
+    "React",
+    "web performance",
+    "caching",
+    "networking",
+    "security",
+    "AWS",
+    "Azure",
+    "GCP"
+  ],
+  "nice_to_have": [
+    "AI SDK",
+    "cloud-native architecture",
+    "SOC 2",
+    "PCI DSS",
+    "HIPAA"
+  ],
+  "salary": "",
+  "language": "English"
+}

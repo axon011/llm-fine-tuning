@@ -1,0 +1,24 @@
+{
+  "title": "Staff Software Engineer, Safety Foundations",
+  "company": "Discord",
+  "location": "San Francisco Bay Area or Remote (U.S.)",
+  "work_model": "flexible",
+  "seniority": "senior",
+  "required_skills": [
+    "system design",
+    "distributed systems",
+    "GCP",
+    "AWS",
+    "Kubernetes",
+    "Pub/Sub",
+    "Kafka",
+    "observability"
+  ],
+  "nice_to_have": [
+    "safety",
+    "fraud",
+    "security"
+  ],
+  "salary": "279,000-341,000 USD",
+  "language": "English"
+}

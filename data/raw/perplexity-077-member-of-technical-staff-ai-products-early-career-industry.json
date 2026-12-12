@@ -1,0 +1,29 @@
+{
+  "title": "Member of Technical Staff, AI Products (Early Career - Industry)",
+  "company": "Perplexity",
+  "location": "San Francisco",
+  "work_model": "",
+  "seniority": "entry-level",
+  "required_skills": [
+    "Python",
+    "Go",
+    "React",
+    "TypeScript",
+    "APIs",
+    "relational data modeling",
+    "AI products"
+  ],
+  "nice_to_have": [
+    "Next.js",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "AWS",
+    "LLMs",
+    "RAG",
+    "evals",
+    "agents"
+  ],
+  "salary": "",
+  "language": "English"
+}

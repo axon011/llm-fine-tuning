@@ -1,0 +1,21 @@
+{
+  "title": "Staff Software Engineer - Backend",
+  "company": "Databricks",
+  "location": "Amsterdam, Netherlands",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Java",
+    "Scala",
+    "C++",
+    "distributed systems",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Kubernetes"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

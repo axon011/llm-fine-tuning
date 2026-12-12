@@ -1,0 +1,21 @@
+{
+  "title": "Senior Software Engineer, Core Reliability",
+  "company": "Coinbase",
+  "location": "Remote - USA",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "Ruby",
+    "Go",
+    "Terraform",
+    "AWS",
+    "GCP",
+    "Azure",
+    "distributed systems",
+    "Kibana",
+    "Datadog"
+  ],
+  "nice_to_have": [],
+  "salary": "186,065-218,900 USD",
+  "language": "English"
+}

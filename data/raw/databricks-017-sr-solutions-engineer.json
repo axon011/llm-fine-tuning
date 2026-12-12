@@ -1,0 +1,27 @@
+{
+  "title": "Sr. Solutions Engineer",
+  "company": "Databricks",
+  "location": "Singapore",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Python",
+    "SQL",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Apache Spark",
+    "Delta Lake",
+    "data engineering",
+    "data science",
+    "MLOps"
+  ],
+  "nice_to_have": [
+    "Databricks",
+    "Unity Catalog",
+    "Lakeflow Spark Declarative Pipelines",
+    "MLflow"
+  ],
+  "salary": "",
+  "language": "English"
+}

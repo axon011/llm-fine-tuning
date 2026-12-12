@@ -1,0 +1,24 @@
+{
+  "title": "Software Engineer, Backend",
+  "company": "Vercel",
+  "location": "San Francisco, New York City",
+  "work_model": "hybrid",
+  "seniority": "mid-level",
+  "required_skills": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "SQL",
+    "REST",
+    "SAML",
+    "SSO",
+    "OAuth2",
+    "OpenID Connect",
+    "RBAC",
+    "LDAP"
+  ],
+  "nice_to_have": [],
+  "salary": "196,000-294,000 USD",
+  "language": "English"
+}

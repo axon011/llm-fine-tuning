@@ -1,0 +1,16 @@
+{
+  "title": "Research Engineer",
+  "company": "OpenAI",
+  "location": "San Francisco",
+  "work_model": "",
+  "seniority": "",
+  "required_skills": [
+    "programming",
+    "distributed systems"
+  ],
+  "nice_to_have": [
+    "high-performance implementations of deep learning algorithms"
+  ],
+  "salary": "",
+  "language": "English"
+}
