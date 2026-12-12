@@ -61,7 +61,8 @@ def main():
         r = json.loads(line)
         preds[r["id"]] = r["raw"]
     out = breakdown(test, preds)
-    (ROOT / "eval/error_breakdown.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8", newline="\n")
+    path = ROOT / "eval/error_breakdown.json"
+    path.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(out, indent=2))
 
 
