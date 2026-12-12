@@ -71,8 +71,8 @@ decode greedily. A different prompt will score worse than the numbers below.
 
 ## Training data
 
-{log["n_train_examples"]} job ads in chat format: 27 shortened ads from the German AI job market and 55
-ads fetched on 2026-12-12 from public Greenhouse and Ashby job boards. The labels were drafted and
+{log["n_train_examples"]} job ads in chat format, fetched on 2026-12-12 from public Greenhouse and Ashby job
+boards (engineering, data and AI roles, English, 1,500 to 4,500 characters). The labels were drafted and
 checked by a language model, not by a person (`data/LABELLING.md` in the repo). The training and test
 splits share no company.
 
@@ -97,11 +97,12 @@ intervals over test ads. Mean over the nine fields for this adapter: {mean["mean
 
 ## Limits
 
-- 82 training ads and 50 test ads; one training run, one seed. The intervals cover only the choice of
-  test ads.
-- It leaves `work_model` empty on most ads that state one, and it often gets `seniority` and `location`
-  wrong (counts in `eval/error_breakdown.json` in the repo).
-- All test ads are in English, so the `language` score says little about other languages.
+- {log["n_train_examples"]} training ads and {results["n_test"]} test ads from a few dozen companies; one training run, one
+  seed. The intervals cover only the choice of test ads.
+- It leaves `work_model` empty on almost every ad that states one, and it often gets `seniority` wrong
+  (counts in `eval/error_breakdown.json` in the repo).
+- Nearly all test ads are in English and most have no salary, so the `language` and `salary` scores say
+  little about other languages or about reading real pay ranges.
 - Labels are model-made and probably contain mistakes. Ads are engineering and data roles taken from
   tech companies' public job boards. Do not use it for anything that matters without checking its output.
 - Serving on CPU uses float32 base weights while training used 4-bit weights; this was not measured.

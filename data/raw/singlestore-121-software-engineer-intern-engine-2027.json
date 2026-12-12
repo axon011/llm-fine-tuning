@@ -1,0 +1,22 @@
+{
+  "title": "Software Engineer Intern- Engine-2027",
+  "company": "SingleStore",
+  "location": "United States",
+  "work_model": "",
+  "seniority": "entry-level",
+  "required_skills": [
+    "C.S. fundamentals",
+    "C++",
+    "C",
+    "algorithms and data structures"
+  ],
+  "nice_to_have": [
+    "operating systems",
+    "distributed systems",
+    "concurrency",
+    "multithreading",
+    "server architectures"
+  ],
+  "salary": "",
+  "language": "English"
+}

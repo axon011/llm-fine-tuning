@@ -14,9 +14,9 @@ File: `jdx/schema.py` lists the fields and the allowed values.
 
 ## 1. The data and why the split is by company
 
-- `data/raw/*.txt` are the ads, `data/raw/*.json` are the answers (labels). 38 ads are the original
-  ones, 94 were fetched from public job-board APIs by `data/fetch_ads.py` (`data/sources.json` has the
-  URL and fetch date of each).
+- `data/raw/*.txt` are the ads, `data/raw/*.json` are the answers (labels). All 125 ads were fetched
+  from public Greenhouse and Ashby job-board APIs by `data/fetch_ads.py` (`data/sources.json` has the
+  board, URL and fetch date of each).
 - The labels were drafted and checked by a language model, not by a person. `data/LABELLING.md` says
   how, and `data/check_labels.py` (`check_example`) re-checks every label against its ad. This is a
   limit: the "gold" answers can contain mistakes. `data/LABEL_REVIEW.md` lists 20 test ads for you
@@ -65,10 +65,10 @@ Open `scripts/train.py::main`.
 - **Batch size 1, gradient accumulation 8**: the GPU holds one ad at a time, but the weights are
   updated after every 8 ads, which behaves like a batch of 8.
 - **Learning rate 2e-4 with a cosine schedule**: starts at 2e-4 after 5 warm-up steps and decays
-  smoothly to 0. 5 epochs over 82 ads is about 50 optimizer steps.
+  smoothly to 0. 5 epochs over 74 ads is 50 optimizer steps.
 - **Loss on the JSON only** (`completion_only_loss=True`, with prompt and completion as separate
   fields). Without this the model is also graded on re-typing the ad, which is not the task and
-  wastes capacity. `train.py` prints how many tokens the loss covers (about 11%) and asserts that the
+  wastes capacity. `train.py` prints how many tokens the loss covers (about 10%) and asserts that the
   first masked token is `{`.
 - `eval/train_log.json` has the loss for every optimizer step, the wall time and the hardware.
 
@@ -102,7 +102,7 @@ Open `jdx/scoring.py`. The rules, and why:
 
 ## 6. The three baselines
 
-`scripts/evaluate.py` runs three systems on the same 50 test ads with the same prompt and greedy
+`scripts/evaluate.py` runs three systems on the same 51 test ads with the same prompt and greedy
 decoding:
 
 1. `base_zero`: the untouched model, zero examples. Shows what training adds.
@@ -113,8 +113,8 @@ decoding:
 
 ## 7. What the bootstrap interval means
 
-Fifty test ads is a small sample. If we had drawn another 50 ads, the score would be a bit
-different. `jdx/scoring.py::bootstrap_ci` estimates how much: it draws 50 ads **with replacement**
+51 test ads is a small sample. If we had drawn another 51 ads, the score would be a bit
+different. `jdx/scoring.py::bootstrap_ci` estimates how much: it draws 51 ads **with replacement**
 from the test set, recomputes the mean, repeats 10,000 times, and reports the 2.5th and 97.5th
 percentile of those means. That range is the 95% interval.
 

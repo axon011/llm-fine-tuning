@@ -1,0 +1,25 @@
+{
+  "title": "Solutions Engineer",
+  "company": "Pinecone",
+  "location": "San Francisco",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "pre-sales",
+    "ETL",
+    "analytics",
+    "cloud technologies",
+    "SQL",
+    "SQL analytics"
+  ],
+  "nice_to_have": [
+    "AWS",
+    "Azure",
+    "GCP",
+    "Scala",
+    "Python",
+    "JavaScript"
+  ],
+  "salary": "",
+  "language": "English"
+}

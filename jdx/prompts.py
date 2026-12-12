@@ -38,16 +38,11 @@ def build_messages(jd_text: str, shots=()) -> list[dict]:
 def pick_few_shot(train_rows: list[dict], k: int = 3) -> list[dict]:
     """The k shortest training ads from k different companies (deterministic, no randomness).
 
-    Only job-board ads are used when there are enough of them, because 78% of the test ads are
-    job-board ads and the original 38 are condensed summaries with a different layout. Short ads
-    keep the few-shot prompt small enough for a 4 GB GPU; distinct companies avoid showing the
-    model the same template three times.
+    Short ads keep the few-shot prompt small enough for a 4 GB GPU; distinct companies avoid showing
+    the model the same template three times.
     """
-    pool = [r for r in train_rows if r["source"] != "original"]
-    if len({r["company_group"] for r in pool}) < k:
-        pool = train_rows
     chosen, seen = [], set()
-    for row in sorted(pool, key=lambda r: (len(r["input"]), r["id"])):
+    for row in sorted(train_rows, key=lambda r: (len(r["input"]), r["id"])):
         if row["company_group"] in seen:
             continue
         seen.add(row["company_group"])

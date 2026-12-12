@@ -1,0 +1,28 @@
+{
+  "title": "AI Infrastructure Systems Engineer",
+  "company": "Together AI",
+  "location": "Amsterdam",
+  "work_model": "flexible",
+  "seniority": "mid-level",
+  "required_skills": [
+    "distributed systems",
+    "Python",
+    "Go",
+    "Rust",
+    "Linux",
+    "Kubernetes",
+    "Terraform",
+    "Ansible"
+  ],
+  "nice_to_have": [
+    "GPU infrastructure",
+    "CUDA",
+    "NCCL",
+    "NVLink/NVSwitch",
+    "InfiniBand",
+    "RoCE",
+    "distributed storage systems"
+  ],
+  "salary": "",
+  "language": "English"
+}

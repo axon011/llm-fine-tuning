@@ -562,5 +562,191 @@
     "board": "greenhouse",
     "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
     "fetched": "2026-12-12"
+  },
+  "adyen-100-software-engineer-java": {
+    "company": "Adyen",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7095304",
+    "fetched": "2026-12-12"
+  },
+  "adyen-101-senior-implementation-engineer": {
+    "company": "Adyen",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8152859",
+    "fetched": "2026-12-12"
+  },
+  "adyen-102-implementation-engineer": {
+    "company": "Adyen",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8370587",
+    "fetched": "2026-12-12"
+  },
+  "affirm-103-software-engineer-intern-machine-learning-summer-2027-early-": {
+    "company": "Affirm",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+    "fetched": "2026-12-12"
+  },
+  "affirm-104-software-engineer-intern-summer-2027-early-career": {
+    "company": "Affirm",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+    "fetched": "2026-12-12"
+  },
+  "affirm-105-software-engineer-i-early-career-london": {
+    "company": "Affirm",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011718003",
+    "fetched": "2026-12-12"
+  },
+  "carta-106-senior-software-engineer-ii-london": {
+    "company": "Carta",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8209598003",
+    "fetched": "2026-12-12"
+  },
+  "elevenlabs-107-research-engineer": {
+    "company": "Elevenlabs",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/3d650946-5ac2-4729-9ae4-129c43fcd0b5",
+    "fetched": "2026-12-12"
+  },
+  "elevenlabs-108-audio-engineering-freelance": {
+    "company": "Elevenlabs",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/4389da7f-b5c9-4660-aaf2-d097f4caba07",
+    "fetched": "2026-12-12"
+  },
+  "elevenlabs-109-full-stack-engineer-frontend-leaning-studio": {
+    "company": "Elevenlabs",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
+    "fetched": "2026-12-12"
+  },
+  "modal-110-ml-research-intern": {
+    "company": "Modal",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a",
+    "fetched": "2026-12-12"
+  },
+  "modal-111-member-of-technical-staff-research-inference": {
+    "company": "Modal",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/modal/73c97bbc-8e27-4c5d-b38b-90b3afdb0d93",
+    "fetched": "2026-12-12"
+  },
+  "modal-112-gtm-engineer-data-platform": {
+    "company": "Modal",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
+    "fetched": "2026-12-12"
+  },
+  "pinecone-113-associate-field-engineer": {
+    "company": "Pinecone",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/pinecone/2cf3b58f-a912-497f-9bfe-84144c4a1e3d",
+    "fetched": "2026-12-12"
+  },
+  "pinecone-114-senior-staff-software-engineer-database-team": {
+    "company": "Pinecone",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/pinecone/4ef4269b-94c4-4c7c-93ee-15a882caa767",
+    "fetched": "2026-12-12"
+  },
+  "pinecone-115-solutions-engineer": {
+    "company": "Pinecone",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/pinecone/a50c376a-0216-40b2-9525-da89d47ef190",
+    "fetched": "2026-12-12"
+  },
+  "replit-116-senior-software-engineer-replit-cloud": {
+    "company": "Replit",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/replit/7fa1826e-d7fd-4837-8485-97de895ba7fc",
+    "fetched": "2026-12-12"
+  },
+  "roblox-117-principal-software-engineer-app-performance": {
+    "company": "Roblox",
+    "board": "greenhouse",
+    "url": "https://careers.roblox.com/jobs/8233354?gh_jid=8233354",
+    "fetched": "2026-12-12"
+  },
+  "roblox-118-software-engineer-engine-harmony": {
+    "company": "Roblox",
+    "board": "greenhouse",
+    "url": "https://careers.roblox.com/jobs/8243631?gh_jid=8243631",
+    "fetched": "2026-12-12"
+  },
+  "roblox-119-senior-software-engineer-build-platform": {
+    "company": "Roblox",
+    "board": "greenhouse",
+    "url": "https://careers.roblox.com/jobs/8311454?gh_jid=8311454",
+    "fetched": "2026-12-12"
+  },
+  "singlestore-121-software-engineer-intern-engine-2027": {
+    "company": "SingleStore",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
+    "fetched": "2026-12-12"
+  },
+  "singlestore-122-software-engineer-helios-new-grad-2027": {
+    "company": "SingleStore",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205389",
+    "fetched": "2026-12-12"
+  },
+  "snowflake-123-software-engineer-java-platform": {
+    "company": "Snowflake",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/snowflake/23c94498-23c8-4d6e-a1d8-4355bf605663",
+    "fetched": "2026-12-12"
+  },
+  "snowflake-124-staff-software-engineer-postgres-control-plane": {
+    "company": "Snowflake",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/snowflake/b99ba76c-0938-4a41-931b-d1fb2543126c",
+    "fetched": "2026-12-12"
+  },
+  "sumup-126-senior-android-engineer-kmp": {
+    "company": "SumUp",
+    "board": "greenhouse",
+    "url": "https://sumup.com/careers/positions/8003469002?gh_jid=8003469002",
+    "fetched": "2026-12-12"
+  },
+  "sumup-127-merchant-security-expert-with-dutch-and-english": {
+    "company": "SumUp",
+    "board": "greenhouse",
+    "url": "https://sumup.com/careers/positions/8871255002?gh_jid=8871255002",
+    "fetched": "2026-12-12"
+  },
+  "togetherai-128-ai-infrastructure-systems-engineer": {
+    "company": "Together AI",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/togetherai/jobs/4555544007",
+    "fetched": "2026-12-12"
+  },
+  "togetherai-129-solutions-architect-inference": {
+    "company": "Together AI",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/togetherai/jobs/4946442007",
+    "fetched": "2026-12-12"
+  },
+  "togetherai-130-research-intern-frontier-agents-summer-2027": {
+    "company": "Together AI",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
+    "fetched": "2026-12-12"
+  },
+  "writer-131-software-engineer-agents-uk": {
+    "company": "Writer",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/WRITER/19ebb038-e398-4a45-b40b-53333d534777",
+    "fetched": "2026-12-12"
+  },
+  "writer-132-support-engineer-uk": {
+    "company": "Writer",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/WRITER/a360adc0-5875-4627-bafa-fc4356a64399",
+    "fetched": "2026-12-12"
   }
 }

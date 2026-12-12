@@ -1,0 +1,20 @@
+{
+  "title": "Solutions Architect (Inference)",
+  "company": "Together AI",
+  "location": "London",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Python",
+    "JavaScript",
+    "Kubernetes",
+    "SLURM",
+    "Ansible",
+    "Docker",
+    "GPU technologies",
+    "open source LLMs"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

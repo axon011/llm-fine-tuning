@@ -1,0 +1,27 @@
+{
+  "title": "Associate Field Engineer",
+  "company": "Pinecone",
+  "location": "New York City",
+  "work_model": "",
+  "seniority": "entry-level",
+  "required_skills": [
+    "APIs",
+    "cloud infrastructure",
+    "data pipelines",
+    "enterprise software integrations",
+    "embeddings",
+    "similarity search",
+    "recommendation systems",
+    "RAG",
+    "Python",
+    "JavaScript"
+  ],
+  "nice_to_have": [
+    "Datadog",
+    "AWS",
+    "GCP",
+    "Azure"
+  ],
+  "salary": "",
+  "language": "English"
+}
