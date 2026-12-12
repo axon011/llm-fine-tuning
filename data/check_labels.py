@@ -93,12 +93,28 @@ def check_example(text: str, label: dict) -> list[str]:
     return flags
 
 
+# A line like "Language: English" or "Seniority: Senior" at the start of a line (optionally after a
+# bullet) and has a value is a metadata field that hands over a label. Section headings such as
+# "Nice to have:" are normal ad text and are not flagged. Ads from job boards do not have such lines;
+# the removed condensed ads had a "Language:" line.
+LEAK_LINE = re.compile(
+    r"^\s*(?:[-*]\s*)?(languages?|seniority|work[ _-]?model|work[ _-]?mode)\s*:\s*\S", re.IGNORECASE)
+
+
+def leak_lines(text: str) -> list[str]:
+    """Lines that start with "Language:", "Seniority:" or "Work model:" followed by a value."""
+    return [ln.strip() for ln in text.splitlines() if LEAK_LINE.match(ln)]
+
+
 def main() -> int:
     notes_path = DATA / "label_review_notes.json"
     notes = json.loads(notes_path.read_text(encoding="utf-8")) if notes_path.exists() else {}
     bad = 0
     for txt in sorted((DATA / "raw").glob("*.txt")):
         label = json.loads(txt.with_suffix(".json").read_text(encoding="utf-8"))
+        for ln in leak_lines(txt.read_text(encoding="utf-8")):
+            bad += 1
+            print(f"{txt.stem}: line gives away a label: {ln!r}")
         for flag in check_example(txt.read_text(encoding="utf-8"), label):
             if flag in notes.get(txt.stem, []):
                 continue
