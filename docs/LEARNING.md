@@ -14,9 +14,9 @@ File: `jdx/schema.py` lists the fields and the allowed values.
 
 ## 1. The data and why the split is by company
 
-- `data/raw/*.txt` are the ads, `data/raw/*.json` are the answers (labels). 38 ads are the original
-  ones, 94 were fetched from public job-board APIs by `data/fetch_ads.py` (`data/sources.json` has the
-  URL and fetch date of each).
+- `data/raw/*.txt` are the ads, `data/raw/*.json` are the answers (labels). All 125 ads were fetched
+  from public Greenhouse and Ashby job-board APIs by `data/fetch_ads.py` (`data/sources.json` has the
+  board, URL and fetch date of each).
 - The labels were drafted and checked by a language model, not by a person. `data/LABELLING.md` says
   how, and `data/check_labels.py` (`check_example`) re-checks every label against its ad. This is a
   limit: the "gold" answers can contain mistakes. `data/LABEL_REVIEW.md` lists 20 test ads for you

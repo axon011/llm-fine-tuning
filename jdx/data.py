@@ -18,7 +18,7 @@ MIN_TEST = 50
 
 
 def company_group(name: str) -> str:
-    """'Mistral AI' and 'mistral-ai' land in the same group; used to keep a company on one side."""
+    """'Acme AI' and 'acme-ai' land in the same group; used to keep a company on one side."""
     return re.sub(r"[^a-z0-9]+", "", name.lower())
 
 
