@@ -179,7 +179,7 @@ Text: `data/raw/harvey-036-staff-software-engineer-full-stack.txt` · [ashby ad]
 | title | Staff Software Engineer, Full Stack |
 | company | Harvey |
 | location | San Francisco |
-| work_model | (empty) |
+| work_model | on-site |
 | seniority | senior |
 | required_skills | React, TypeScript, CSS, TailwindCSS, Python |
 | nice_to_have | early-stage startups |
