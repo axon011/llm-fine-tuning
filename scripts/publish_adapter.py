@@ -38,6 +38,7 @@ def build_model_card(repo_id: str, results: dict, log: dict) -> str:
     a = log["args"]
     hw = log["hardware"]
     mean = results["systems"]["finetuned"]["strict"]["mean_of_fields"]
+    hr = results["systems"]["header_rule"]["strict"]["mean_of_fields"]
     return f"""---
 base_model: Qwen/Qwen2-0.5B-Instruct
 library_name: peft
@@ -54,6 +55,11 @@ A LoRA adapter for Qwen2-0.5B-Instruct that reads one job ad and returns a JSON 
 
 Code, data, evaluation and the failure analysis: https://github.com/axon011/llm-fine-tuning
 
+**Read this first.** Every ad starts with its title, company and location, so a rule with no model that
+copies those three lines (and says the language is English) scores {hr["mean"]:.2f} on the nine fields. This
+adapter scores {mean["mean"]:.2f}. The gain over the rule is {mean["mean"] - hr["mean"]:.2f}; compare against the rule, not only
+against the untrained base model.
+
 ## How to use
 
 ```python
@@ -67,7 +73,8 @@ tok = AutoTokenizer.from_pretrained("Qwen/Qwen2-0.5B-Instruct")
 ```
 
 Use the system prompt and chat template from `jdx/prompts.py` in the GitHub repo (`build_messages`) and
-decode greedily. A different prompt will score worse than the numbers below.
+decode greedily. A different prompt will score worse than the numbers below. The prompt's example salary was
+changed to a value that appears nowhere in the data, and this adapter was trained with that version.
 
 ## Training data
 
@@ -99,6 +106,8 @@ intervals over test ads. Mean over the nine fields for this adapter: {mean["mean
 
 - {log["n_train_examples"]} training ads and {results["n_test"]} test ads from a few dozen companies; one training run, one
   seed. The intervals cover only the choice of test ads.
+- The 3-shot baseline repeats itself until it hits the token limit on most ads (see the generation table),
+  so it is a weak baseline and the base-model comparison is the least informative one above.
 - It leaves `work_model` empty on almost every ad that states one, and it often gets `seniority` wrong
   (counts in `eval/error_breakdown.json` in the repo).
 - Nearly all test ads are in English and most have no salary, so the `language` and `salary` scores say
