@@ -128,10 +128,10 @@ Three real examples (ad id, what the ad says, gold, prediction):
 
 ## What changed since the first version of this evaluation
 
-The first version of this repo's repair used 132 ads, including 38 condensed ads from the owner's own job
-search. Those ads were removed from the current files (they stay in git history), replaced by 31 more
-public board ads, and everything was relabelled, re-split, retrained and re-evaluated. The results above
-are only from the current data.
+The first version of this repair used 132 ads, 38 of them condensed summaries with no source URL, 24 of
+which carried a `Language:` line that gave the label away. Those ads were removed from the current files
+(they stay in git history) and replaced by 31 more public board ads. Everything was then relabelled,
+re-split, retrained and re-evaluated. The results above are only from the current data.
 
 ## Old claims that no longer hold
 
