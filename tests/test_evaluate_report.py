@@ -114,4 +114,4 @@ def test_header_rule_scores_one_on_header_fields_and_zero_on_a_skills_field(tmp_
     assert s["strict"]["location"]["mean"] == 1.0
     assert s["strict"]["required_skills"]["mean"] == 0.0
     # empty gold fields and English are right: work_model, seniority, nice_to_have, salary, language
-    assert s["strict"]["mean_of_non_header_fields"]["mean"] == 5 / 6
+    assert s["strict"]["mean_of_non_header_fields"]["mean"] == round(5 / 6, 4)
