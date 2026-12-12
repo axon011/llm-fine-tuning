@@ -1,122 +1,63 @@
-"""
-Run inference with the fine-tuned JD extractor model.
+"""Extract the nine fields from one job ad with the fine-tuned adapter.
 
-Usage:
-    python scripts/inference.py --input "paste JD text here"
     python scripts/inference.py --file data/raw/sunhat.txt
-    python scripts/inference.py --interactive
+    python scripts/inference.py --input "paste the ad text here"
+
+Uses the same chat template, system prompt, 4-bit loading and greedy decoding as scripts/evaluate.py,
+so what you see here is what was scored.
 """
 
 import argparse
 import json
+import sys
+from pathlib import Path
 
-import torch
-from peft import PeftModel
-from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-SYSTEM_PROMPT = "Extract structured information from the following job description. Return valid JSON with these fields: title, company, location, work_model, seniority, required_skills (list), nice_to_have (list), salary, language."
+import torch  # noqa: E402
+from peft import PeftModel  # noqa: E402
+from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig  # noqa: E402
+
+from jdx.parsing import parse_lenient  # noqa: E402
+from jdx.prompts import build_messages  # noqa: E402
 
 
-def load_model(base_model: str, adapter_path: str):
-    """Load base model + LoRA adapter."""
-    print(f"Loading {base_model} + adapter from {adapter_path}...")
-
-    bnb_config = BitsAndBytesConfig(
+def load_model(base_model: str, adapter: str):
+    bnb = BitsAndBytesConfig(
         load_in_4bit=True,
         bnb_4bit_quant_type="nf4",
-        bnb_4bit_compute_dtype=torch.float16,
+        bnb_4bit_use_double_quant=True,
+        bnb_4bit_compute_dtype=torch.float32,
     )
-
-    model = AutoModelForCausalLM.from_pretrained(
-        base_model,
-        quantization_config=bnb_config,
-        device_map="auto",
-    )
-
-    model = PeftModel.from_pretrained(model, adapter_path)
-    tokenizer = AutoTokenizer.from_pretrained(adapter_path)
-
-    return model, tokenizer
+    model = AutoModelForCausalLM.from_pretrained(base_model, quantization_config=bnb, device_map={"": 0})
+    model = PeftModel.from_pretrained(model, adapter)
+    return model.eval(), AutoTokenizer.from_pretrained(base_model)
 
 
-def extract(model, tokenizer, jd_text: str, max_new_tokens: int = 512) -> str:
-    """Run inference on a single JD."""
-    prompt = (
-        f"### Instruction:\n{SYSTEM_PROMPT}\n\n"
-        f"### Input:\n{jd_text.strip()}\n\n"
-        f"### Response:\n"
-    )
-
-    inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
-
+def extract(model, tokenizer, jd_text: str, max_new_tokens: int = 640) -> str:
+    text = tokenizer.apply_chat_template(
+        build_messages(jd_text), tokenize=False, add_generation_prompt=True)
+    enc = tokenizer(text, return_tensors="pt").to(model.device)
     with torch.no_grad():
-        outputs = model.generate(
-            **inputs,
-            max_new_tokens=max_new_tokens,
-            temperature=0.1,
-            do_sample=True,
-            top_p=0.95,
-            repetition_penalty=1.15,
-        )
-
-    response = tokenizer.decode(outputs[0], skip_special_tokens=True)
-
-    # Extract only the response part
-    if "### Response:" in response:
-        response = response.split("### Response:")[-1].strip()
-
-    return response
-
-
-def parse_args():
-    p = argparse.ArgumentParser()
-    p.add_argument("--base_model", default="Qwen/Qwen2-0.5B-Instruct")
-    p.add_argument("--adapter", default="output/jd-extractor-qwen-0.5b-v2")
-    p.add_argument("--input", type=str, help="JD text to extract from")
-    p.add_argument("--file", type=str, help="Path to JD text file")
-    p.add_argument("--interactive", action="store_true", help="Interactive mode")
-    return p.parse_args()
+        out = model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=False,
+                             pad_token_id=tokenizer.pad_token_id)
+    return tokenizer.decode(out[0, enc["input_ids"].shape[1]:], skip_special_tokens=True)
 
 
 def main():
-    args = parse_args()
-    model, tokenizer = load_model(args.base_model, args.adapter)
+    p = argparse.ArgumentParser()
+    p.add_argument("--base_model", default="Qwen/Qwen2-0.5B-Instruct")
+    p.add_argument("--adapter", default="output/jd-extractor-qwen-0.5b-v3")
+    src = p.add_mutually_exclusive_group(required=True)
+    src.add_argument("--input", help="ad text")
+    src.add_argument("--file", help="path to a text file with the ad")
+    args = p.parse_args()
 
-    if args.file:
-        jd_text = open(args.file, encoding="utf-8").read()
-        result = extract(model, tokenizer, jd_text)
-        print(result)
-
-    elif args.input:
-        result = extract(model, tokenizer, args.input)
-        print(result)
-
-    elif args.interactive:
-        print("Interactive mode. Paste JD text, then press Enter twice to extract.")
-        print("Type 'quit' to exit.\n")
-        while True:
-            lines = []
-            print("--- Paste JD (double Enter to submit) ---")
-            while True:
-                line = input()
-                if line == "":
-                    if lines and lines[-1] == "":
-                        break
-                    lines.append(line)
-                elif line.lower() == "quit":
-                    return
-                else:
-                    lines.append(line)
-
-            jd_text = "\n".join(lines).strip()
-            if jd_text:
-                result = extract(model, tokenizer, jd_text)
-                print("\n--- Extracted ---")
-                print(result)
-                print()
-
-    else:
-        print("Provide --input, --file, or --interactive")
+    jd = args.input if args.input else Path(args.file).read_text(encoding="utf-8")
+    model, tok = load_model(args.base_model, args.adapter)
+    raw = extract(model, tok, jd)
+    obj = parse_lenient(raw)
+    print(json.dumps(obj, indent=2, ensure_ascii=False) if obj is not None else f"NOT VALID JSON:\n{raw}")
 
 
 if __name__ == "__main__":
