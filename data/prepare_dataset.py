@@ -19,9 +19,8 @@ def main():
     rows = load_examples()
     train, test = split_by_company(rows)
     write_split(train, test)
-    n_old = sum(r["source"] == "original" for r in test)
-    print(f"{len(rows)} ads -> train {len(train)}, test {len(test)} "
-          f"({n_old} of the test ads are original, {len(test) - n_old} from job boards)")
+    print(f"{len(rows)} ads -> train {len(train)} ({len({r['company_group'] for r in train})} companies), "
+          f"test {len(test)} ({len({r['company_group'] for r in test})} companies)")
 
 
 if __name__ == "__main__":

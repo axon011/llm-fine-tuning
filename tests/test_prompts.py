@@ -24,7 +24,7 @@ def test_messages_zero_shot_and_few_shot_layout():
 
 def _rows():
     rows = []
-    for i, (g, src, n) in enumerate([("a", "original", 5), ("b", "ashby", 30), ("b", "ashby", 10),
+    for i, (g, src, n) in enumerate([("a", "lever", 5), ("b", "ashby", 30), ("b", "ashby", 10),
                                      ("c", "greenhouse", 20), ("d", "greenhouse", 40)]):
         rows.append({"id": f"r{i}", "company_group": g, "source": src, "input": "x" * n})
     return rows
@@ -32,5 +32,6 @@ def _rows():
 
 def test_few_shot_is_shortest_distinct_company_board_ads_and_deterministic():
     picked = pick_few_shot(_rows(), 3)
-    assert [r["id"] for r in picked] == ["r2", "r3", "r4"]   # 'a' is original, b appears once
+    # r0 (lever, 5 chars) is shortest; r1 is skipped because r2 is the shorter 'b' ad
+    assert [r["id"] for r in picked] == ["r0", "r2", "r3"]
     assert picked == pick_few_shot(list(reversed(_rows())), 3)

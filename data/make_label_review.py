@@ -32,9 +32,8 @@ def main():
            "Your verdict (tick one per ad, note what is wrong): `[ ] ok` / `[ ] fix`", ""]
     for i, name in enumerate(picked, 1):
         r = rows[name]
-        src = sources.get(name)
-        where = f"[{src['board']} ad]({src['url']}), fetched {src['fetched']}" if src else \
-            "original condensed ad (no source URL)"
+        src = sources[name]
+        where = f"[{src['board']} ad]({src['url']}), fetched {src['fetched']}"
         out += [f"## {i}. {name}", "",
                 f"Text: `data/raw/{name}.txt` · {where}", "", "| field | label |", "|---|---|"]
         for f in FIELDS:
