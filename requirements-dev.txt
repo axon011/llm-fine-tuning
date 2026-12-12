@@ -1,3 +1,6 @@
--r requirements.txt
+# What CI installs: enough to lint and run the tests on a CPU runner. No torch, no GPU.
+-r requirements-api.txt
+httpx==0.28.1
+numpy==2.4.6
 pytest==8.3.2
 ruff==0.17.7
