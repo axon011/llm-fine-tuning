@@ -1,0 +1,25 @@
+{
+  "title": "Software Engineer, Frontend, Growth",
+  "company": "Ramp",
+  "location": "New York, NY (HQ)",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "React",
+    "CSS",
+    "Next.js",
+    "Tailwind",
+    "responsive design",
+    "component library"
+  ],
+  "nice_to_have": [
+    "SEO",
+    "GSAP",
+    "web animations",
+    "3D libraries",
+    "CMS",
+    "Sanity"
+  ],
+  "salary": "",
+  "language": "English"
+}

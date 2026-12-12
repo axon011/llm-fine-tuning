@@ -1,0 +1,22 @@
+{
+  "title": "Staff Software Engineer",
+  "company": "Coinbase",
+  "location": "Remote - Israel",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "applied cryptography",
+    "Key Management Systems",
+    "Hardware Security Modules",
+    "Golang",
+    "Java",
+    "C++",
+    "Rust",
+    "distributed systems"
+  ],
+  "nice_to_have": [
+    "Multi-Party Computation"
+  ],
+  "salary": "",
+  "language": "English"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Senior Software Engineer, Frontend",
+  "company": "Brex",
+  "location": "San Francisco, California, United States",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "ES6+",
+    "React",
+    "TypeScript",
+    "Webpack",
+    "client-side code"
+  ],
+  "nice_to_have": [
+    "React Native",
+    "design tools"
+  ],
+  "salary": "192,000-240,000 USD",
+  "language": "English"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Senior Software Engineer, Product",
+  "company": "Brex",
+  "location": "São Paulo, São Paulo, Brazil",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "Java",
+    "Kotlin",
+    "Python",
+    "SQL",
+    "NoSQL",
+    "scalable backend systems"
+  ],
+  "nice_to_have": [
+    "functional programming languages"
+  ],
+  "salary": "",
+  "language": "English"
+}

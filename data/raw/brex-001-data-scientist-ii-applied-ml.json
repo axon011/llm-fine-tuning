@@ -1,0 +1,23 @@
+{
+  "title": "Data Scientist II, Applied ML",
+  "company": "Brex",
+  "location": "São Paulo, São Paulo, Brazil",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "Python",
+    "SQL",
+    "ML frameworks",
+    "hypothesis testing",
+    "A/B testing",
+    "API development",
+    "machine learning"
+  ],
+  "nice_to_have": [
+    "real-time models",
+    "risk domain",
+    "fintech"
+  ],
+  "salary": "",
+  "language": "English"
+}

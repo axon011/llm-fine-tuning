@@ -1,0 +1,31 @@
+{
+  "title": "Platform Engineer, Managed Postgres",
+  "company": "Supabase",
+  "location": "Remote, AMER",
+  "work_model": "remote",
+  "seniority": "mid-level",
+  "required_skills": [
+    "distributed systems",
+    "TypeScript",
+    "Go",
+    "AWS",
+    "container orchestration",
+    "multi-tenant architectures",
+    "API design",
+    "data modelling",
+    "networking",
+    "Infrastructure as Code",
+    "Pulumi"
+  ],
+  "nice_to_have": [
+    "Postgres internals",
+    "logical replication",
+    "CDC pipelines",
+    "service meshes",
+    "zero-trust networking",
+    "performance engineering",
+    "open source contributions"
+  ],
+  "salary": "",
+  "language": "English"
+}

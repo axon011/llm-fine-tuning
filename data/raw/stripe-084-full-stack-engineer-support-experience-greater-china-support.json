@@ -1,0 +1,25 @@
+{
+  "title": "Full Stack Engineer, Support Experience (Greater China Support)",
+  "company": "Stripe",
+  "location": "US",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "full-stack engineering",
+    "front-end",
+    "React",
+    "Ruby"
+  ],
+  "nice_to_have": [
+    "third-party platform APIs",
+    "real-time communication systems",
+    "messaging infrastructure",
+    "gRPC",
+    "GraphQL",
+    "Docker",
+    "Kubernetes",
+    "AWS"
+  ],
+  "salary": "",
+  "language": "Mandarin + English"
+}

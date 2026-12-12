@@ -1,0 +1,20 @@
+{
+  "title": "Software Engineer II, Frontend (Banking)",
+  "company": "Brex",
+  "location": "San Francisco, California, United States",
+  "work_model": "hybrid",
+  "seniority": "mid-level",
+  "required_skills": [
+    "ES6+",
+    "React",
+    "GraphQL",
+    "Webpack",
+    "Vite",
+    "React Native",
+    "cross-browser compatibility",
+    "client-side code"
+  ],
+  "nice_to_have": [],
+  "salary": "152,000-190,000 USD",
+  "language": "English"
+}

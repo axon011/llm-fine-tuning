@@ -1,0 +1,22 @@
+{
+  "title": "Senior Full Stack Engineer, Credit Cards",
+  "company": "Robinhood",
+  "location": "Menlo Park, CA; New York, NY",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "React",
+    "React Native",
+    "backend systems",
+    "distributed systems",
+    "API design",
+    "data models"
+  ],
+  "nice_to_have": [
+    "fintech",
+    "payments",
+    "banking"
+  ],
+  "salary": "196,000-230,000 USD",
+  "language": "English"
+}

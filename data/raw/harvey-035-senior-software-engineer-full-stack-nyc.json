@@ -1,0 +1,21 @@
+{
+  "title": "Senior Software Engineer, Full Stack - NYC",
+  "company": "Harvey",
+  "location": "New York",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "React",
+    "TypeScript",
+    "CSS",
+    "TailwindCSS",
+    "Python",
+    "PWA",
+    "backend platforms"
+  ],
+  "nice_to_have": [
+    "early-stage startups"
+  ],
+  "salary": "200,000-260,000 USD",
+  "language": "English"
+}

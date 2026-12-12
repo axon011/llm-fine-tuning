@@ -1,0 +1,29 @@
+{
+  "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+  "company": "Dropbox",
+  "location": "Remote - US: Select locations",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "Atlassian Cloud",
+    "Jira Cloud",
+    "Jira Service Management",
+    "JSM workflows",
+    "REST APIs",
+    "webhooks",
+    "scripting",
+    "automation"
+  ],
+  "nice_to_have": [
+    "JSM Assets",
+    "CMDB",
+    "ServiceNow",
+    "Rovo",
+    "Python",
+    "Groovy",
+    "JavaScript",
+    "ScriptRunner"
+  ],
+  "salary": "162,200-219,400 USD",
+  "language": "English"
+}

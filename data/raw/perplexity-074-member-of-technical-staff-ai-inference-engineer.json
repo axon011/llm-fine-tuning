@@ -1,0 +1,30 @@
+{
+  "title": "Member of Technical Staff (AI Inference Engineer)",
+  "company": "Perplexity",
+  "location": "San Francisco",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "GPU programming",
+    "CUDA",
+    "Triton",
+    "CUTLASS",
+    "LLM architectures",
+    "distributed systems",
+    "Rust",
+    "Python",
+    "PyTorch",
+    "JAX",
+    "TensorFlow",
+    "inference optimization"
+  ],
+  "nice_to_have": [
+    "PyTorch internals",
+    "NCCL",
+    "quantization",
+    "Nsight",
+    "Kubernetes"
+  ],
+  "salary": "",
+  "language": "English"
+}

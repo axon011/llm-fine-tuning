@@ -1,0 +1,19 @@
+{
+  "title": "Software Engineer 3, Query Optimization",
+  "company": "MongoDB",
+  "location": "Dublin, Ireland",
+  "work_model": "hybrid",
+  "seniority": "mid-level",
+  "required_skills": [
+    "data structures",
+    "algorithms",
+    "software design",
+    "large code bases"
+  ],
+  "nice_to_have": [
+    "database systems",
+    "query engines"
+  ],
+  "salary": "",
+  "language": "English"
+}

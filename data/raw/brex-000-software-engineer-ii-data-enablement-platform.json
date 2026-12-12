@@ -1,0 +1,25 @@
+{
+  "title": "Software Engineer II, Data Enablement Platform",
+  "company": "Brex",
+  "location": "San Francisco, California, United States",
+  "work_model": "hybrid",
+  "seniority": "mid-level",
+  "required_skills": [
+    "Snowflake",
+    "Flink",
+    "Airflow",
+    "dbt",
+    "CDC",
+    "Kotlin",
+    "Python",
+    "Kafka",
+    "data platform",
+    "backend engineering"
+  ],
+  "nice_to_have": [
+    "data architecture",
+    "data strategy"
+  ],
+  "salary": "152,000-190,000 USD",
+  "language": "English"
+}
