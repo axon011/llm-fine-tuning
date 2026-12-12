@@ -4,7 +4,7 @@ Labels were written and checked by an AI model, not a person (see `LABELLING.md`
 below, open the text file and compare. Look for: a skill in the ad that the label misses, a
 label item the ad does not support, a wrong work model, seniority, salary or language.
 
-Sample: seed 7, 20 of 50 test ads, listed alphabetically.
+Sample: seed 7, 20 of 51 test ads, listed alphabetically.
 
 Your verdict (tick one per ad, note what is wrong): `[ ] ok` / `[ ] fix`
 
@@ -80,290 +80,290 @@ Text: `data/raw/brex-005-software-engineer-ii-frontend-banking.txt` · [greenhou
 
 `[ ] ok`  `[ ] fix`: 
 
-## 5. coinbase-006-staff-software-engineer
+## 5. carta-106-senior-software-engineer-ii-london
 
-Text: `data/raw/coinbase-006-staff-software-engineer.txt` · [greenhouse ad](https://www.coinbase.com/careers/positions/8021650?gh_jid=8021650), fetched 2026-12-12
+Text: `data/raw/carta-106-senior-software-engineer-ii-london.txt` · [greenhouse ad](https://job-boards.greenhouse.io/carta/jobs/8209598003), fetched 2026-12-12
 
 | field | label |
 |---|---|
-| title | Staff Software Engineer |
-| company | Coinbase |
-| location | Remote - Israel |
-| work_model | remote |
+| title | Senior Software Engineer II, London |
+| company | Carta |
+| location | London, England, United Kingdom |
+| work_model | (empty) |
 | seniority | senior |
-| required_skills | applied cryptography, Key Management Systems, Hardware Security Modules, Golang, Java, C++, Rust, distributed systems |
-| nice_to_have | Multi-Party Computation |
+| required_skills | Python, Django, React, Postgres, Kafka |
+| nice_to_have | (empty) |
 | salary | (empty) |
 | language | English |
 
 `[ ] ok`  `[ ] fix`: 
 
-## 6. coinbase-009-senior-data-scientist-platform
+## 6. databricks-014-sr-technical-solutions-engineer-platform-support
 
-Text: `data/raw/coinbase-009-senior-data-scientist-platform.txt` · [greenhouse ad](https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184), fetched 2026-12-12
+Text: `data/raw/databricks-014-sr-technical-solutions-engineer-platform-support.txt` · [greenhouse ad](https://databricks.com/company/careers/open-positions/job?gh_jid=8337391002), fetched 2026-12-12
 
 | field | label |
 |---|---|
-| title | Senior Data Scientist, Platform |
-| company | Coinbase |
-| location | Remote - USA |
-| work_model | remote |
+| title | Sr. Technical Solutions Engineer - Platform (Support) |
+| company | Databricks |
+| location | Tokyo, Japan |
+| work_model | (empty) |
 | seniority | senior |
-| required_skills | SQL, Python, modeling frameworks |
+| required_skills | Python, Java, Scala, SQL, Linux/Unix administration, AWS, Azure, GCP, distributed big data computing |
 | nice_to_have | (empty) |
-| salary | 180,370-212,200 USD |
-| language | English |
+| salary | (empty) |
+| language | Japanese + English |
 
 `[ ] ok`  `[ ] fix`: 
 
-## 7. dhl
+## 7. datadog-018-senior-software-engineer-distributed-systems
 
-Text: `data/raw/dhl.txt` · original condensed ad (no source URL)
+Text: `data/raw/datadog-018-senior-software-engineer-distributed-systems.txt` · [greenhouse ad](https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111), fetched 2026-12-12
 
 | field | label |
 |---|---|
-| title | Associate Data Scientist AI |
-| company | DHL Data & AI |
-| location | Bonn, Germany |
+| title | Senior Software Engineer - Distributed Systems |
+| company | Datadog |
+| location | Paris, France |
 | work_model | hybrid |
-| seniority | entry-level |
-| required_skills | Python, R, SQL, RAG, agent orchestration, machine learning, statistical analysis |
-| nice_to_have | Java, version control, testing, code reviews |
+| seniority | senior |
+| required_skills | Go, Java, Rust, C++, backend programming |
+| nice_to_have | (empty) |
 | salary | (empty) |
 | language | English |
 
 `[ ] ok`  `[ ] fix`: 
 
-## 8. duolingo-029-senior-ios-engineer
+## 8. decagon-020-senior-solutions-engineer
 
-Text: `data/raw/duolingo-029-senior-ios-engineer.txt` · [greenhouse ad](https://careers.duolingo.com/jobs/8393272002?gh_jid=8393272002), fetched 2026-12-12
-
-| field | label |
-|---|---|
-| title | Senior iOS Engineer |
-| company | Duolingo |
-| location | New York, NY; Pittsburgh, PA |
-| work_model | (empty) |
-| seniority | senior |
-| required_skills | Swift, data structures, algorithms, software design |
-| nice_to_have | iOS, Cocoa Touch, multithreaded programming, unit testing, iOS SDK performance tools |
-| salary | 177,700-240,400 USD |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 9. duolingo-034-ai-research-intern-phd
-
-Text: `data/raw/duolingo-034-ai-research-intern-phd.txt` · [greenhouse ad](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002), fetched 2026-12-12
+Text: `data/raw/decagon-020-senior-solutions-engineer.txt` · [ashby ad](https://jobs.ashbyhq.com/decagon/63dd8fb8-8c5b-44e4-8371-5ad453b56eb8), fetched 2026-12-12
 
 | field | label |
 |---|---|
-| title | AI Research Intern (PhD) |
-| company | Duolingo |
-| location | New York, NY; Pittsburgh, PA |
-| work_model | (empty) |
-| seniority | entry-level |
-| required_skills | AI systems, Python, Java, Scala, C/C++ |
-| nice_to_have | (empty) |
-| salary | 67-69 USD per hour |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 10. harvey-036-staff-software-engineer-full-stack
-
-Text: `data/raw/harvey-036-staff-software-engineer-full-stack.txt` · [ashby ad](https://jobs.ashbyhq.com/harvey/22635945-1052-45e7-9b13-f94aabce8e9b), fetched 2026-12-12
-
-| field | label |
-|---|---|
-| title | Staff Software Engineer, Full Stack |
-| company | Harvey |
+| title | Senior Solutions Engineer |
+| company | Decagon |
 | location | San Francisco |
 | work_model | on-site |
 | seniority | senior |
-| required_skills | React, TypeScript, CSS, TailwindCSS, Python |
-| nice_to_have | early-stage startups |
-| salary | 231,000-314,350 USD |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 11. harvey-038-staff-software-engineer-full-stack-nyc
-
-Text: `data/raw/harvey-038-staff-software-engineer-full-stack-nyc.txt` · [ashby ad](https://jobs.ashbyhq.com/harvey/8e513820-55f8-4cbd-8bdd-28a67992469c), fetched 2026-12-12
-
-| field | label |
-|---|---|
-| title | Staff Software Engineer, Full Stack - NYC |
-| company | Harvey |
-| location | New York |
-| work_model | (empty) |
-| seniority | senior |
-| required_skills | SaaS, PWA, backend platforms |
-| nice_to_have | early-stage startups |
-| salary | 231,000-340,000 USD |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 12. harvey-039-staff-software-engineer-backend-nyc
-
-Text: `data/raw/harvey-039-staff-software-engineer-backend-nyc.txt` · [ashby ad](https://jobs.ashbyhq.com/harvey/b774c88e-5d8f-48d3-aed7-948f2e4292b7), fetched 2026-12-12
-
-| field | label |
-|---|---|
-| title | Staff Software Engineer, Backend - NYC |
-| company | Harvey |
-| location | New York |
-| work_model | on-site |
-| seniority | senior |
-| required_skills | React, TypeScript, CSS, TailwindCSS, Python |
-| nice_to_have | early-stage startups |
-| salary | 231,000-340,000 USD |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 13. harvey-040-staff-software-engineer-full-stack-frontend
-
-Text: `data/raw/harvey-040-staff-software-engineer-full-stack-frontend.txt` · [ashby ad](https://jobs.ashbyhq.com/harvey/d18248c2-06dc-4e04-9ba6-965cfa9ba72b), fetched 2026-12-12
-
-| field | label |
-|---|---|
-| title | Staff Software Engineer, Full Stack (Frontend) |
-| company | Harvey |
-| location | San Francisco |
-| work_model | (empty) |
-| seniority | senior |
-| required_skills | React, TypeScript, CSS, TailwindCSS, Python |
-| nice_to_have | early-stage startups |
-| salary | 231,000-314,350 USD |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 14. mistral-fullstack
-
-Text: `data/raw/mistral-fullstack.txt` · original condensed ad (no source URL)
-
-| field | label |
-|---|---|
-| title | Applied AI Engineer, Fullstack Software Engineer |
-| company | Mistral AI |
-| location | Paris / Marseille / London / Luxembourg / Lausanne / Amsterdam |
-| work_model | hybrid |
-| seniority | mid-level |
-| required_skills | Python, TypeScript, React, Next.js, Vue.js, Node.js, design patterns, data structures, algorithms |
-| nice_to_have | LLM/GenAI models, open-source contributions |
+| required_skills | sales engineering, generative AI, GTM systems |
+| nice_to_have | AI sales engineering |
 | salary | (empty) |
 | language | English |
 
 `[ ] ok`  `[ ] fix`: 
 
-## 15. percepta
+## 9. lyft-047-software-engineer-intern-frontend-summer-2027
 
-Text: `data/raw/percepta.txt` · original condensed ad (no source URL)
+Text: `data/raw/lyft-047-software-engineer-intern-frontend-summer-2027.txt` · [greenhouse ad](https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002), fetched 2026-12-12
 
 | field | label |
 |---|---|
-| title | Applied AI Engineer |
-| company | Percepta |
-| location | London, European Union |
-| work_model | on-site |
+| title | Software Engineer Intern, Frontend (Summer 2027) |
+| company | Lyft |
+| location | Mexico City, Mexico |
+| work_model | (empty) |
+| seniority | entry-level |
+| required_skills | CS fundamentals, JavaScript, CSS, HTML, React, real-time technology problems, open source, databases |
+| nice_to_have | (empty) |
+| salary | (empty) |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 10. modal-110-ml-research-intern
+
+Text: `data/raw/modal-110-ml-research-intern.txt` · [ashby ad](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | ML Research Intern |
+| company | Modal |
+| location | New York |
+| work_model | (empty) |
+| seniority | entry-level |
+| required_skills | reinforcement learning, machine learning, foundation models, distributed training, large-scale inference, multi-GPU environments |
+| nice_to_have | (empty) |
+| salary | (empty) |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 11. modal-112-gtm-engineer-data-platform
+
+Text: `data/raw/modal-112-gtm-engineer-data-platform.txt` · [ashby ad](https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | GTM Engineer - Data Platform |
+| company | Modal |
+| location | New York |
+| work_model | (empty) |
 | seniority | (empty) |
-| required_skills | (empty) |
-| nice_to_have | LangGraph, Mastra, Agents SDK, RAG pipelines, multi-step agents, Python, TypeScript, AWS, GCP, Azure, DevOps |
-| salary | 185,000-230,000 GBP |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 16. perplexity-073-member-of-technical-staff-enterprise-security-engineer
-
-Text: `data/raw/perplexity-073-member-of-technical-staff-enterprise-security-engineer.txt` · [ashby ad](https://jobs.ashbyhq.com/Perplexity/4c316774-abea-47d9-b681-5fdc005e4229), fetched 2026-12-12
-
-| field | label |
-|---|---|
-| title | Member of Technical Staff (Enterprise Security Engineer) |
-| company | Perplexity |
-| location | San Francisco |
-| work_model | (empty) |
-| seniority | mid-level |
-| required_skills | identity providers, SSO, SCIM, MFA, SaaS security, endpoint security, EDR, MDM, SIEM, Python, Go |
-| nice_to_have | infrastructure-as-code, AI tools security |
+| required_skills | SQL, Python, Snowflake, dbt, Hex, CRM architecture, AI coding tools |
+| nice_to_have | usage-based businesses |
 | salary | (empty) |
 | language | English |
 
 `[ ] ok`  `[ ] fix`: 
 
-## 17. perplexity-074-member-of-technical-staff-ai-inference-engineer
+## 12. pinecone-113-associate-field-engineer
 
-Text: `data/raw/perplexity-074-member-of-technical-staff-ai-inference-engineer.txt` · [ashby ad](https://jobs.ashbyhq.com/Perplexity/8a976851-9bef-4b07-8d36-567fa9540aef), fetched 2026-12-12
+Text: `data/raw/pinecone-113-associate-field-engineer.txt` · [ashby ad](https://jobs.ashbyhq.com/pinecone/2cf3b58f-a912-497f-9bfe-84144c4a1e3d), fetched 2026-12-12
 
 | field | label |
 |---|---|
-| title | Member of Technical Staff (AI Inference Engineer) |
-| company | Perplexity |
-| location | San Francisco |
+| title | Associate Field Engineer |
+| company | Pinecone |
+| location | New York City |
 | work_model | (empty) |
-| seniority | mid-level |
-| required_skills | GPU programming, CUDA, Triton, CUTLASS, LLM architectures, distributed systems, Rust, Python, PyTorch, JAX, TensorFlow, inference optimization |
-| nice_to_have | PyTorch internals, NCCL, quantization, Nsight, Kubernetes |
-| salary | (empty) |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 18. ramp-079-software-engineer-frontend-growth
-
-Text: `data/raw/ramp-079-software-engineer-frontend-growth.txt` · [ashby ad](https://jobs.ashbyhq.com/ramp/7cd46077-05fe-4cd7-816f-5528638342f1), fetched 2026-12-12
-
-| field | label |
-|---|---|
-| title | Software Engineer, Frontend, Growth |
-| company | Ramp |
-| location | New York, NY (HQ) |
-| work_model | (empty) |
-| seniority | mid-level |
-| required_skills | React, CSS, Next.js, Tailwind, responsive design, component library |
-| nice_to_have | SEO, GSAP, web animations, 3D libraries, CMS, Sanity |
-| salary | (empty) |
-| language | English |
-
-`[ ] ok`  `[ ] fix`: 
-
-## 19. tpe
-
-Text: `data/raw/tpe.txt` · original condensed ad (no source URL)
-
-| field | label |
-|---|---|
-| title | AI Engineer |
-| company | TPE Consulting |
-| location | Germany |
-| work_model | flexible |
 | seniority | entry-level |
-| required_skills | Python, TensorFlow, PyTorch, AWS, GCP, Azure |
-| nice_to_have | LLMs, generative AI, MLOps, Docker, Kubernetes |
-| salary | 90,000-150,000 EUR |
+| required_skills | APIs, cloud infrastructure, data pipelines, enterprise software integrations, embeddings, similarity search, recommendation systems, RAG, Python, JavaScript |
+| nice_to_have | Datadog, AWS, GCP, Azure |
+| salary | (empty) |
 | language | English |
 
 `[ ] ok`  `[ ] fix`: 
 
-## 20. vercel-095-solutions-architect
+## 13. pinecone-114-senior-staff-software-engineer-database-team
 
-Text: `data/raw/vercel-095-solutions-architect.txt` · [greenhouse ad](https://job-boards.greenhouse.io/vercel/jobs/5796302004), fetched 2026-12-12
+Text: `data/raw/pinecone-114-senior-staff-software-engineer-database-team.txt` · [ashby ad](https://jobs.ashbyhq.com/pinecone/4ef4269b-94c4-4c7c-93ee-15a882caa767), fetched 2026-12-12
 
 | field | label |
 |---|---|
-| title | Solutions Architect |
-| company | Vercel |
-| location | London, Berlin |
-| work_model | hybrid |
-| seniority | mid-level |
-| required_skills | JavaScript, TypeScript, Next.js, React, web performance, caching, networking, security, AWS, Azure, GCP |
-| nice_to_have | AI SDK, cloud-native architecture, SOC 2, PCI DSS, HIPAA |
+| title | Senior/Staff Software Engineer, Database Team |
+| company | Pinecone |
+| location | New York City |
+| work_model | (empty) |
+| seniority | senior |
+| required_skills | Rust, Go, C++, distributed systems |
+| nice_to_have | cloud platforms, async or multi-threaded environments, performance tools |
 | salary | (empty) |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 14. robinhood-081-software-engineering-intern-ios-summer-2027
+
+Text: `data/raw/robinhood-081-software-engineering-intern-ios-summer-2027.txt` · [greenhouse ad](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | Software Engineering Intern, iOS (Summer 2027) |
+| company | Robinhood |
+| location | Menlo Park, CA |
+| work_model | hybrid |
+| seniority | entry-level |
+| required_skills | Swift, iOS APIs, watchOS APIs, UIKit |
+| nice_to_have | (empty) |
+| salary | 60 USD per hour |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 15. singlestore-121-software-engineer-intern-engine-2027
+
+Text: `data/raw/singlestore-121-software-engineer-intern-engine-2027.txt` · [greenhouse ad](https://job-boards.greenhouse.io/singlestore/jobs/8154399), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | Software Engineer Intern- Engine-2027 |
+| company | SingleStore |
+| location | United States |
+| work_model | (empty) |
+| seniority | entry-level |
+| required_skills | C.S. fundamentals, C++, C, algorithms and data structures |
+| nice_to_have | operating systems, distributed systems, concurrency, multithreading, server architectures |
+| salary | (empty) |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 16. stripe-083-security-engineer-bridge
+
+Text: `data/raw/stripe-083-security-engineer-bridge.txt` · [greenhouse ad](https://stripe.com/jobs/search?gh_jid=7776179), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | Security Engineer, Bridge |
+| company | Stripe |
+| location | SF, New York, Seattle |
+| work_model | (empty) |
+| seniority | senior |
+| required_skills | security engineering, security programs |
+| nice_to_have | backend application code, Ruby, crypto, stablecoins |
+| salary | (empty) |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 17. stripe-084-full-stack-engineer-support-experience-greater-china-support
+
+Text: `data/raw/stripe-084-full-stack-engineer-support-experience-greater-china-support.txt` · [greenhouse ad](https://stripe.com/jobs/search?gh_jid=8039548), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | Full Stack Engineer, Support Experience (Greater China Support) |
+| company | Stripe |
+| location | US |
+| work_model | (empty) |
+| seniority | mid-level |
+| required_skills | full-stack engineering, front-end, React, Ruby |
+| nice_to_have | third-party platform APIs, real-time communication systems, messaging infrastructure, gRPC, GraphQL, Docker, Kubernetes, AWS |
+| salary | (empty) |
+| language | Mandarin + English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 18. stripe-088-analytics-engineer
+
+Text: `data/raw/stripe-088-analytics-engineer.txt` · [greenhouse ad](https://stripe.com/jobs/search?gh_jid=8430938), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | Analytics Engineer |
+| company | Stripe |
+| location | New York or San Francisco |
+| work_model | (empty) |
+| seniority | mid-level |
+| required_skills | SQL, data modeling, ETL, Snowflake, Databricks, dbt, Looker, Tableau, AI native tooling, blockchain data |
+| nice_to_have | payments, fintech, crypto, data governance |
+| salary | (empty) |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 19. vercel-096-security-software-engineer-iam
+
+Text: `data/raw/vercel-096-security-software-engineer-iam.txt` · [greenhouse ad](https://job-boards.greenhouse.io/vercel/jobs/6093255004), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | Security Software Engineer, IAM |
+| company | Vercel |
+| location | San Francisco, New York City |
+| work_model | hybrid |
+| seniority | senior |
+| required_skills | IAM, Okta, AWS, GCP, TypeScript, Node.js, Go, Python, REST APIs, OAuth2, OIDC, SAML, SCIM, Terraform |
+| nice_to_have | Terraform migration, JIT access, access governance |
+| salary | 208,000-312,000 USD |
+| language | English |
+
+`[ ] ok`  `[ ] fix`: 
+
+## 20. vercel-097-software-engineer-runtimes
+
+Text: `data/raw/vercel-097-software-engineer-runtimes.txt` · [greenhouse ad](https://job-boards.greenhouse.io/vercel/jobs/6150691004), fetched 2026-12-12
+
+| field | label |
+|---|---|
+| title | Software Engineer, Runtimes |
+| company | Vercel |
+| location | San Francisco |
+| work_model | hybrid |
+| seniority | (empty) |
+| required_skills | Python, Rust, AWS, distributed systems, concurrency, containers, CI/CD, Terraform, CloudFormation |
+| nice_to_have | (empty) |
+| salary | 196,000-294,000 USD |
 | language | English |
 
 `[ ] ok`  `[ ] fix`: 
