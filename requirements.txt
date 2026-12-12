@@ -1,9 +1,11 @@
-torch>=2.1.0
-transformers>=4.40.0
-peft>=0.10.0
-trl>=0.16.0
-bitsandbytes>=0.43.0
-datasets>=2.19.0
-accelerate>=0.30.0
-sentencepiece>=0.2.0
-protobuf>=4.25.0
+# Versions actually used for the results in this repo (Python 3.13, Windows, CUDA 12.4 wheel of torch).
+# Install torch first with the CUDA build that matches your driver, e.g.
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+transformers==5.3.0
+peft==0.19.1
+trl==1.2.0
+bitsandbytes==0.49.2
+datasets==4.8.4
+accelerate==1.13.0
+numpy==2.4.6
