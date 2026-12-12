@@ -1,288 +1,237 @@
-"""
-Evaluate the fine-tuned model (and optionally the base model) on held-out JDs.
+"""Evaluate three systems on data/processed/test.jsonl with the same prompt, decoding and scorer.
 
-Measures:
-1. JSON validity (can the output be parsed?)
-2. Field accuracy (do extracted fields match labels?)
-3. Skills extraction (precision/recall on skill lists)
+  base_zero   Qwen2-0.5B-Instruct, chat template, zero-shot
+  base_few    the same model with 3 worked examples from the TRAINING split in the prompt
+  finetuned   the same model plus the QLoRA adapter, zero-shot
 
-By default it also evaluates the un-tuned base model and prints a side-by-side
-comparison so the effect of fine-tuning is visible. Pass --no-compare-base to skip.
+Two stages, so only one model sits on the 4 GB GPU at a time:
 
-Usage:
-    python scripts/evaluate.py --adapter output/jd-extractor-qwen-0.5b-v2
-    python scripts/evaluate.py --adapter output/jd-extractor-qwen-0.5b-v2 --no-compare-base
+  python scripts/evaluate.py generate --system base_zero
+  python scripts/evaluate.py generate --system base_few
+  python scripts/evaluate.py generate --system finetuned --adapter output/jd-extractor-qwen-0.5b-v3
+  python scripts/evaluate.py report
+
+`generate` writes eval/predictions_<system>.jsonl (raw model text for every test ad; it resumes if
+interrupted). `report` reads those files, scores them and writes eval/results.json. Nothing in the
+report is typed by hand.
 """
 
 import argparse
 import json
-import os
+import sys
+import time
 from pathlib import Path
 
-import torch
-from peft import PeftModel
-from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 
-SYSTEM_PROMPT = "Extract structured information from the following job description. Return valid JSON with these fields: title, company, location, work_model, seniority, required_skills (list), nice_to_have (list), salary, language."
+import numpy as np  # noqa: E402
 
-STRING_FIELDS = ["title", "company", "location", "work_model", "seniority", "salary", "language"]
-LIST_FIELDS = ["required_skills", "nice_to_have"]
+from jdx.parsing import is_schema_valid, parse_lenient, parse_strict  # noqa: E402
+from jdx.prompts import build_messages, pick_few_shot  # noqa: E402
+from jdx.schema import FIELDS  # noqa: E402
+from jdx.scoring import bootstrap_ci, paired_bootstrap_diff, score_example  # noqa: E402
+
+SYSTEMS = ["base_zero", "base_few", "finetuned"]
+BASE = "Qwen/Qwen2-0.5B-Instruct"
+SEED = 1212
+EVAL_DIR = ROOT / "eval"
 
 
-def load_model(base_model: str, adapter_path: str = None):
-    """Load model with optional LoRA adapter."""
-    bnb_config = BitsAndBytesConfig(
+def read_jsonl(path: Path) -> list[dict]:
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def pred_path(system: str) -> Path:
+    return EVAL_DIR / f"predictions_{system}.jsonl"
+
+
+# --------------------------------------------------------------------------- generate
+
+
+def generate(args):
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig, set_seed
+
+    set_seed(SEED)
+    train = read_jsonl(ROOT / args.train_file)
+    test = read_jsonl(ROOT / args.test_file)
+    shots = pick_few_shot(train, k=3) if args.system == "base_few" else ()
+
+    tok = AutoTokenizer.from_pretrained(BASE)
+    bnb = BitsAndBytesConfig(
         load_in_4bit=True,
         bnb_4bit_quant_type="nf4",
-        bnb_4bit_compute_dtype=torch.float16,
+        bnb_4bit_use_double_quant=True,
+        bnb_4bit_compute_dtype=torch.float32,
     )
+    model = AutoModelForCausalLM.from_pretrained(BASE, quantization_config=bnb, device_map={"": 0})
+    if args.system == "finetuned":
+        from peft import PeftModel
 
-    model = AutoModelForCausalLM.from_pretrained(
-        base_model,
-        quantization_config=bnb_config,
-        device_map="auto",
-    )
+        model = PeftModel.from_pretrained(model, str(ROOT / args.adapter))
+    model.eval()
 
-    if adapter_path:
-        model = PeftModel.from_pretrained(model, adapter_path)
-        tokenizer = AutoTokenizer.from_pretrained(adapter_path)
-    else:
-        tokenizer = AutoTokenizer.from_pretrained(base_model)
-
-    return model, tokenizer
-
-
-def generate(model, tokenizer, jd_text: str) -> str:
-    """Generate extraction for a single JD."""
-    prompt = (
-        f"### Instruction:\n{SYSTEM_PROMPT}\n\n"
-        f"### Input:\n{jd_text.strip()}\n\n"
-        f"### Response:\n"
-    )
-
-    inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
-
-    with torch.no_grad():
-        outputs = model.generate(
-            **inputs,
-            max_new_tokens=512,
-            temperature=0.1,
-            do_sample=True,
-        )
-
-    response = tokenizer.decode(outputs[0], skip_special_tokens=True)
-    if "### Response:" in response:
-        response = response.split("### Response:")[-1].strip()
-
-    return response
-
-
-def parse_json_safe(text: str) -> dict | None:
-    """Try to parse JSON from model output."""
-    # Try direct parse
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        pass
-
-    # Try extracting JSON block
-    for start_char in ["{", "["]:
-        idx = text.find(start_char)
-        if idx >= 0:
-            try:
-                return json.loads(text[idx:])
-            except json.JSONDecodeError:
-                pass
-
-    return None
-
-
-def score_string_field(predicted: str, expected: str) -> float:
-    """Score a string field (exact or partial match)."""
-    if not predicted or not expected:
-        return 0.0
-    if predicted.lower().strip() == expected.lower().strip():
-        return 1.0
-    if expected.lower() in predicted.lower() or predicted.lower() in expected.lower():
-        return 0.5
-    return 0.0
-
-
-def score_list_field(predicted: list, expected: list) -> dict:
-    """Score a list field (precision, recall, F1)."""
-    if not predicted or not expected:
-        return {"precision": 0.0, "recall": 0.0, "f1": 0.0}
-
-    pred_lower = {s.lower().strip() for s in predicted}
-    exp_lower = {s.lower().strip() for s in expected}
-
-    if not pred_lower or not exp_lower:
-        return {"precision": 0.0, "recall": 0.0, "f1": 0.0}
-
-    matches = pred_lower & exp_lower
-    precision = len(matches) / len(pred_lower)
-    recall = len(matches) / len(exp_lower)
-    f1 = 2 * precision * recall / (precision + recall) if (precision + recall) > 0 else 0.0
-
-    return {"precision": precision, "recall": recall, "f1": f1}
-
-
-def evaluate_single(predicted: dict, expected: dict) -> dict:
-    """Evaluate a single prediction against expected output."""
-    scores = {}
-
-    for field in STRING_FIELDS:
-        pred_val = predicted.get(field, "")
-        exp_val = expected.get(field, "")
-        scores[field] = score_string_field(str(pred_val), str(exp_val))
-
-    for field in LIST_FIELDS:
-        pred_val = predicted.get(field, [])
-        exp_val = expected.get(field, [])
-        scores[field] = score_list_field(pred_val, exp_val)
-
-    return scores
-
-
-def run_eval(model, tokenizer, test_data: list, label: str) -> dict:
-    """Run the full eval loop for one model and return a results dict."""
-    results = {
-        "json_valid": 0,
-        "json_invalid": 0,
-        "field_scores": [],
-        "examples": [],
-    }
-
-    for i, example in enumerate(test_data):
-        jd_text = example["input"]
-        expected = json.loads(example["output"])
-
-        raw_output = generate(model, tokenizer, jd_text)
-        parsed = parse_json_safe(raw_output)
-
-        if parsed:
-            results["json_valid"] += 1
-            scores = evaluate_single(parsed, expected)
-            results["field_scores"].append(scores)
-        else:
-            results["json_invalid"] += 1
-            scores = None
-
-        results["examples"].append({
-            "input_preview": jd_text[:100],
-            "expected": expected,
-            "raw_output": raw_output[:500],
-            "parsed": parsed,
-            "scores": scores,
-        })
-
-        total = results["json_valid"] + results["json_invalid"]
-        print(f"  [{label}] [{i+1}/{len(test_data)}] JSON valid: {results['json_valid']}/{total}")
-
-    # Aggregate metrics
-    n = len(results["field_scores"])
-    if n > 0:
-        agg = {}
-        for field in STRING_FIELDS:
-            agg[field] = sum(s[field] for s in results["field_scores"]) / n
-        for field in LIST_FIELDS:
-            agg[field] = {
-                "precision": sum(s[field]["precision"] for s in results["field_scores"]) / n,
-                "recall": sum(s[field]["recall"] for s in results["field_scores"]) / n,
-                "f1": sum(s[field]["f1"] for s in results["field_scores"]) / n,
+    out_path = pred_path(args.system)
+    done = {r["id"] for r in read_jsonl(out_path)} if out_path.exists() else set()
+    t0 = time.time()
+    with out_path.open("a", encoding="utf-8", newline="\n") as f:
+        for i, row in enumerate(test):
+            if row["id"] in done:
+                continue
+            messages = build_messages(row["input"], shots)
+            text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+            enc = tok(text, return_tensors="pt").to(model.device)
+            n_prompt = enc["input_ids"].shape[1]
+            t1 = time.time()
+            with torch.no_grad():
+                out = model.generate(
+                    **enc,
+                    max_new_tokens=args.max_new_tokens,
+                    do_sample=False,  # greedy: same input, same output
+                    pad_token_id=tok.pad_token_id,
+                )
+            gen = out[0, n_prompt:]
+            raw = tok.decode(gen, skip_special_tokens=True)
+            rec = {
+                "id": row["id"],
+                "system": args.system,
+                "raw": raw,
+                "prompt_tokens": int(n_prompt),
+                "new_tokens": int(gen.shape[0]),
+                "hit_max_new_tokens": bool(gen.shape[0] >= args.max_new_tokens),
+                "seconds": round(time.time() - t1, 2),
             }
-        results["aggregate"] = agg
-
-    return results
-
-
-def _metric_value(results: dict, field: str) -> float:
-    """Pull a single comparable number for a field (F1 for list fields)."""
-    agg = results.get("aggregate")
-    if not agg:
-        return 0.0
-    if field in LIST_FIELDS:
-        return agg[field]["f1"]
-    return agg[field]
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            f.flush()
+            print(f"[{args.system}] {i + 1}/{len(test)} {rec['seconds']}s "
+                  f"prompt={n_prompt} new={rec['new_tokens']}", flush=True)
+    print(f"{args.system}: done in {time.time() - t0:.0f}s -> {out_path}")
 
 
-def print_comparison(base: dict | None, ft: dict):
-    """Print a base-vs-fine-tuned comparison table (or a single summary)."""
-    n_test = ft["json_valid"] + ft["json_invalid"]
-    print(f"\n{'='*60}")
+# --------------------------------------------------------------------------- report
 
-    if base is None:
-        print(f"JSON validity: {ft['json_valid']}/{n_test}")
-        if "aggregate" in ft:
-            print("\nField accuracy (fine-tuned):")
-            for field in STRING_FIELDS:
-                print(f"  {field:16s}: {_metric_value(ft, field):.2f}")
-            for field in LIST_FIELDS:
-                print(f"  {field:16s}: F1={_metric_value(ft, field):.2f}")
-        return
 
-    print(f"{'Metric':18s}{'Base':>8s}{'Fine-tuned':>12s}{'Delta':>8s}")
-    print(f"{'-'*46}")
-    print(f"{'JSON valid':18s}{base['json_valid']:>6d}/{n_test:<2d}"
-          f"{ft['json_valid']:>9d}/{n_test:<2d}"
-          f"{ft['json_valid'] - base['json_valid']:>+8d}")
-    for field in STRING_FIELDS + LIST_FIELDS:
-        b = _metric_value(base, field)
-        f = _metric_value(ft, field)
-        suffix = " (F1)" if field in LIST_FIELDS else ""
-        print(f"{field + suffix:18s}{b:>8.2f}{f:>12.2f}{f - b:>+8.2f}")
+def mean_ci(values, seed=0):
+    m, lo, hi = bootstrap_ci(values, seed=seed)
+    return {"mean": round(m, 4), "ci95": [round(lo, 4), round(hi, 4)]}
+
+
+def score_system(system: str, test: list[dict]) -> dict:
+    preds = {r["id"]: r for r in read_jsonl(pred_path(system))}
+    missing = [r["id"] for r in test if r["id"] not in preds]
+    if missing:
+        raise SystemExit(f"{system}: {len(missing)} test ads have no prediction (first: {missing[0]})")
+
+    per_ex = []  # one dict per test ad, in test order
+    for row in test:
+        raw = preds[row["id"]]["raw"]
+        gold = json.loads(row["output"])
+        strict_obj = parse_strict(raw)
+        lenient_obj = parse_lenient(raw)
+        sc = score_example(lenient_obj, gold)
+        per_ex.append({
+            "id": row["id"], "source": row["source"],
+            "strict_json": strict_obj is not None,
+            "lenient_json": lenient_obj is not None,
+            "schema_valid": is_schema_valid(lenient_obj),
+            "strict": sc["strict"], "lenient": sc["lenient"],
+        })
+    return {"per_example": per_ex, "preds": preds}
+
+
+def summarize(scored: dict) -> dict:
+    ex = scored["per_example"]
+    summary = {
+        "n": len(ex),
+        "validity": {
+            k: mean_ci([float(e[k]) for e in ex])
+            for k in ("strict_json", "lenient_json", "schema_valid")
+        },
+        "strict": {f: mean_ci([e["strict"][f] for e in ex]) for f in FIELDS},
+        "lenient": {f: mean_ci([e["lenient"][f] for e in ex]) for f in FIELDS},
+    }
+    for kind in ("strict", "lenient"):
+        per_ex_mean = [float(np.mean([e[kind][f] for f in FIELDS])) for e in ex]
+        summary[kind]["mean_of_fields"] = mean_ci(per_ex_mean)
+    summary["by_source"] = {}
+    for src in sorted({e["source"] for e in ex}):
+        sub = [e for e in ex if e["source"] == src]
+        summary["by_source"][src] = {
+            "n": len(sub),
+            "strict_mean_of_fields": mean_ci(
+                [float(np.mean([e["strict"][f] for f in FIELDS])) for e in sub]),
+        }
+    p = scored["preds"].values()
+    summary["generation"] = {
+        "mean_seconds_per_ad": round(float(np.mean([r["seconds"] for r in p])), 2),
+        "ads_hitting_max_new_tokens": int(sum(r["hit_max_new_tokens"] for r in p)),
+        "mean_prompt_tokens": round(float(np.mean([r["prompt_tokens"] for r in p])), 1),
+    }
+    return summary
+
+
+def paired(a: dict, b: dict) -> dict:
+    ea, eb = a["per_example"], b["per_example"]
+    out = {}
+    for f in FIELDS:
+        m, lo, hi = paired_bootstrap_diff([e["strict"][f] for e in ea], [e["strict"][f] for e in eb])
+        out[f] = {"mean_diff": round(m, 4), "ci95": [round(lo, 4), round(hi, 4)]}
+    ma = [float(np.mean([e["strict"][f] for f in FIELDS])) for e in ea]
+    mb = [float(np.mean([e["strict"][f] for f in FIELDS])) for e in eb]
+    m, lo, hi = paired_bootstrap_diff(ma, mb)
+    out["mean_of_fields"] = {"mean_diff": round(m, 4), "ci95": [round(lo, 4), round(hi, 4)]}
+    return out
+
+
+def report(args):
+    test = read_jsonl(ROOT / args.test_file)
+    scored = {s: score_system(s, test) for s in SYSTEMS}
+    results = {
+        "test_file": args.test_file,
+        "n_test": len(test),
+        "decoding": {"do_sample": False, "max_new_tokens": args.max_new_tokens, "seed": SEED},
+        "bootstrap": {"resamples": 10000, "interval": "percentile 95%", "unit": "test ad"},
+        "scoring_note": ("strict = normalized exact match for text fields, set F1 for lists; "
+                         "output that is not a JSON object scores 0 on every field. "
+                         "Predictions are parsed leniently (first '{' to last '}'); strict_json "
+                         "counts only outputs that were a clean JSON object."),
+        "systems": {s: summarize(scored[s]) for s in SYSTEMS},
+        "paired_diff_strict": {
+            "finetuned_minus_base_few": paired(scored["finetuned"], scored["base_few"]),
+            "finetuned_minus_base_zero": paired(scored["finetuned"], scored["base_zero"]),
+            "base_few_minus_base_zero": paired(scored["base_few"], scored["base_zero"]),
+        },
+    }
+    out = EVAL_DIR / "results.json"
+    out.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8", newline="\n")
+    print(f"wrote {out}")
+    print(f"{'field':<16}" + "".join(f"{s:>26}" for s in SYSTEMS))
+    for f in [*FIELDS, "mean_of_fields"]:
+        cells = []
+        for s in SYSTEMS:
+            c = results["systems"][s]["strict"][f]
+            cells.append(f"{c['mean']:.2f} [{c['ci95'][0]:.2f},{c['ci95'][1]:.2f}]")
+        print(f"{f:<16}" + "".join(f"{c:>26}" for c in cells))
+    for s in SYSTEMS:
+        v = results["systems"][s]["validity"]
+        print(s, {k: v[k]["mean"] for k in v})
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--base_model", default="Qwen/Qwen2-0.5B-Instruct")
-    parser.add_argument("--adapter", default="output/jd-extractor-qwen-0.5b-v2")
-    parser.add_argument("--test_file", default="data/processed/test.jsonl")
-    parser.add_argument("--output", default="eval/results.json")
-    parser.add_argument("--compare-base", dest="compare_base", action="store_true", default=True,
-                        help="Also evaluate the un-tuned base model (default).")
-    parser.add_argument("--no-compare-base", dest="compare_base", action="store_false",
-                        help="Skip the base-model baseline.")
-    args = parser.parse_args()
-
-    # Load test data
-    test_data = []
-    with open(args.test_file, encoding="utf-8") as f:
-        for line in f:
-            test_data.append(json.loads(line))
-
-    print(f"Loaded {len(test_data)} test examples")
-
-    # Evaluate fine-tuned model
-    print(f"\nLoading fine-tuned model ({args.adapter})...")
-    ft_model, ft_tokenizer = load_model(args.base_model, args.adapter)
-    ft_results = run_eval(ft_model, ft_tokenizer, test_data, label="fine-tuned")
-
-    base_results = None
-    if args.compare_base:
-        # Free the fine-tuned model before loading the base model (4GB GPU).
-        del ft_model
-        if torch.cuda.is_available():
-            torch.cuda.empty_cache()
-
-        print(f"\nLoading base model ({args.base_model}) for baseline...")
-        base_model, base_tokenizer = load_model(args.base_model, adapter_path=None)
-        base_results = run_eval(base_model, base_tokenizer, test_data, label="base")
-
-    # Save (fine-tuned results, plus base baseline if computed)
-    out = dict(ft_results)
-    if base_results is not None:
-        out["base_baseline"] = {
-            "json_valid": base_results["json_valid"],
-            "json_invalid": base_results["json_invalid"],
-            "aggregate": base_results.get("aggregate"),
-        }
-    os.makedirs(Path(args.output).parent, exist_ok=True)
-    with open(args.output, "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=2)
-
-    print_comparison(base_results, ft_results)
-    print(f"\nResults saved to {args.output}")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    g = sub.add_parser("generate")
+    g.add_argument("--system", choices=SYSTEMS, required=True)
+    g.add_argument("--adapter", default="output/jd-extractor-qwen-0.5b-v3")
+    g.add_argument("--train_file", default="data/processed/train.jsonl")
+    g.add_argument("--test_file", default="data/processed/test.jsonl")
+    g.add_argument("--max_new_tokens", type=int, default=640)
+    r = sub.add_parser("report")
+    r.add_argument("--test_file", default="data/processed/test.jsonl")
+    r.add_argument("--max_new_tokens", type=int, default=640)
+    args = ap.parse_args()
+    generate(args) if args.cmd == "generate" else report(args)
 
 
 if __name__ == "__main__":
