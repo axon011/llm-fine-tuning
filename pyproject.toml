@@ -11,3 +11,4 @@ pythonpath = ["."]
 
 [tool.ruff.lint.per-file-ignores]
 "data/fetch_ads.py" = ["E501"]
+"jdx/prompts.py" = ["E501"]
