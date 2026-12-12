@@ -1,0 +1,22 @@
+{
+  "title": "Multigres Engineer",
+  "company": "Supabase",
+  "location": "Remote, Global",
+  "work_model": "remote",
+  "seniority": "",
+  "required_skills": [
+    "database sharding",
+    "relational algebra",
+    "Postgres internals",
+    "consensus protocols",
+    "Raft",
+    "Paxos",
+    "FlexPaxos",
+    "distributed transactions",
+    "stream processing",
+    "change data capture"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

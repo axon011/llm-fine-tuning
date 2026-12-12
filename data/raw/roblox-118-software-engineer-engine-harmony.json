@@ -1,0 +1,19 @@
+{
+  "title": "Software Engineer, Engine Harmony",
+  "company": "Roblox",
+  "location": "San Mateo, CA, United States",
+  "work_model": "hybrid",
+  "seniority": "mid-level",
+  "required_skills": [
+    "system-level problems",
+    "core systems fundamentals",
+    "low-level performance",
+    "game engine"
+  ],
+  "nice_to_have": [
+    "C++",
+    "machine learning models"
+  ],
+  "salary": "153,120-196,750 USD",
+  "language": "English"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Software Engineer, Runtimes",
+  "company": "Vercel",
+  "location": "San Francisco",
+  "work_model": "hybrid",
+  "seniority": "",
+  "required_skills": [
+    "Python",
+    "Rust",
+    "AWS",
+    "distributed systems",
+    "concurrency",
+    "containers",
+    "CI/CD",
+    "Terraform",
+    "CloudFormation"
+  ],
+  "nice_to_have": [],
+  "salary": "196,000-294,000 USD",
+  "language": "English"
+}

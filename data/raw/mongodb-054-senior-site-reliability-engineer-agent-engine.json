@@ -1,0 +1,28 @@
+{
+  "title": "Senior Site Reliability Engineer, Agent Engine",
+  "company": "MongoDB",
+  "location": "Dublin",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "Go",
+    "Kubernetes",
+    "Linux",
+    "TCP/IP",
+    "DNS",
+    "TLS",
+    "routing",
+    "AWS",
+    "GCP",
+    "Azure"
+  ],
+  "nice_to_have": [
+    "Istio",
+    "Cilium",
+    "service mesh",
+    "multi-tenant runtime environments",
+    "virtualization"
+  ],
+  "salary": "",
+  "language": "English"
+}

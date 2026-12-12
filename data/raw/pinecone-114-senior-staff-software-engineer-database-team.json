@@ -1,0 +1,20 @@
+{
+  "title": "Senior/Staff Software Engineer, Database Team",
+  "company": "Pinecone",
+  "location": "New York City",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Rust",
+    "Go",
+    "C++",
+    "distributed systems"
+  ],
+  "nice_to_have": [
+    "cloud platforms",
+    "async or multi-threaded environments",
+    "performance tools"
+  ],
+  "salary": "",
+  "language": "English"
+}

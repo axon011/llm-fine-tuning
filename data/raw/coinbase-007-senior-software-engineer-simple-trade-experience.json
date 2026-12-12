@@ -1,0 +1,17 @@
+{
+  "title": "Senior Software Engineer, Simple Trade Experience",
+  "company": "Coinbase",
+  "location": "Remote - USA",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "Java",
+    "Golang",
+    "MongoDB",
+    "Redis",
+    "distributed systems"
+  ],
+  "nice_to_have": [],
+  "salary": "186,065-218,900 USD",
+  "language": "English"
+}

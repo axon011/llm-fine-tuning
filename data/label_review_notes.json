@@ -1,0 +1,57 @@
+{
+  "brex-001-data-scientist-ii-applied-ml": [
+    "required_skills: 'ML frameworks' not in text"
+  ],
+  "duolingo-029-senior-ios-engineer": [
+    "nice_to_have: 'unit testing' not in text"
+  ],
+  "duolingo-032-senior-software-engineer-android-monetization": [
+    "nice_to_have: 'unit testing' not in text",
+    "nice_to_have: 'API design' not in text"
+  ],
+  "instacart-042-senior-software-engineer-fulfillment": [
+    "required_skills: 'REST/RPC API design' not in text"
+  ],
+  "mongodb-051-senior-data-analyst": [
+    "required_skills: 'consumption-based revenue data' not in text"
+  ],
+  "openai-062-re-rs-data-understanding-foundations": [
+    "required_skills: 'machine learning research' not in text"
+  ],
+  "openai-063-research-scientist": [
+    "required_skills: 'machine learning research' not in text"
+  ],
+  "perplexity-072-member-of-technical-staff-software-engineer-enterprise-ai-pr": [
+    "nice_to_have: 'enterprise products' not in text",
+    "nice_to_have: 'growth products' not in text"
+  ],
+  "perplexity-073-member-of-technical-staff-enterprise-security-engineer": [
+    "required_skills: 'SaaS security' not in text",
+    "nice_to_have: 'AI tools security' not in text"
+  ],
+  "perplexity-075-member-of-technical-staff-software-engineer-space-sandbox-pl": [
+    "required_skills: 'container runtimes' not in text"
+  ],
+  "perplexity-076-member-of-technical-staff-software-engineer-voice-products": [
+    "required_skills: 'backend systems' not in text"
+  ],
+  "pinterest-078-sr-machine-learning-engineer-growth-science": [
+    "nice_to_have: 'stream data processing' not in text"
+  ],
+  "robinhood-081-software-engineering-intern-ios-summer-2027": [
+    "required_skills: 'iOS APIs' not in text"
+  ],
+  "robinhood-082-senior-full-stack-engineer-credit-cards": [
+    "required_skills: 'backend systems' not in text",
+    "required_skills: 'API design' not in text"
+  ],
+  "sumup-127-merchant-security-expert-with-dutch-and-english": [
+    "seniority '' but rule says 'mid-level'"
+  ],
+  "togetherai-129-solutions-architect-inference": [
+    "seniority 'senior' but rule says 'mid-level'"
+  ],
+  "vercel-095-solutions-architect": [
+    "nice_to_have: 'cloud-native architecture' not in text"
+  ]
+}

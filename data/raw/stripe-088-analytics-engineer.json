@@ -1,0 +1,27 @@
+{
+  "title": "Analytics Engineer",
+  "company": "Stripe",
+  "location": "New York or San Francisco",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "SQL",
+    "data modeling",
+    "ETL",
+    "Snowflake",
+    "Databricks",
+    "dbt",
+    "Looker",
+    "Tableau",
+    "AI native tooling",
+    "blockchain data"
+  ],
+  "nice_to_have": [
+    "payments",
+    "fintech",
+    "crypto",
+    "data governance"
+  ],
+  "salary": "",
+  "language": "English"
+}

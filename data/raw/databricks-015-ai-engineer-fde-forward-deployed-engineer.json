@@ -1,0 +1,26 @@
+{
+  "title": "AI Engineer - FDE (Forward Deployed Engineer)",
+  "company": "Databricks",
+  "location": "Seoul, South Korea",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "GenAI applications",
+    "RAG",
+    "multi-agent systems",
+    "Text2SQL",
+    "fine-tuning",
+    "HuggingFace",
+    "LangChain",
+    "DSPy",
+    "pandas",
+    "scikit-learn",
+    "PyTorch"
+  ],
+  "nice_to_have": [
+    "Databricks Intelligence Platform",
+    "Apache Spark"
+  ],
+  "salary": "",
+  "language": "Korean + English"
+}

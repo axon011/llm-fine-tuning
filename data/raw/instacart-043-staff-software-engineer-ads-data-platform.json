@@ -1,0 +1,28 @@
+{
+  "title": "Staff Software Engineer, Ads Data Platform",
+  "company": "Instacart",
+  "location": "United States - Remote",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "Spark",
+    "ETL",
+    "distributed systems architecture",
+    "MapReduce",
+    "SQL",
+    "big data infrastructure"
+  ],
+  "nice_to_have": [
+    "Scala",
+    "functional programming",
+    "Snowflake",
+    "Databricks",
+    "DBT",
+    "Airflow",
+    "Python",
+    "Terraform",
+    "Go"
+  ],
+  "salary": "265,000-279,500 USD",
+  "language": "English"
+}

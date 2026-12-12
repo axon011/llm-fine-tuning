@@ -1,0 +1,26 @@
+{
+  "title": "Senior Site Reliability Engineer",
+  "company": "Okta",
+  "location": "Bengaluru, India",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "golang",
+    "shell scripting",
+    "terraform",
+    "microservices",
+    "AWS",
+    "Azure",
+    "SQL",
+    "NoSQL",
+    "docker",
+    "kubernetes",
+    "SLIs",
+    "SLOs"
+  ],
+  "nice_to_have": [
+    "Datadog"
+  ],
+  "salary": "",
+  "language": "English"
+}

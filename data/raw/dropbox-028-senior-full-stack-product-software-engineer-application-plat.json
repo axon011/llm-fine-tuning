@@ -1,0 +1,22 @@
+{
+  "title": "Senior Full Stack Product Software Engineer, Application Platform",
+  "company": "Dropbox",
+  "location": "Remote - Mexico",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "JavaScript",
+    "TypeScript",
+    "full-stack development",
+    "web applications"
+  ],
+  "nice_to_have": [
+    "Rspack",
+    "Bazel",
+    "CI",
+    "developer environments",
+    "codemods"
+  ],
+  "salary": "",
+  "language": "English"
+}

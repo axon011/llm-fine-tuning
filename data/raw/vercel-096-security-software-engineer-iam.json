@@ -1,0 +1,30 @@
+{
+  "title": "Security Software Engineer, IAM",
+  "company": "Vercel",
+  "location": "San Francisco, New York City",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "IAM",
+    "Okta",
+    "AWS",
+    "GCP",
+    "TypeScript",
+    "Node.js",
+    "Go",
+    "Python",
+    "REST APIs",
+    "OAuth2",
+    "OIDC",
+    "SAML",
+    "SCIM",
+    "Terraform"
+  ],
+  "nice_to_have": [
+    "Terraform migration",
+    "JIT access",
+    "access governance"
+  ],
+  "salary": "208,000-312,000 USD",
+  "language": "English"
+}

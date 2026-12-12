@@ -1,0 +1,23 @@
+{
+  "title": "Staff Engineer, Luxury",
+  "company": "Lyft",
+  "location": "Mexico City, Mexico",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "mobile apps",
+    "iOS",
+    "Android",
+    "distributed systems",
+    "relational databases",
+    "NoSQL databases",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Kubernetes",
+    "Docker"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

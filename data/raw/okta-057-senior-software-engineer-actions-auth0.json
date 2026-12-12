@@ -1,0 +1,24 @@
+{
+  "title": "Senior Software Engineer, Actions (Auth0)",
+  "company": "Okta",
+  "location": "Toronto, ON, Canada",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Go",
+    "Node",
+    "TypeScript",
+    "REST",
+    "gRPC",
+    "Docker",
+    "Kubernetes",
+    "distributed systems"
+  ],
+  "nice_to_have": [
+    "sandboxing untrusted code",
+    "tenant isolation",
+    "auth/authz"
+  ],
+  "salary": "140,000-192,500 CAD",
+  "language": "English"
+}

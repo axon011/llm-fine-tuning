@@ -1,0 +1,69 @@
+Senior Software Engineer
+Okta
+Toronto, ON, Canada
+
+Secure Every Identity, from AI to Human
+
+Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.
+
+This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.
+
+Job Description
+
+Okta is seeking a Senior Software Engineer for the Information Development Documentation Tools team.
+
+Our authors use OxygenXML to write and edit DITA content that's stored in git and published through our CI/CD pipeline. We develop and maintain customized schemas and transforms to support this workflow. Our content is hosted on help.okta.com, covering multiple products and languages. We use generative AI tooling in our processes.
+
+In this role, you'll work closely with our DITA architect to implement various tooling enhancements and content migrations. You'll also be helping our DITA authors with their issues.
+
+The role requires a firm understanding of DITA and structured authoring generally. Previous experience on a documentation team is essential. A firm technical background and strong problem-solving skills are also necessary. Experience in localization, user experience, or project management is a plus.
+
+Required Knowledge, Skills, and Abilities
+
+- DITA
+
+- Structured authoring
+
+Preferred if you have experience in any of the following:
+
+- Coding
+
+- Editing
+
+- Localization
+
+- Project management
+
+- User experience
+
+- Taxonomy
+
+- XML processing
+
+#REQ5150
+
+#LI-HYBRID
+
+#LI-DR1
+
+Below is the annual salary range for candidates located in Canada. Your actual salary will depend on factors such as your skills, qualifications, and experience. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental, and vision insurance, RRSP with a match, healthcare spending, telemedicine, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program, please visit: https://rewards.okta.com/can.
+
+The annual base salary range for this position for candidates located in Canada is between:
+
+$140,000—$192,500 CAD
+
+The Okta Experience
+
+- Supporting Your Well-Being
+
+- Driving Social Impact
+
+- Developing Talent and Fostering Connection + Community
+
+We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.
+
+Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.
+
+If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please use this Form to request an accommodation.
+
+Notice for New York City Applicants & Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please click here to view our full NYC AEDT Notice.

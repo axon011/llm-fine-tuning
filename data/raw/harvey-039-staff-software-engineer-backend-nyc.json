@@ -1,0 +1,19 @@
+{
+  "title": "Staff Software Engineer, Backend - NYC",
+  "company": "Harvey",
+  "location": "New York",
+  "work_model": "on-site",
+  "seniority": "senior",
+  "required_skills": [
+    "React",
+    "TypeScript",
+    "CSS",
+    "TailwindCSS",
+    "Python"
+  ],
+  "nice_to_have": [
+    "early-stage startups"
+  ],
+  "salary": "231,000-340,000 USD",
+  "language": "English"
+}

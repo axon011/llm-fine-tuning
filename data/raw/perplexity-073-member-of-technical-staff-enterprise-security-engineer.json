@@ -1,0 +1,26 @@
+{
+  "title": "Member of Technical Staff (Enterprise Security Engineer)",
+  "company": "Perplexity",
+  "location": "San Francisco",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "identity providers",
+    "SSO",
+    "SCIM",
+    "MFA",
+    "SaaS security",
+    "endpoint security",
+    "EDR",
+    "MDM",
+    "SIEM",
+    "Python",
+    "Go"
+  ],
+  "nice_to_have": [
+    "infrastructure-as-code",
+    "AI tools security"
+  ],
+  "salary": "",
+  "language": "English"
+}

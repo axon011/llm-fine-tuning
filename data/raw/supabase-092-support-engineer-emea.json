@@ -1,0 +1,24 @@
+{
+  "title": "Support Engineer (EMEA)",
+  "company": "Supabase",
+  "location": "Remote, EMEA",
+  "work_model": "remote",
+  "seniority": "mid-level",
+  "required_skills": [
+    "developer support",
+    "SQL",
+    "PostgreSQL",
+    "Linux/Unix",
+    "command line",
+    "GitHub Issues"
+  ],
+  "nice_to_have": [
+    "database administration",
+    "React",
+    "Vue",
+    "Svelte",
+    "Node.js"
+  ],
+  "salary": "",
+  "language": "English"
+}

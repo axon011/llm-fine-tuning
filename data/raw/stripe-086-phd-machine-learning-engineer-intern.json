@@ -1,0 +1,24 @@
+{
+  "title": "PhD Machine Learning Engineer, Intern",
+  "company": "Stripe",
+  "location": "San Francisco, New York City, Seattle",
+  "work_model": "",
+  "seniority": "entry-level",
+  "required_skills": [
+    "Python",
+    "Scala",
+    "Spark",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "supervised learning",
+    "unsupervised learning",
+    "ML operations"
+  ],
+  "nice_to_have": [
+    "Large Language Models",
+    "Reinforcement Learning"
+  ],
+  "salary": "",
+  "language": "English"
+}

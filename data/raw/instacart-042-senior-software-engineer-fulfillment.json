@@ -1,0 +1,24 @@
+{
+  "title": "Senior Software Engineer, Fulfillment",
+  "company": "Instacart",
+  "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "backend development",
+    "Ruby",
+    "Python",
+    "Go",
+    "REST/RPC API design",
+    "databases",
+    "system design",
+    "event-driven systems"
+  ],
+  "nice_to_have": [
+    "workflow orchestration",
+    "state machines",
+    "AI coding tools"
+  ],
+  "salary": "168,000-177,500 CAD",
+  "language": "English"
+}

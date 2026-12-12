@@ -1,0 +1,25 @@
+{
+  "title": "Member of Technical Staff (Software Engineer, Voice Products)",
+  "company": "Perplexity",
+  "location": "San Francisco",
+  "work_model": "",
+  "seniority": "mid-level",
+  "required_skills": [
+    "backend systems",
+    "distributed systems",
+    "Rust",
+    "Python",
+    "AWS"
+  ],
+  "nice_to_have": [
+    "realtime audio",
+    "streaming",
+    "WebRTC",
+    "WebSockets",
+    "LLMs",
+    "speech models",
+    "agent frameworks"
+  ],
+  "salary": "",
+  "language": "English"
+}

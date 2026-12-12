@@ -1,0 +1,95 @@
+Senior Android Engineer - KMP
+SumUp
+Berlin, Germany
+
+About the team
+
+SumUp’s Point-of-Sale (POS) solution empowers cafes, shops, bars, hair salons, and other businesses to operate efficiently and grow. It offers a wide range of features, including product catalogs, inventory management, business analytics, compliance support, and loyalty tools.
+
+Our POS solution integrates seamlessly into the SumUp SuperApp, which supports both our proprietary register hardware and mobile devices like tablets and phones.
+
+As a Senior Android Developer, you’ll collaborate with a dynamic, cross-functional team of Product Managers, Product Designers, Engineering Managers, and fellow engineers.
+
+About the role
+
+We’re evolving toward a Kotlin Multiplatform (KMP) strategy, enabling shared development across Android and iOS. In this role, you’ll learn, refine, and help implement this technology, shaping the future of our mobile apps.
+
+You’re a developer who values user-centric design, precision, and seamless collaboration. You bring structure to communication and thrive in a cross-functional environment.
+
+This role is on-site in Berlin, where face-to-face interactions spark innovation and teamwork.
+
+What you’ll do
+
+- Build new features for the item catalog within the SumUp SuperApp
+
+- Help improve the architecture of the application and contribute to our Kotlin Multiplatform strategy
+
+- Enhance and maintain our unified android app, distributed across 60+ countries, ensuring high-quality, scalable solutions
+
+- Shape the product’s evolution by identifying opportunities for improvement and contributing to daily decision-making
+
+- Write thorough documentation and implement robust testing for features before shipping
+
+- Collaborate closely with Designer, Product Manager and Android engineers to deliver a unified UX experience across platforms
+
+- Coach and mentor other engineers
+
+You’ll thrive in this role if:
+
+- You have 8+ years experience in mobile engineering with Android and Kotlin.
+
+- You have 2+ years of experience working with Jetpack Compose.
+
+- You have a solid understanding of software design patterns (e.g., MVVM, MVI) and expertise in building modular, scalable app architectures.
+
+- You have good knowledge of reactive programming (Flow, Coroutines and Concurrency).
+
+- You have a strong grasp of testing best practices: knowing what to test, why, and how to write resilient tests.
+
+- You strive for clean code, and you are flexible to balance pragmatism and perfection.
+
+- You have a keen interest in multi-platform development using Kotlin Multiplatform.
+
+Why you should join SumUp
+
+-
+
+Be part of a company that values diversity and celebrates unique perspectives.
+
+-
+
+Work with a global team of skilled professionals in an environment that fosters collaboration, learning, and growth.
+
+-
+
+Be part of a global tribe building a banking solution from the ground up and delivering impactful solutions to the real-life problems of millions of SumUp merchants all over the world
+
+-
+
+Career growth and learning opportunities: We invest in your development through regular training, mentorship programs, SumUp University leadership cohort and a yearly learning budget (2,000 EUR)
+
+- 28 days paid leave + 1 for birthday
+
+-
+
+Sabbatical program for tenured SumUppers
+
+-
+
+Join a global team where you belong: Check out our D&I Initiatives and Employee Resource Groups such as Pride Club, SumAfro, Neurodiversity, Grupos Mais, Women in Tech, and more
+
+-
+
+Health & wellness benefits: in-house fitness classes, gym in the office, subsidized Urban Sports Club and available psychotherapy sessions
+
+-
+
+A lot of other benefits such as Subsidized Public Transport Card, Kita placement assistance, Pension Scheme, Language Learning platform/courses etc.
+
+-
+
+Enrollment onto our virtual stock ownership program - you will own a stake in SumUp’s future success.
+
+Job Application Tip
+
+We recognise that candidates feel they need to meet 100% of the job criteria in order to apply for a job. Please note that this is only a guide. If you don’t tick every box, it’s ok too because it means you have room to learn and develop your career at SumUp.

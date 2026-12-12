@@ -1,0 +1,25 @@
+{
+  "title": "Infrastructure Software Engineer",
+  "company": "Dropbox",
+  "location": "Remote - Mexico",
+  "work_model": "remote",
+  "seniority": "mid-level",
+  "required_skills": [
+    "Python",
+    "Go",
+    "C/C++",
+    "Java",
+    "operating system internals",
+    "filesystems",
+    "databases",
+    "networks",
+    "compilers",
+    "distributed backend systems"
+  ],
+  "nice_to_have": [
+    "semaphores",
+    "mutexes"
+  ],
+  "salary": "",
+  "language": "English"
+}

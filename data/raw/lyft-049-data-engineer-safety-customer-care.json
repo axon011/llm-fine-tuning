@@ -1,0 +1,23 @@
+{
+  "title": "Data Engineer, Safety & Customer Care",
+  "company": "Lyft",
+  "location": "Mexico City, Mexico",
+  "work_model": "",
+  "seniority": "entry-level",
+  "required_skills": [
+    "Spark",
+    "Python",
+    "SQL",
+    "AWS",
+    "Hadoop",
+    "S3",
+    "Hive",
+    "Presto",
+    "Airflow",
+    "ETL",
+    "data warehousing"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

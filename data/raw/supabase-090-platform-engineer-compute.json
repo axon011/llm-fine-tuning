@@ -1,0 +1,27 @@
+{
+  "title": "Platform Engineer - Compute",
+  "company": "Supabase",
+  "location": "Remote, Global",
+  "work_model": "remote",
+  "seniority": "mid-level",
+  "required_skills": [
+    "Go",
+    "TypeScript",
+    "AWS",
+    "Kubernetes",
+    "custom Kubernetes controllers",
+    "networking",
+    "Postgres",
+    "Infrastructure as Code",
+    "Pulumi"
+  ],
+  "nice_to_have": [
+    "GCP",
+    "Azure",
+    "QEMU",
+    "KVM",
+    "NAS"
+  ],
+  "salary": "",
+  "language": "English"
+}

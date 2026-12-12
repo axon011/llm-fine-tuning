@@ -1,0 +1,22 @@
+{
+  "title": "Software Engineer",
+  "company": "Coinbase",
+  "location": "Remote - USA",
+  "work_model": "remote",
+  "seniority": "mid-level",
+  "required_skills": [
+    "Go",
+    "Python",
+    "LLMs",
+    "prompt engineering",
+    "LangGraph",
+    "LangChain",
+    "vulnerability management",
+    "CVE triage",
+    "CVSS",
+    "EPSS"
+  ],
+  "nice_to_have": [],
+  "salary": "128,775-151,500 USD",
+  "language": "English"
+}

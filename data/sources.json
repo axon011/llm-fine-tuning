@@ -1,0 +1,752 @@
+{
+  "brex-000-software-engineer-ii-data-enablement-platform": {
+    "company": "Brex",
+    "board": "greenhouse",
+    "url": "https://www.brex.com/careers/8605070002?gh_jid=8605070002",
+    "fetched": "2026-12-12"
+  },
+  "brex-001-data-scientist-ii-applied-ml": {
+    "company": "Brex",
+    "board": "greenhouse",
+    "url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
+    "fetched": "2026-12-12"
+  },
+  "brex-002-software-engineer-ii-backend": {
+    "company": "Brex",
+    "board": "greenhouse",
+    "url": "https://www.brex.com/careers/8815443002?gh_jid=8815443002",
+    "fetched": "2026-12-12"
+  },
+  "brex-003-senior-software-engineer-frontend": {
+    "company": "Brex",
+    "board": "greenhouse",
+    "url": "https://www.brex.com/careers/8815462002?gh_jid=8815462002",
+    "fetched": "2026-12-12"
+  },
+  "brex-004-senior-software-engineer-product": {
+    "company": "Brex",
+    "board": "greenhouse",
+    "url": "https://www.brex.com/careers/8871548002?gh_jid=8871548002",
+    "fetched": "2026-12-12"
+  },
+  "brex-005-software-engineer-ii-frontend-banking": {
+    "company": "Brex",
+    "board": "greenhouse",
+    "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+    "fetched": "2026-12-12"
+  },
+  "coinbase-006-staff-software-engineer": {
+    "company": "Coinbase",
+    "board": "greenhouse",
+    "url": "https://www.coinbase.com/careers/positions/8021650?gh_jid=8021650",
+    "fetched": "2026-12-12"
+  },
+  "coinbase-007-senior-software-engineer-simple-trade-experience": {
+    "company": "Coinbase",
+    "board": "greenhouse",
+    "url": "https://www.coinbase.com/careers/positions/8103569?gh_jid=8103569",
+    "fetched": "2026-12-12"
+  },
+  "coinbase-008-senior-software-engineer-core-reliability": {
+    "company": "Coinbase",
+    "board": "greenhouse",
+    "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493",
+    "fetched": "2026-12-12"
+  },
+  "coinbase-009-senior-data-scientist-platform": {
+    "company": "Coinbase",
+    "board": "greenhouse",
+    "url": "https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184",
+    "fetched": "2026-12-12"
+  },
+  "coinbase-010-senior-software-engineer-institutional-financing": {
+    "company": "Coinbase",
+    "board": "greenhouse",
+    "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791",
+    "fetched": "2026-12-12"
+  },
+  "coinbase-011-software-engineer": {
+    "company": "Coinbase",
+    "board": "greenhouse",
+    "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+    "fetched": "2026-12-12"
+  },
+  "databricks-012-staff-software-engineer-database-engine-internals": {
+    "company": "Databricks",
+    "board": "greenhouse",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544386002",
+    "fetched": "2026-12-12"
+  },
+  "databricks-013-staff-software-engineer-backend": {
+    "company": "Databricks",
+    "board": "greenhouse",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002",
+    "fetched": "2026-12-12"
+  },
+  "databricks-014-sr-technical-solutions-engineer-platform-support": {
+    "company": "Databricks",
+    "board": "greenhouse",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8337391002",
+    "fetched": "2026-12-12"
+  },
+  "databricks-015-ai-engineer-fde-forward-deployed-engineer": {
+    "company": "Databricks",
+    "board": "greenhouse",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8574655002",
+    "fetched": "2026-12-12"
+  },
+  "databricks-016-solutions-architect": {
+    "company": "Databricks",
+    "board": "greenhouse",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8607718002",
+    "fetched": "2026-12-12"
+  },
+  "databricks-017-sr-solutions-engineer": {
+    "company": "Databricks",
+    "board": "greenhouse",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002",
+    "fetched": "2026-12-12"
+  },
+  "datadog-018-senior-software-engineer-distributed-systems": {
+    "company": "Datadog",
+    "board": "greenhouse",
+    "url": "https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111",
+    "fetched": "2026-12-12"
+  },
+  "decagon-019-engineering-lead-strategic-deployments": {
+    "company": "Decagon",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/decagon/13056902-5ab6-4451-83a8-aa72e9f72532",
+    "fetched": "2026-12-12"
+  },
+  "decagon-020-senior-solutions-engineer": {
+    "company": "Decagon",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/decagon/63dd8fb8-8c5b-44e4-8371-5ad453b56eb8",
+    "fetched": "2026-12-12"
+  },
+  "decagon-021-enterprise-solutions-engineer": {
+    "company": "Decagon",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/decagon/95dadea4-8bd2-421a-bf3f-51c04e102ee2",
+    "fetched": "2026-12-12"
+  },
+  "discord-022-staff-software-engineer-safety-foundations": {
+    "company": "Discord",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8948573002",
+    "fetched": "2026-12-12"
+  },
+  "dropbox-023-senior-backend-product-software-engineer": {
+    "company": "Dropbox",
+    "board": "greenhouse",
+    "url": "https://jobs.dropbox.com/listing/6330333?gh_jid=6330333",
+    "fetched": "2026-12-12"
+  },
+  "dropbox-024-infrastructure-software-engineer": {
+    "company": "Dropbox",
+    "board": "greenhouse",
+    "url": "https://jobs.dropbox.com/listing/7172713?gh_jid=7172713",
+    "fetched": "2026-12-12"
+  },
+  "dropbox-025-backend-product-software-engineer": {
+    "company": "Dropbox",
+    "board": "greenhouse",
+    "url": "https://jobs.dropbox.com/listing/7752226?gh_jid=7752226",
+    "fetched": "2026-12-12"
+  },
+  "dropbox-026-senior-atlassian-cloud-engineer-confluence-ai-enablement": {
+    "company": "Dropbox",
+    "board": "greenhouse",
+    "url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490",
+    "fetched": "2026-12-12"
+  },
+  "dropbox-027-senior-atlassian-cloud-engineer-jira-service-management": {
+    "company": "Dropbox",
+    "board": "greenhouse",
+    "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+    "fetched": "2026-12-12"
+  },
+  "dropbox-028-senior-full-stack-product-software-engineer-application-plat": {
+    "company": "Dropbox",
+    "board": "greenhouse",
+    "url": "https://jobs.dropbox.com/listing/8371077?gh_jid=8371077",
+    "fetched": "2026-12-12"
+  },
+  "duolingo-029-senior-ios-engineer": {
+    "company": "Duolingo",
+    "board": "greenhouse",
+    "url": "https://careers.duolingo.com/jobs/8393272002?gh_jid=8393272002",
+    "fetched": "2026-12-12"
+  },
+  "duolingo-030-senior-software-engineer-ios-growth": {
+    "company": "Duolingo",
+    "board": "greenhouse",
+    "url": "https://careers.duolingo.com/jobs/8693210002?gh_jid=8693210002",
+    "fetched": "2026-12-12"
+  },
+  "duolingo-031-senior-software-engineer-backend-monetization": {
+    "company": "Duolingo",
+    "board": "greenhouse",
+    "url": "https://careers.duolingo.com/jobs/8702288002?gh_jid=8702288002",
+    "fetched": "2026-12-12"
+  },
+  "duolingo-032-senior-software-engineer-android-monetization": {
+    "company": "Duolingo",
+    "board": "greenhouse",
+    "url": "https://careers.duolingo.com/jobs/8702391002?gh_jid=8702391002",
+    "fetched": "2026-12-12"
+  },
+  "duolingo-033-ai-research-engineer-new-phd-graduate": {
+    "company": "Duolingo",
+    "board": "greenhouse",
+    "url": "https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002",
+    "fetched": "2026-12-12"
+  },
+  "duolingo-034-ai-research-intern-phd": {
+    "company": "Duolingo",
+    "board": "greenhouse",
+    "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+    "fetched": "2026-12-12"
+  },
+  "harvey-035-senior-software-engineer-full-stack-nyc": {
+    "company": "Harvey",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/harvey/10900071-f75f-49da-bff7-7e9db5e9b1f9",
+    "fetched": "2026-12-12"
+  },
+  "harvey-036-staff-software-engineer-full-stack": {
+    "company": "Harvey",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/harvey/22635945-1052-45e7-9b13-f94aabce8e9b",
+    "fetched": "2026-12-12"
+  },
+  "harvey-037-staff-software-engineer-frontend": {
+    "company": "Harvey",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/harvey/3931a1b7-573d-4bd8-8fed-3fa8132c3201",
+    "fetched": "2026-12-12"
+  },
+  "harvey-038-staff-software-engineer-full-stack-nyc": {
+    "company": "Harvey",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/harvey/8e513820-55f8-4cbd-8bdd-28a67992469c",
+    "fetched": "2026-12-12"
+  },
+  "harvey-039-staff-software-engineer-backend-nyc": {
+    "company": "Harvey",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/harvey/b774c88e-5d8f-48d3-aed7-948f2e4292b7",
+    "fetched": "2026-12-12"
+  },
+  "harvey-040-staff-software-engineer-full-stack-frontend": {
+    "company": "Harvey",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/harvey/d18248c2-06dc-4e04-9ba6-965cfa9ba72b",
+    "fetched": "2026-12-12"
+  },
+  "instacart-041-senior-machine-learning-engineer-operations-research": {
+    "company": "Instacart",
+    "board": "greenhouse",
+    "url": "https://instacart.careers/job/?gh_jid=7793089",
+    "fetched": "2026-12-12"
+  },
+  "instacart-042-senior-software-engineer-fulfillment": {
+    "company": "Instacart",
+    "board": "greenhouse",
+    "url": "https://instacart.careers/job/?gh_jid=8315996",
+    "fetched": "2026-12-12"
+  },
+  "instacart-043-staff-software-engineer-ads-data-platform": {
+    "company": "Instacart",
+    "board": "greenhouse",
+    "url": "https://instacart.careers/job/?gh_jid=8372846",
+    "fetched": "2026-12-12"
+  },
+  "instacart-044-senior-software-engineer-ii-pricing-incentives-fulfillment": {
+    "company": "Instacart",
+    "board": "greenhouse",
+    "url": "https://instacart.careers/job/?gh_jid=8412255",
+    "fetched": "2026-12-12"
+  },
+  "lyft-045-software-engineer-intern-backend-summer-2027-toronto": {
+    "company": "Lyft",
+    "board": "greenhouse",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+    "fetched": "2026-12-12"
+  },
+  "lyft-046-data-engineer-intern-summer-2027": {
+    "company": "Lyft",
+    "board": "greenhouse",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+    "fetched": "2026-12-12"
+  },
+  "lyft-047-software-engineer-intern-frontend-summer-2027": {
+    "company": "Lyft",
+    "board": "greenhouse",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
+    "fetched": "2026-12-12"
+  },
+  "lyft-048-staff-engineer-luxury": {
+    "company": "Lyft",
+    "board": "greenhouse",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8971149002?gh_jid=8971149002",
+    "fetched": "2026-12-12"
+  },
+  "lyft-049-data-engineer-safety-customer-care": {
+    "company": "Lyft",
+    "board": "greenhouse",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
+    "fetched": "2026-12-12"
+  },
+  "mongodb-050-senior-software-engineer-atlas-clusters": {
+    "company": "MongoDB",
+    "board": "greenhouse",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=7588895",
+    "fetched": "2026-12-12"
+  },
+  "mongodb-051-senior-data-analyst": {
+    "company": "MongoDB",
+    "board": "greenhouse",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8224590",
+    "fetched": "2026-12-12"
+  },
+  "mongodb-052-software-engineer-3-query-optimization": {
+    "company": "MongoDB",
+    "board": "greenhouse",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8286403",
+    "fetched": "2026-12-12"
+  },
+  "mongodb-053-senior-software-engineer-cluster-to-cluster-synchronization-": {
+    "company": "MongoDB",
+    "board": "greenhouse",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8349239",
+    "fetched": "2026-12-12"
+  },
+  "mongodb-054-senior-site-reliability-engineer-agent-engine": {
+    "company": "MongoDB",
+    "board": "greenhouse",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8366599",
+    "fetched": "2026-12-12"
+  },
+  "mongodb-055-senior-solutions-architect-application-modernisation": {
+    "company": "MongoDB",
+    "board": "greenhouse",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
+    "fetched": "2026-12-12"
+  },
+  "okta-056-senior-site-reliability-engineer": {
+    "company": "Okta",
+    "board": "greenhouse",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7963271",
+    "fetched": "2026-12-12"
+  },
+  "okta-057-senior-software-engineer-actions-auth0": {
+    "company": "Okta",
+    "board": "greenhouse",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139694",
+    "fetched": "2026-12-12"
+  },
+  "okta-058-solutions-engineer-okta": {
+    "company": "Okta",
+    "board": "greenhouse",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8168822",
+    "fetched": "2026-12-12"
+  },
+  "okta-059-staff-software-engineer": {
+    "company": "Okta",
+    "board": "greenhouse",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8345801",
+    "fetched": "2026-12-12"
+  },
+  "okta-060-senior-software-engineer": {
+    "company": "Okta",
+    "board": "greenhouse",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404551",
+    "fetched": "2026-12-12"
+  },
+  "openai-061-research-engineer": {
+    "company": "OpenAI",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b",
+    "fetched": "2026-12-12"
+  },
+  "openai-062-re-rs-data-understanding-foundations": {
+    "company": "OpenAI",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/openai/5d1a6c05-e18b-43a2-8808-6498929ac253",
+    "fetched": "2026-12-12"
+  },
+  "openai-063-research-scientist": {
+    "company": "OpenAI",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/openai/5f0c6579-0bfb-4a06-8a43-1dd371499e10",
+    "fetched": "2026-12-12"
+  },
+  "openai-064-software-engineer-backend-chatgpt-voice": {
+    "company": "OpenAI",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a",
+    "fetched": "2026-12-12"
+  },
+  "openai-065-software-engineer-space-foundations-search-databases": {
+    "company": "OpenAI",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
+    "fetched": "2026-12-12"
+  },
+  "perplexity-072-member-of-technical-staff-software-engineer-enterprise-ai-pr": {
+    "company": "Perplexity",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/Perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941",
+    "fetched": "2026-12-12"
+  },
+  "perplexity-073-member-of-technical-staff-enterprise-security-engineer": {
+    "company": "Perplexity",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/Perplexity/4c316774-abea-47d9-b681-5fdc005e4229",
+    "fetched": "2026-12-12"
+  },
+  "perplexity-074-member-of-technical-staff-ai-inference-engineer": {
+    "company": "Perplexity",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/Perplexity/8a976851-9bef-4b07-8d36-567fa9540aef",
+    "fetched": "2026-12-12"
+  },
+  "perplexity-075-member-of-technical-staff-software-engineer-space-sandbox-pl": {
+    "company": "Perplexity",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/Perplexity/9e738c21-f2ab-49d7-b545-b519bb2cf8ae",
+    "fetched": "2026-12-12"
+  },
+  "perplexity-076-member-of-technical-staff-software-engineer-voice-products": {
+    "company": "Perplexity",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3",
+    "fetched": "2026-12-12"
+  },
+  "perplexity-077-member-of-technical-staff-ai-products-early-career-industry": {
+    "company": "Perplexity",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/Perplexity/daa9120e-94ff-46e0-b4bd-4d2d290cb409",
+    "fetched": "2026-12-12"
+  },
+  "pinterest-078-sr-machine-learning-engineer-growth-science": {
+    "company": "Pinterest",
+    "board": "greenhouse",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=5691478",
+    "fetched": "2026-12-12"
+  },
+  "ramp-079-software-engineer-frontend-growth": {
+    "company": "Ramp",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ramp/7cd46077-05fe-4cd7-816f-5528638342f1",
+    "fetched": "2026-12-12"
+  },
+  "ramp-080-software-engineer-security-privacy": {
+    "company": "Ramp",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ramp/95f450a1-0d38-4d58-9aac-9d7e655adc36",
+    "fetched": "2026-12-12"
+  },
+  "robinhood-081-software-engineering-intern-ios-summer-2027": {
+    "company": "Robinhood",
+    "board": "greenhouse",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+    "fetched": "2026-12-12"
+  },
+  "robinhood-082-senior-full-stack-engineer-credit-cards": {
+    "company": "Robinhood",
+    "board": "greenhouse",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502",
+    "fetched": "2026-12-12"
+  },
+  "stripe-083-security-engineer-bridge": {
+    "company": "Stripe",
+    "board": "greenhouse",
+    "url": "https://stripe.com/jobs/search?gh_jid=7776179",
+    "fetched": "2026-12-12"
+  },
+  "stripe-084-full-stack-engineer-support-experience-greater-china-support": {
+    "company": "Stripe",
+    "board": "greenhouse",
+    "url": "https://stripe.com/jobs/search?gh_jid=8039548",
+    "fetched": "2026-12-12"
+  },
+  "stripe-085-full-stack-engineer-money-movement": {
+    "company": "Stripe",
+    "board": "greenhouse",
+    "url": "https://stripe.com/jobs/search?gh_jid=8226261",
+    "fetched": "2026-12-12"
+  },
+  "stripe-086-phd-machine-learning-engineer-intern": {
+    "company": "Stripe",
+    "board": "greenhouse",
+    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+    "fetched": "2026-12-12"
+  },
+  "stripe-087-software-engineer-vulnerability-management": {
+    "company": "Stripe",
+    "board": "greenhouse",
+    "url": "https://stripe.com/jobs/search?gh_jid=8384567",
+    "fetched": "2026-12-12"
+  },
+  "stripe-088-analytics-engineer": {
+    "company": "Stripe",
+    "board": "greenhouse",
+    "url": "https://stripe.com/jobs/search?gh_jid=8430938",
+    "fetched": "2026-12-12"
+  },
+  "supabase-089-multigres-engineer": {
+    "company": "Supabase",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/supabase/2e718684-4f75-4a99-8d6b-3b6bd44e4228",
+    "fetched": "2026-12-12"
+  },
+  "supabase-090-platform-engineer-compute": {
+    "company": "Supabase",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/supabase/6b314e83-6617-49fc-8c73-021ebae9a757",
+    "fetched": "2026-12-12"
+  },
+  "supabase-091-platform-engineer-managed-postgres": {
+    "company": "Supabase",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/supabase/9073c0cd-2545-473a-b2ac-63e4615c69b5",
+    "fetched": "2026-12-12"
+  },
+  "supabase-092-support-engineer-emea": {
+    "company": "Supabase",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
+    "fetched": "2026-12-12"
+  },
+  "supabase-093-support-engineer-amer": {
+    "company": "Supabase",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/supabase/e4e3ccb7-7b7d-42a2-be0f-26cbb5ae4abd",
+    "fetched": "2026-12-12"
+  },
+  "supabase-094-multigres-deployment-engineer": {
+    "company": "Supabase",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/supabase/f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
+    "fetched": "2026-12-12"
+  },
+  "vercel-095-solutions-architect": {
+    "company": "Vercel",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/5796302004",
+    "fetched": "2026-12-12"
+  },
+  "vercel-096-security-software-engineer-iam": {
+    "company": "Vercel",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6093255004",
+    "fetched": "2026-12-12"
+  },
+  "vercel-097-software-engineer-runtimes": {
+    "company": "Vercel",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6150691004",
+    "fetched": "2026-12-12"
+  },
+  "vercel-098-it-operations-engineer": {
+    "company": "Vercel",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6179794004",
+    "fetched": "2026-12-12"
+  },
+  "vercel-099-software-engineer-backend": {
+    "company": "Vercel",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
+    "fetched": "2026-12-12"
+  },
+  "adyen-100-software-engineer-java": {
+    "company": "Adyen",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7095304",
+    "fetched": "2026-12-12"
+  },
+  "adyen-101-senior-implementation-engineer": {
+    "company": "Adyen",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8152859",
+    "fetched": "2026-12-12"
+  },
+  "adyen-102-implementation-engineer": {
+    "company": "Adyen",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8370587",
+    "fetched": "2026-12-12"
+  },
+  "affirm-103-software-engineer-intern-machine-learning-summer-2027-early-": {
+    "company": "Affirm",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+    "fetched": "2026-12-12"
+  },
+  "affirm-104-software-engineer-intern-summer-2027-early-career": {
+    "company": "Affirm",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+    "fetched": "2026-12-12"
+  },
+  "affirm-105-software-engineer-i-early-career-london": {
+    "company": "Affirm",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011718003",
+    "fetched": "2026-12-12"
+  },
+  "carta-106-senior-software-engineer-ii-london": {
+    "company": "Carta",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8209598003",
+    "fetched": "2026-12-12"
+  },
+  "elevenlabs-107-research-engineer": {
+    "company": "Elevenlabs",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/3d650946-5ac2-4729-9ae4-129c43fcd0b5",
+    "fetched": "2026-12-12"
+  },
+  "elevenlabs-108-audio-engineering-freelance": {
+    "company": "Elevenlabs",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/4389da7f-b5c9-4660-aaf2-d097f4caba07",
+    "fetched": "2026-12-12"
+  },
+  "elevenlabs-109-full-stack-engineer-frontend-leaning-studio": {
+    "company": "Elevenlabs",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
+    "fetched": "2026-12-12"
+  },
+  "modal-110-ml-research-intern": {
+    "company": "Modal",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a",
+    "fetched": "2026-12-12"
+  },
+  "modal-111-member-of-technical-staff-research-inference": {
+    "company": "Modal",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/modal/73c97bbc-8e27-4c5d-b38b-90b3afdb0d93",
+    "fetched": "2026-12-12"
+  },
+  "modal-112-gtm-engineer-data-platform": {
+    "company": "Modal",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
+    "fetched": "2026-12-12"
+  },
+  "pinecone-113-associate-field-engineer": {
+    "company": "Pinecone",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/pinecone/2cf3b58f-a912-497f-9bfe-84144c4a1e3d",
+    "fetched": "2026-12-12"
+  },
+  "pinecone-114-senior-staff-software-engineer-database-team": {
+    "company": "Pinecone",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/pinecone/4ef4269b-94c4-4c7c-93ee-15a882caa767",
+    "fetched": "2026-12-12"
+  },
+  "pinecone-115-solutions-engineer": {
+    "company": "Pinecone",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/pinecone/a50c376a-0216-40b2-9525-da89d47ef190",
+    "fetched": "2026-12-12"
+  },
+  "replit-116-senior-software-engineer-replit-cloud": {
+    "company": "Replit",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/replit/7fa1826e-d7fd-4837-8485-97de895ba7fc",
+    "fetched": "2026-12-12"
+  },
+  "roblox-117-principal-software-engineer-app-performance": {
+    "company": "Roblox",
+    "board": "greenhouse",
+    "url": "https://careers.roblox.com/jobs/8233354?gh_jid=8233354",
+    "fetched": "2026-12-12"
+  },
+  "roblox-118-software-engineer-engine-harmony": {
+    "company": "Roblox",
+    "board": "greenhouse",
+    "url": "https://careers.roblox.com/jobs/8243631?gh_jid=8243631",
+    "fetched": "2026-12-12"
+  },
+  "roblox-119-senior-software-engineer-build-platform": {
+    "company": "Roblox",
+    "board": "greenhouse",
+    "url": "https://careers.roblox.com/jobs/8311454?gh_jid=8311454",
+    "fetched": "2026-12-12"
+  },
+  "singlestore-121-software-engineer-intern-engine-2027": {
+    "company": "SingleStore",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
+    "fetched": "2026-12-12"
+  },
+  "singlestore-122-software-engineer-helios-new-grad-2027": {
+    "company": "SingleStore",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205389",
+    "fetched": "2026-12-12"
+  },
+  "snowflake-123-software-engineer-java-platform": {
+    "company": "Snowflake",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/snowflake/23c94498-23c8-4d6e-a1d8-4355bf605663",
+    "fetched": "2026-12-12"
+  },
+  "snowflake-124-staff-software-engineer-postgres-control-plane": {
+    "company": "Snowflake",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/snowflake/b99ba76c-0938-4a41-931b-d1fb2543126c",
+    "fetched": "2026-12-12"
+  },
+  "sumup-126-senior-android-engineer-kmp": {
+    "company": "SumUp",
+    "board": "greenhouse",
+    "url": "https://sumup.com/careers/positions/8003469002?gh_jid=8003469002",
+    "fetched": "2026-12-12"
+  },
+  "sumup-127-merchant-security-expert-with-dutch-and-english": {
+    "company": "SumUp",
+    "board": "greenhouse",
+    "url": "https://sumup.com/careers/positions/8871255002?gh_jid=8871255002",
+    "fetched": "2026-12-12"
+  },
+  "togetherai-128-ai-infrastructure-systems-engineer": {
+    "company": "Together AI",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/togetherai/jobs/4555544007",
+    "fetched": "2026-12-12"
+  },
+  "togetherai-129-solutions-architect-inference": {
+    "company": "Together AI",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/togetherai/jobs/4946442007",
+    "fetched": "2026-12-12"
+  },
+  "togetherai-130-research-intern-frontier-agents-summer-2027": {
+    "company": "Together AI",
+    "board": "greenhouse",
+    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
+    "fetched": "2026-12-12"
+  },
+  "writer-131-software-engineer-agents-uk": {
+    "company": "Writer",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/WRITER/19ebb038-e398-4a45-b40b-53333d534777",
+    "fetched": "2026-12-12"
+  },
+  "writer-132-support-engineer-uk": {
+    "company": "Writer",
+    "board": "ashby",
+    "url": "https://jobs.ashbyhq.com/WRITER/a360adc0-5875-4627-bafa-fc4356a64399",
+    "fetched": "2026-12-12"
+  }
+}

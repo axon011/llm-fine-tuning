@@ -1,0 +1,22 @@
+{
+  "title": "Senior Data Analyst",
+  "company": "MongoDB",
+  "location": "Gurugram",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "SQL",
+    "Trino",
+    "BigQuery",
+    "Python",
+    "Tableau",
+    "agent-driven development",
+    "consumption-based revenue data"
+  ],
+  "nice_to_have": [
+    "dbt",
+    "analytics engineering"
+  ],
+  "salary": "",
+  "language": "English"
+}

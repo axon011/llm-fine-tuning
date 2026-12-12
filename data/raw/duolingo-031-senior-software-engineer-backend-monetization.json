@@ -1,0 +1,26 @@
+{
+  "title": "Senior Software Engineer, Backend, Monetization",
+  "company": "Duolingo",
+  "location": "Beijing, China",
+  "work_model": "",
+  "seniority": "senior",
+  "required_skills": [
+    "Java",
+    "Python",
+    "Kotlin",
+    "database technologies",
+    "data structures",
+    "algorithms",
+    "software design"
+  ],
+  "nice_to_have": [
+    "high-traffic APIs",
+    "public cloud",
+    "OpenTelemetry",
+    "Grafana",
+    "Prometheus",
+    "DataDog"
+  ],
+  "salary": "804,949-1,088,971 CNY",
+  "language": "English"
+}

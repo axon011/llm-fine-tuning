@@ -1,0 +1,25 @@
+{
+  "n": 51,
+  "work_model": {
+    "gold_non_empty": 21,
+    "said_empty": 21,
+    "gold_empty": 30,
+    "gold_empty_pred_non_empty": 0
+  },
+  "seniority_confusion": {
+    "gold=entry-level pred=entry-level": 5,
+    "gold=entry-level pred=mid-level": 3,
+    "gold=entry-level pred=senior": 2,
+    "gold=mid-level pred=mid-level": 7,
+    "gold=mid-level pred=senior": 10,
+    "gold=none pred=mid-level": 2,
+    "gold=none pred=senior": 3,
+    "gold=senior pred=early entry-level": 1,
+    "gold=senior pred=mid-level": 2,
+    "gold=senior pred=senior": 16
+  },
+  "location": {
+    "wrong": 8,
+    "work_model_word_inside_location": 5
+  }
+}

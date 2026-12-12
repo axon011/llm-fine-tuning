@@ -1,0 +1,19 @@
+{
+  "title": "Senior Software Engineer, Atlas Clusters",
+  "company": "MongoDB",
+  "location": "Dublin",
+  "work_model": "hybrid",
+  "seniority": "senior",
+  "required_skills": [
+    "distributed backend systems",
+    "Go",
+    "Java",
+    "C#",
+    "AWS",
+    "Azure",
+    "GCP"
+  ],
+  "nice_to_have": [],
+  "salary": "",
+  "language": "English"
+}

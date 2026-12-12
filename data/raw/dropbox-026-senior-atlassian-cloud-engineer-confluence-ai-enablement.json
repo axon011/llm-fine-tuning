@@ -1,0 +1,30 @@
+{
+  "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+  "company": "Dropbox",
+  "location": "Remote - Canada: Select locations",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "Confluence Cloud",
+    "knowledge governance",
+    "information architecture",
+    "platform automation",
+    "integrations",
+    "permissions",
+    "enterprise SaaS governance"
+  ],
+  "nice_to_have": [
+    "Jira Cloud",
+    "Jira Service Management",
+    "Loom",
+    "Atlassian Rovo",
+    "RAG",
+    "enterprise search",
+    "Python",
+    "JavaScript",
+    "Groovy",
+    "Atlassian REST APIs"
+  ],
+  "salary": "134,300-181,700 CAD",
+  "language": "English"
+}

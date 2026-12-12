@@ -1,0 +1,23 @@
+{
+  "title": "Senior Machine Learning Engineer, Operations Research",
+  "company": "Instacart",
+  "location": "United States - Remote",
+  "work_model": "remote",
+  "seniority": "senior",
+  "required_skills": [
+    "machine learning",
+    "Python",
+    "SQL",
+    "Pandas",
+    "scikit-learn",
+    "XGBoost",
+    "Keras",
+    "TensorFlow"
+  ],
+  "nice_to_have": [
+    "deep learning frameworks",
+    "optimization techniques"
+  ],
+  "salary": "207,000-218,500 USD",
+  "language": "English"
+}

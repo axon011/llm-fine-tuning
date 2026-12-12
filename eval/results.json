@@ -1,0 +1,1188 @@
+{
+  "test_file": "data/processed/test.jsonl",
+  "n_test": 51,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 1280,
+    "seed": 1212
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "interval": "percentile 95%",
+    "unit": "test ad"
+  },
+  "header_rule_note": "no model: copy the first three lines of the ad as title, company and location, say language English, leave everything else empty",
+  "non_header_fields": [
+    "work_model",
+    "seniority",
+    "required_skills",
+    "nice_to_have",
+    "salary",
+    "language"
+  ],
+  "scoring_note": "strict = normalized exact match for text fields, set F1 for lists; output that is not a JSON object scores 0 on every field. Predictions are parsed leniently (first '{' to last '}'); strict_json counts only outputs that were a clean JSON object.",
+  "systems": {
+    "header_rule": {
+      "n": 51,
+      "validity": {
+        "strict_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "lenient_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "strict": {
+        "title": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "company": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.8824,
+          "ci95": [
+            0.7843,
+            0.9608
+          ]
+        },
+        "work_model": {
+          "mean": 0.5882,
+          "ci95": [
+            0.451,
+            0.7255
+          ]
+        },
+        "seniority": {
+          "mean": 0.098,
+          "ci95": [
+            0.0196,
+            0.1961
+          ]
+        },
+        "required_skills": {
+          "mean": 0.0784,
+          "ci95": [
+            0.0196,
+            0.1569
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.4118,
+          "ci95": [
+            0.2745,
+            0.549
+          ]
+        },
+        "salary": {
+          "mean": 0.7059,
+          "ci95": [
+            0.5877,
+            0.8235
+          ]
+        },
+        "language": {
+          "mean": 0.902,
+          "ci95": [
+            0.8235,
+            0.9804
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.6296,
+          "ci95": [
+            0.5969,
+            0.6623
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.4641,
+          "ci95": [
+            0.4216,
+            0.5065
+          ]
+        }
+      },
+      "lenient": {
+        "title": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "company": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.9804,
+          "ci95": [
+            0.9412,
+            1.0
+          ]
+        },
+        "work_model": {
+          "mean": 0.5882,
+          "ci95": [
+            0.451,
+            0.7255
+          ]
+        },
+        "seniority": {
+          "mean": 0.098,
+          "ci95": [
+            0.0196,
+            0.1961
+          ]
+        },
+        "required_skills": {
+          "mean": 0.0784,
+          "ci95": [
+            0.0196,
+            0.1569
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.4118,
+          "ci95": [
+            0.2745,
+            0.549
+          ]
+        },
+        "salary": {
+          "mean": 0.7059,
+          "ci95": [
+            0.5877,
+            0.8235
+          ]
+        },
+        "language": {
+          "mean": 0.9804,
+          "ci95": [
+            0.9412,
+            1.0
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.6492,
+          "ci95": [
+            0.6209,
+            0.6776
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.4771,
+          "ci95": [
+            0.4346,
+            0.5196
+          ]
+        }
+      },
+      "by_source": {
+        "ashby": {
+          "n": 13,
+          "strict_mean_of_fields": {
+            "mean": 0.6838,
+            "ci95": [
+              0.6325,
+              0.735
+            ]
+          }
+        },
+        "greenhouse": {
+          "n": 38,
+          "strict_mean_of_fields": {
+            "mean": 0.6111,
+            "ci95": [
+              0.5731,
+              0.6462
+            ]
+          }
+        }
+      },
+      "generation": {
+        "mean_seconds_per_ad": 0.0,
+        "ads_hitting_max_new_tokens": 0,
+        "mean_prompt_tokens": 0.0
+      }
+    },
+    "base_zero": {
+      "n": 51,
+      "validity": {
+        "strict_json": {
+          "mean": 0.9804,
+          "ci95": [
+            0.9412,
+            1.0
+          ]
+        },
+        "lenient_json": {
+          "mean": 0.9804,
+          "ci95": [
+            0.9412,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "mean": 0.1176,
+          "ci95": [
+            0.0392,
+            0.2157
+          ]
+        }
+      },
+      "strict": {
+        "title": {
+          "mean": 0.1765,
+          "ci95": [
+            0.0784,
+            0.2941
+          ]
+        },
+        "company": {
+          "mean": 0.9412,
+          "ci95": [
+            0.8627,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.6471,
+          "ci95": [
+            0.5098,
+            0.7843
+          ]
+        },
+        "work_model": {
+          "mean": 0.3137,
+          "ci95": [
+            0.1961,
+            0.451
+          ]
+        },
+        "seniority": {
+          "mean": 0.1176,
+          "ci95": [
+            0.0392,
+            0.2157
+          ]
+        },
+        "required_skills": {
+          "mean": 0.2054,
+          "ci95": [
+            0.1381,
+            0.2773
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.0905,
+          "ci95": [
+            0.0245,
+            0.1705
+          ]
+        },
+        "salary": {
+          "mean": 0.0196,
+          "ci95": [
+            0.0,
+            0.0588
+          ]
+        },
+        "language": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.2791,
+          "ci95": [
+            0.2451,
+            0.3143
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.1245,
+          "ci95": [
+            0.0924,
+            0.1605
+          ]
+        }
+      },
+      "lenient": {
+        "title": {
+          "mean": 0.8824,
+          "ci95": [
+            0.7843,
+            0.9608
+          ]
+        },
+        "company": {
+          "mean": 0.9412,
+          "ci95": [
+            0.8627,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.7647,
+          "ci95": [
+            0.6471,
+            0.8824
+          ]
+        },
+        "work_model": {
+          "mean": 0.3137,
+          "ci95": [
+            0.1961,
+            0.451
+          ]
+        },
+        "seniority": {
+          "mean": 0.1176,
+          "ci95": [
+            0.0392,
+            0.2157
+          ]
+        },
+        "required_skills": {
+          "mean": 0.2188,
+          "ci95": [
+            0.148,
+            0.2942
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.1032,
+          "ci95": [
+            0.0342,
+            0.186
+          ]
+        },
+        "salary": {
+          "mean": 0.0196,
+          "ci95": [
+            0.0,
+            0.0588
+          ]
+        },
+        "language": {
+          "mean": 0.0196,
+          "ci95": [
+            0.0,
+            0.0588
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.3757,
+          "ci95": [
+            0.3426,
+            0.4078
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.1321,
+          "ci95": [
+            0.0989,
+            0.1681
+          ]
+        }
+      },
+      "by_source": {
+        "ashby": {
+          "n": 13,
+          "strict_mean_of_fields": {
+            "mean": 0.346,
+            "ci95": [
+              0.2894,
+              0.4063
+            ]
+          }
+        },
+        "greenhouse": {
+          "n": 38,
+          "strict_mean_of_fields": {
+            "mean": 0.2562,
+            "ci95": [
+              0.2172,
+              0.2947
+            ]
+          }
+        }
+      },
+      "generation": {
+        "mean_seconds_per_ad": 12.58,
+        "ads_hitting_max_new_tokens": 1,
+        "mean_prompt_tokens": 972.6
+      }
+    },
+    "base_few": {
+      "n": 51,
+      "validity": {
+        "strict_json": {
+          "mean": 0.2353,
+          "ci95": [
+            0.1176,
+            0.3529
+          ]
+        },
+        "lenient_json": {
+          "mean": 0.2353,
+          "ci95": [
+            0.1176,
+            0.3529
+          ]
+        },
+        "schema_valid": {
+          "mean": 0.1765,
+          "ci95": [
+            0.0784,
+            0.2941
+          ]
+        }
+      },
+      "strict": {
+        "title": {
+          "mean": 0.2353,
+          "ci95": [
+            0.1176,
+            0.3529
+          ]
+        },
+        "company": {
+          "mean": 0.2353,
+          "ci95": [
+            0.1176,
+            0.3529
+          ]
+        },
+        "location": {
+          "mean": 0.2157,
+          "ci95": [
+            0.098,
+            0.3333
+          ]
+        },
+        "work_model": {
+          "mean": 0.1373,
+          "ci95": [
+            0.0588,
+            0.2353
+          ]
+        },
+        "seniority": {
+          "mean": 0.0784,
+          "ci95": [
+            0.0196,
+            0.1569
+          ]
+        },
+        "required_skills": {
+          "mean": 0.0411,
+          "ci95": [
+            0.0118,
+            0.0787
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.0219,
+          "ci95": [
+            0.0,
+            0.0634
+          ]
+        },
+        "salary": {
+          "mean": 0.1961,
+          "ci95": [
+            0.098,
+            0.3137
+          ]
+        },
+        "language": {
+          "mean": 0.1176,
+          "ci95": [
+            0.0392,
+            0.2157
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.1421,
+          "ci95": [
+            0.072,
+            0.2156
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.0987,
+          "ci95": [
+            0.0468,
+            0.156
+          ]
+        }
+      },
+      "lenient": {
+        "title": {
+          "mean": 0.2353,
+          "ci95": [
+            0.1176,
+            0.3529
+          ]
+        },
+        "company": {
+          "mean": 0.2353,
+          "ci95": [
+            0.1176,
+            0.3529
+          ]
+        },
+        "location": {
+          "mean": 0.2157,
+          "ci95": [
+            0.098,
+            0.3333
+          ]
+        },
+        "work_model": {
+          "mean": 0.1373,
+          "ci95": [
+            0.0588,
+            0.2353
+          ]
+        },
+        "seniority": {
+          "mean": 0.0784,
+          "ci95": [
+            0.0196,
+            0.1569
+          ]
+        },
+        "required_skills": {
+          "mean": 0.0522,
+          "ci95": [
+            0.0168,
+            0.0968
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.0357,
+          "ci95": [
+            0.0041,
+            0.0826
+          ]
+        },
+        "salary": {
+          "mean": 0.1961,
+          "ci95": [
+            0.098,
+            0.3137
+          ]
+        },
+        "language": {
+          "mean": 0.1765,
+          "ci95": [
+            0.0784,
+            0.2941
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.1514,
+          "ci95": [
+            0.0765,
+            0.2296
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.1127,
+          "ci95": [
+            0.0533,
+            0.1767
+          ]
+        }
+      },
+      "by_source": {
+        "ashby": {
+          "n": 13,
+          "strict_mean_of_fields": {
+            "mean": 0.0855,
+            "ci95": [
+              0.0,
+              0.2051
+            ]
+          }
+        },
+        "greenhouse": {
+          "n": 38,
+          "strict_mean_of_fields": {
+            "mean": 0.1614,
+            "ci95": [
+              0.0785,
+              0.2551
+            ]
+          }
+        }
+      },
+      "generation": {
+        "mean_seconds_per_ad": 103.95,
+        "ads_hitting_max_new_tokens": 39,
+        "mean_prompt_tokens": 2705.6
+      }
+    },
+    "finetuned": {
+      "n": 51,
+      "validity": {
+        "strict_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "lenient_json": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "strict": {
+        "title": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "company": {
+          "mean": 0.9608,
+          "ci95": [
+            0.902,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.8431,
+          "ci95": [
+            0.7451,
+            0.9412
+          ]
+        },
+        "work_model": {
+          "mean": 0.5882,
+          "ci95": [
+            0.451,
+            0.7255
+          ]
+        },
+        "seniority": {
+          "mean": 0.549,
+          "ci95": [
+            0.4118,
+            0.6863
+          ]
+        },
+        "required_skills": {
+          "mean": 0.4587,
+          "ci95": [
+            0.371,
+            0.5472
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.4009,
+          "ci95": [
+            0.2723,
+            0.5359
+          ]
+        },
+        "salary": {
+          "mean": 0.9216,
+          "ci95": [
+            0.8431,
+            0.9804
+          ]
+        },
+        "language": {
+          "mean": 0.902,
+          "ci95": [
+            0.8235,
+            0.9804
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.736,
+          "ci95": [
+            0.6985,
+            0.7737
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.6367,
+          "ci95": [
+            0.5883,
+            0.6847
+          ]
+        }
+      },
+      "lenient": {
+        "title": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "company": {
+          "mean": 0.9608,
+          "ci95": [
+            0.902,
+            1.0
+          ]
+        },
+        "location": {
+          "mean": 0.9412,
+          "ci95": [
+            0.8627,
+            1.0
+          ]
+        },
+        "work_model": {
+          "mean": 0.5882,
+          "ci95": [
+            0.451,
+            0.7255
+          ]
+        },
+        "seniority": {
+          "mean": 0.549,
+          "ci95": [
+            0.4118,
+            0.6863
+          ]
+        },
+        "required_skills": {
+          "mean": 0.5171,
+          "ci95": [
+            0.4341,
+            0.6001
+          ]
+        },
+        "nice_to_have": {
+          "mean": 0.4044,
+          "ci95": [
+            0.2745,
+            0.5381
+          ]
+        },
+        "salary": {
+          "mean": 0.9216,
+          "ci95": [
+            0.8431,
+            0.9804
+          ]
+        },
+        "language": {
+          "mean": 0.9804,
+          "ci95": [
+            0.9412,
+            1.0
+          ]
+        },
+        "mean_of_fields": {
+          "mean": 0.7625,
+          "ci95": [
+            0.7273,
+            0.7967
+          ]
+        },
+        "mean_of_non_header_fields": {
+          "mean": 0.6601,
+          "ci95": [
+            0.6132,
+            0.7068
+          ]
+        }
+      },
+      "by_source": {
+        "ashby": {
+          "n": 13,
+          "strict_mean_of_fields": {
+            "mean": 0.7195,
+            "ci95": [
+              0.6505,
+              0.7867
+            ]
+          }
+        },
+        "greenhouse": {
+          "n": 38,
+          "strict_mean_of_fields": {
+            "mean": 0.7417,
+            "ci95": [
+              0.6973,
+              0.7853
+            ]
+          }
+        }
+      },
+      "generation": {
+        "mean_seconds_per_ad": 12.14,
+        "ads_hitting_max_new_tokens": 0,
+        "mean_prompt_tokens": 972.6
+      }
+    }
+  },
+  "paired_diff_strict": {
+    "finetuned_minus_header_rule": {
+      "title": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "company": {
+        "mean_diff": -0.0392,
+        "ci95": [
+          -0.098,
+          0.0
+        ]
+      },
+      "location": {
+        "mean_diff": -0.0392,
+        "ci95": [
+          -0.098,
+          0.0
+        ]
+      },
+      "work_model": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "seniority": {
+        "mean_diff": 0.451,
+        "ci95": [
+          0.2745,
+          0.6275
+        ]
+      },
+      "required_skills": {
+        "mean_diff": 0.3802,
+        "ci95": [
+          0.2401,
+          0.51
+        ]
+      },
+      "nice_to_have": {
+        "mean_diff": -0.0109,
+        "ci95": [
+          -0.0588,
+          0.0261
+        ]
+      },
+      "salary": {
+        "mean_diff": 0.2157,
+        "ci95": [
+          0.098,
+          0.3333
+        ]
+      },
+      "language": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_of_fields": {
+        "mean_diff": 0.1064,
+        "ci95": [
+          0.071,
+          0.1394
+        ]
+      },
+      "mean_of_non_header_fields": {
+        "mean_diff": 0.1727,
+        "ci95": [
+          0.126,
+          0.2166
+        ]
+      }
+    },
+    "finetuned_minus_base_few": {
+      "title": {
+        "mean_diff": 0.7647,
+        "ci95": [
+          0.6471,
+          0.8824
+        ]
+      },
+      "company": {
+        "mean_diff": 0.7255,
+        "ci95": [
+          0.6078,
+          0.8431
+        ]
+      },
+      "location": {
+        "mean_diff": 0.6275,
+        "ci95": [
+          0.4902,
+          0.7647
+        ]
+      },
+      "work_model": {
+        "mean_diff": 0.451,
+        "ci95": [
+          0.3137,
+          0.5882
+        ]
+      },
+      "seniority": {
+        "mean_diff": 0.4706,
+        "ci95": [
+          0.3137,
+          0.6078
+        ]
+      },
+      "required_skills": {
+        "mean_diff": 0.4175,
+        "ci95": [
+          0.3295,
+          0.5068
+        ]
+      },
+      "nice_to_have": {
+        "mean_diff": 0.379,
+        "ci95": [
+          0.2504,
+          0.5116
+        ]
+      },
+      "salary": {
+        "mean_diff": 0.7255,
+        "ci95": [
+          0.6078,
+          0.8431
+        ]
+      },
+      "language": {
+        "mean_diff": 0.7843,
+        "ci95": [
+          0.6667,
+          0.8824
+        ]
+      },
+      "mean_of_fields": {
+        "mean_diff": 0.5939,
+        "ci95": [
+          0.5072,
+          0.6768
+        ]
+      },
+      "mean_of_non_header_fields": {
+        "mean_diff": 0.538,
+        "ci95": [
+          0.4629,
+          0.6113
+        ]
+      }
+    },
+    "finetuned_minus_base_zero": {
+      "title": {
+        "mean_diff": 0.8235,
+        "ci95": [
+          0.7059,
+          0.9216
+        ]
+      },
+      "company": {
+        "mean_diff": 0.0196,
+        "ci95": [
+          -0.0588,
+          0.098
+        ]
+      },
+      "location": {
+        "mean_diff": 0.1961,
+        "ci95": [
+          0.0392,
+          0.3529
+        ]
+      },
+      "work_model": {
+        "mean_diff": 0.2745,
+        "ci95": [
+          0.0196,
+          0.5098
+        ]
+      },
+      "seniority": {
+        "mean_diff": 0.4314,
+        "ci95": [
+          0.2353,
+          0.6078
+        ]
+      },
+      "required_skills": {
+        "mean_diff": 0.2533,
+        "ci95": [
+          0.1722,
+          0.3393
+        ]
+      },
+      "nice_to_have": {
+        "mean_diff": 0.3104,
+        "ci95": [
+          0.1737,
+          0.4525
+        ]
+      },
+      "salary": {
+        "mean_diff": 0.902,
+        "ci95": [
+          0.8235,
+          0.9804
+        ]
+      },
+      "language": {
+        "mean_diff": 0.902,
+        "ci95": [
+          0.8235,
+          0.9804
+        ]
+      },
+      "mean_of_fields": {
+        "mean_diff": 0.457,
+        "ci95": [
+          0.4029,
+          0.5093
+        ]
+      },
+      "mean_of_non_header_fields": {
+        "mean_diff": 0.5122,
+        "ci95": [
+          0.4455,
+          0.5764
+        ]
+      }
+    },
+    "base_few_minus_base_zero": {
+      "title": {
+        "mean_diff": 0.0588,
+        "ci95": [
+          -0.0784,
+          0.1961
+        ]
+      },
+      "company": {
+        "mean_diff": -0.7059,
+        "ci95": [
+          -0.8431,
+          -0.5686
+        ]
+      },
+      "location": {
+        "mean_diff": -0.4314,
+        "ci95": [
+          -0.6078,
+          -0.2353
+        ]
+      },
+      "work_model": {
+        "mean_diff": -0.1765,
+        "ci95": [
+          -0.3529,
+          -0.0196
+        ]
+      },
+      "seniority": {
+        "mean_diff": -0.0392,
+        "ci95": [
+          -0.1569,
+          0.0784
+        ]
+      },
+      "required_skills": {
+        "mean_diff": -0.1643,
+        "ci95": [
+          -0.2427,
+          -0.0907
+        ]
+      },
+      "nice_to_have": {
+        "mean_diff": -0.0686,
+        "ci95": [
+          -0.1597,
+          0.0121
+        ]
+      },
+      "salary": {
+        "mean_diff": 0.1765,
+        "ci95": [
+          0.0588,
+          0.2941
+        ]
+      },
+      "language": {
+        "mean_diff": 0.1176,
+        "ci95": [
+          0.0392,
+          0.2157
+        ]
+      },
+      "mean_of_fields": {
+        "mean_diff": -0.137,
+        "ci95": [
+          -0.2188,
+          -0.0518
+        ]
+      },
+      "mean_of_non_header_fields": {
+        "mean_diff": -0.0257,
+        "ci95": [
+          -0.0934,
+          0.043
+        ]
+      }
+    }
+  }
+}
