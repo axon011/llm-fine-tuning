@@ -42,6 +42,11 @@ def read_jsonl(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
+def few_shots(train: list[dict], k: int = 3) -> list[tuple[str, dict]]:
+    """The (ad text, label dict) pairs build_messages expects, from the training split only."""
+    return [(r["input"], json.loads(r["output"])) for r in pick_few_shot(train, k=k)]
+
+
 def pred_path(system: str) -> Path:
     return EVAL_DIR / f"predictions_{system}.jsonl"
 
@@ -56,7 +61,7 @@ def generate(args):
     set_seed(SEED)
     train = read_jsonl(ROOT / args.train_file)
     test = read_jsonl(ROOT / args.test_file)
-    shots = pick_few_shot(train, k=3) if args.system == "base_few" else ()
+    shots = few_shots(train) if args.system == "base_few" else ()
 
     tok = AutoTokenizer.from_pretrained(BASE)
     bnb = BitsAndBytesConfig(

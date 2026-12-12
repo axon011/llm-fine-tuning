@@ -60,3 +60,16 @@ def test_missing_prediction_is_an_error_not_a_silent_zero(tmp_path, monkeypatch)
     test.append({"id": "ad_unpredicted", "source": "original", "input": "x", "output": json.dumps(GOLD)})
     with pytest.raises(SystemExit):
         ev.score_system("base_zero", test)
+
+
+def test_few_shot_messages_build_from_training_rows():
+    from jdx.prompts import build_messages
+
+    train = [{"id": f"t{i}", "company_group": f"c{i}", "source": "greenhouse",
+              "input": "ad " + "x" * i, "output": json.dumps(GOLD)} for i in range(5)]
+    shots = ev.few_shots(train, k=3)
+    msgs = build_messages("the new ad", shots)
+    # system + 3 x (user, assistant) + final user
+    assert [m["role"] for m in msgs] == ["system"] + ["user", "assistant"] * 3 + ["user"]
+    assert json.loads(msgs[2]["content"]) == GOLD
+    assert msgs[-1]["content"] == "the new ad"
