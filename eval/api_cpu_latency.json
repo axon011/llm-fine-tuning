@@ -1,0 +1,40 @@
+{
+  "cpu_count": 16,
+  "runs": [
+    {
+      "id": "brex-000-software-engineer-ii-data-enablement-platform",
+      "status": 200,
+      "seconds": 41.4,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "coinbase-010-senior-software-engineer-institutional-financing",
+      "status": 200,
+      "seconds": 25.3,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "duolingo-034-ai-research-intern-phd",
+      "status": 200,
+      "seconds": 26.1,
+      "attempts": 1,
+      "title_match": true
+    },
+    {
+      "id": "mercura",
+      "status": 200,
+      "seconds": 20.8,
+      "attempts": 1,
+      "title_match": false
+    },
+    {
+      "id": "perplexity-077-member-of-technical-staff-ai-products-early-career-industry",
+      "status": 200,
+      "seconds": 23.2,
+      "attempts": 1,
+      "title_match": true
+    }
+  ]
+}
