@@ -95,3 +95,17 @@ Note on the source of these 38 ads: the texts are condensed summaries with a fix
 Company", "Required Skills", sometimes a trailing `Language:` line), not verbatim postings, and their
 original URLs were not recorded. 24 of them contain a `Language:` line that states the answer to the
 `language` field. See the README for what that means for the results.
+
+## Correction made after the first evaluation (2026-12-12)
+
+While reading the fine-tuned model's mistakes, two test labels turned out to be wrong:
+`harvey-035-senior-software-engineer-full-stack-nyc` and `harvey-036-staff-software-engineer-full-stack`
+had `work_model: ""`, but both ads say "We use an in-person work model". The sibling ad
+`harvey-039-staff-software-engineer-backend-nyc` is labelled `on-site` for the same sentence, so both
+were changed to `on-site`. I looked for the same sentence pattern in all 132 ads; no other label
+needed this change, and neither ad is in the training split, so the adapter was not retrained.
+
+This was a change to test labels made after the model's predictions were seen, so the effect is
+recorded here: the `work_model` score moved from 0.46 to 0.44 for the fine-tuned model, 0.32 to 0.34
+for base zero-shot and 0.34 to 0.30 for base few-shot. The mean over fields moved by less than 0.005
+for every system. No other test label was changed after evaluation.
