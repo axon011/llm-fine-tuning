@@ -58,3 +58,11 @@ def test_every_committed_label_has_all_keys_and_vocab():
         flags = [f for f in check_example(j.with_suffix(".txt").read_text(encoding="utf-8"), label)
                  if "vocabulary" in f or "missing keys" in f]
         assert flags == [], (j.name, flags)
+
+
+def test_leak_lines_flags_label_field_lines_and_ignores_prose():
+    from check_labels import leak_lines
+
+    text = ("Title\nLanguage: English\n- Work model: hybrid\nWe value language skills: Python, Go\n"
+            "Seniority:  senior\nLocation: Berlin\n")
+    assert leak_lines(text) == ["Language: English", "- Work model: hybrid", "Seniority:  senior"]
