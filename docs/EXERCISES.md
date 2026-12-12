@@ -5,8 +5,8 @@ produce yourself will differ a little from the ones in the README (GPU kernels a
 identical across machines); the *direction* and rough size should match. Always run
 `python -m pytest -q` before and after a change.
 
-Training takes about 25 minutes on a 4 GB GPU and evaluation about the same per system, so
-exercises 3 to 5 are overnight-sized. Change `--output_dir` and the prediction file names so you
+Training takes about 15 minutes on a 4 GB GPU and evaluation 10 to 40 minutes per system, so
+exercises 3 to 5 take an evening. Change `--output_dir` and the prediction file names so you
 never overwrite the committed results.
 
 ## 1. Run the tests and break one on purpose (10 min)
@@ -29,13 +29,13 @@ Train with `--lora_r 4 --lora_alpha 8 --output_dir output/r4 --log_file eval/tra
 run `python scripts/evaluate.py generate --system finetuned --adapter output/r4` after changing the
 prediction file name (`pred_path` in `scripts/evaluate.py`).
 Expected: fewer trainable parameters (about 0.54M instead of 2.16M) and a final training loss that is
-the same or a bit higher. Whether the test score drops is the question: with 50 test ads the interval
+the same or a bit higher. Whether the test score drops is the question: with 51 test ads the interval
 is wide, so check whether the change is larger than the interval before you say it matters.
 
 ## 4. Remove the loss mask (1 evening)
 
 In `scripts/train.py` set `completion_only_loss=False` and train with a new `--output_dir`.
-Expected: the printed "loss covers" line changes from about 11% to 100% of tokens, and the logged loss
+Expected: the printed "loss covers" line changes from about 10% to 100% of tokens, and the logged loss
 looks very different (it now includes the ad text). Evaluate it. The interesting result is whether the
 extra supervision on the ad text helps, hurts or changes nothing on the JSON fields.
 
@@ -50,7 +50,7 @@ shots may not fit on 4 GB.
 ## 6. Make the bootstrap smaller and see the interval widen (20 min)
 
 In a Python shell run `jdx.scoring.bootstrap_ci` on the per-ad `title` scores of one system from
-`eval/predictions_*.jsonl` (score them with `jdx.scoring.score_example`), first on all 50 ads, then on
+`eval/predictions_*.jsonl` (score them with `jdx.scoring.score_example`), first on all 51 ads, then on
 the first 25.
 Expected: the mean is similar but the interval is clearly wider with 25 ads (roughly 1.4 times wider,
 since it shrinks with the square root of n). This is why the README does not call small differences
