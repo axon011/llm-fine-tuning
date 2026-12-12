@@ -139,7 +139,7 @@ def main():
 
     # Show what the loss covers: it must start at the assistant's "{" and end at <|im_end|>.
     ex = trainer.train_dataset[0]
-    masked = [i for i, m in zip(ex["input_ids"], ex["completion_mask"]) if m]
+    masked = [i for i, m in zip(ex["input_ids"], ex["completion_mask"], strict=True) if m]
     n_loss = sum(sum(m) for m in trainer.train_dataset["completion_mask"])
     n_all = sum(len(i) for i in trainer.train_dataset["input_ids"])
     print(f"   loss covers {n_loss:,} of {n_all:,} tokens ({100 * n_loss / n_all:.1f}%)")
