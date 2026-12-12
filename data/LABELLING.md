@@ -52,4 +52,14 @@ repo as "agreement with a careful model-written reference", not as agreement wit
 
 ## Corrections made after evaluation
 
-None yet for this data set.
+Two labels were changed after the first results were seen, because an independent review found they broke
+the rules above. Both ads are in the test set, so this is a disclosure, not a hidden edit.
+
+- `pinecone-115-solutions-engineer`: everything under "Preferred Background" moved from `required_skills`
+  into `nice_to_have`.
+- `databricks-012`: "PhD in databases or distributed systems" removed from `nice_to_have` (degrees are not
+  skills here).
+
+Scored against the predictions made before the fix, the changes moved the fine-tuned nine-field mean from
+0.7405 to 0.7422 (+0.002), the zero-shot mean by -0.0003 and the 3-shot mean by 0. No other label was
+changed after evaluation except two Harvey `work_model` labels, fixed earlier in the same way.

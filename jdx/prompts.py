@@ -16,7 +16,7 @@ Rules:
 - work_model is one of "remote", "hybrid", "on-site", "flexible" (a choice of modes) or "".
 - seniority is one of "entry-level", "mid-level", "senior" or "".
 - required_skills and nice_to_have are lists of short skill phrases; nice_to_have only holds items the advertisement marks as preferred, a bonus or a plus.
-- salary looks like "152,000-190,000 USD", or "".
+- salary looks like "118,400-162,300 USD", or "".
 - language is the human language(s) the job requires, e.g. "English" or "German + English"."""
 
 

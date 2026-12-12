@@ -77,8 +77,9 @@ Open `scripts/train.py::main`.
 `model.generate(..., do_sample=False)` always takes the single most likely next token. The same ad
 gives the same answer every time, so a score can be reproduced and two systems can be compared.
 Sampling (temperature above 0) would add randomness; the old `inference.py` sampled, which made the
-old numbers harder to trust. Cost of greedy: it can loop. `max_new_tokens=640` stops that, and
-`eval/results.json` reports how many ads hit the limit.
+old numbers harder to trust. Cost of greedy: it can loop. `max_new_tokens=1280` stops that (the same
+limit for every system), and `eval/results.json` reports how many ads hit the limit. Raising the limit
+from 640 to 1280 did not fix 3-shot: its outputs loop until whatever limit you set.
 
 ## 5. Scoring rules
 
@@ -100,18 +101,40 @@ Open `jdx/scoring.py`. The rules, and why:
   separately for all three levels.
 - Tests for every rule: `tests/test_scoring.py`, `tests/test_parsing.py`.
 
-## 6. The three baselines
+## 6. The four baselines
 
-`scripts/evaluate.py` runs three systems on the same 51 test ads with the same prompt and greedy
-decoding:
+`scripts/evaluate.py` runs four systems on the same 51 test ads. The three model systems share the prompt and
+greedy decoding:
 
-1. `base_zero`: the untouched model, zero examples. Shows what training adds.
-2. `base_few`: the untouched model with 3 worked examples from the training set in the prompt
+1. `header_rule`: no model. Copies line 1 as the title, line 2 as the company, line 3 as the location, says
+   the language is "English" and leaves everything else empty (`scripts/evaluate.py::header_rule`).
+2. `base_zero`: the untouched model, zero examples. Shows what training adds.
+3. `base_few`: the untouched model with 3 worked examples from the training set in the prompt
    (`jdx/prompts.py::pick_few_shot`). The fair question for a fine-tune is not "better than nothing" but
    "better than just showing the model examples", because prompting is free.
-3. `finetuned`: the model plus the adapter, zero examples.
+4. `finetuned`: the model plus the adapter, zero examples.
 
-## 7. What the bootstrap interval means
+## 7. Why a trivial baseline matters
+
+The first version of this repo compared the fine-tune only with the base model: 0.74 against 0.28, a gain of
+0.46. That looks like training did a lot. An independent review then wrote a rule with no model: copy the
+first three lines of the ad as title, company and location, say "English", leave the rest empty. It scores
+0.63. Against that, the fine-tune is +0.11 (paired interval +0.071 to +0.139), and it ties the rule on six of
+nine fields.
+
+What happened: the data came from job boards that put the title, company and location on top, and gold
+values are mostly empty or "English". Most of the score was available without reading the ad. The base model
+scored low mostly because it ignores the output format, not because the task is hard. So "better than the
+base model" says little. The question that matters is "better than the cheapest thing that works", and only
+a trivial baseline answers it.
+
+How to use this: before training, write the dumbest rule you can think of and score it with the same code. If
+your model does not clearly beat it, the model is not the story. Report the part of the score that only the
+model can earn too: here, the six fields not in the header (0.64 against 0.46). Note also that a second
+unfair comparison was hiding in the prompt: its example salary equalled the gold salary of three test ads,
+so the base model could score by copying it.
+
+## 8. What the bootstrap interval means
 
 51 test ads is a small sample. If we had drawn another 51 ads, the score would be a bit
 different. `jdx/scoring.py::bootstrap_ci` estimates how much: it draws 51 ads **with replacement**

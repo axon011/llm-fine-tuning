@@ -4,15 +4,14 @@
   "location": "San Francisco",
   "work_model": "",
   "seniority": "mid-level",
-  "required_skills": [
+  "required_skills": [],
+  "nice_to_have": [
     "pre-sales",
     "ETL",
     "analytics",
     "cloud technologies",
     "SQL",
-    "SQL analytics"
-  ],
-  "nice_to_have": [
+    "SQL analytics",
     "AWS",
     "Azure",
     "GCP",
