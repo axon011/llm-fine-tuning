@@ -148,7 +148,7 @@ How to read it:
 - It covers only "which ads happened to be in the test set". It does not cover wrong labels, a different
   training seed, other kinds of ads, or other model sizes.
 
-## 8. Serving it: the API, the retry and the fake model
+## 9. Serving it: the API, the retry and the fake model
 
 `api/main.py::create_app` builds the web app. `POST /extract` calls `api/service.py::extract`, which
 asks the model for text, checks it with `validate` (parse the JSON, then the pydantic model

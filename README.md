@@ -252,8 +252,9 @@ curl -s localhost:8000/extract -H "content-type: application/json" -d '{"text": 
   a CPU runner without torch.
 - `Dockerfile` is a CPU image with the adapter mounted at run time. I could not build it here because the
   Docker daemon was not running, so the image is untested. The same serving code was run on CPU outside
-  Docker instead: fp32 weights, no GPU, 16-thread Ryzen 7 4800H laptop CPU, 6 test ads one after another
-  (`eval/api_cpu_latency.json`). The first request took 54 s including model load, the next five took 17 to
+  Docker instead: fp32 weights, no GPU, 16 CPU threads, 6 test ads one after another
+  (`eval/api_cpu_latency.json`, measured with the adapter from before the prompt change; same size, so
+  latency should not differ, but it was not re-run). The first request took 54 s including model load, the next five took 17 to
   35 s each (mean 25 s), against 12.2 s per ad on the GPU in 4-bit. All 6 returned valid output on the first
   attempt. Six requests is a small sample, not a benchmark. On CPU the base weights are fp32, not the 4-bit
   weights the adapter was trained against; I did not measure what that does to accuracy.

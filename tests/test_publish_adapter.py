@@ -51,3 +51,11 @@ def test_real_run_without_token_stops_before_any_upload(tmp_path, monkeypatch, c
 def test_missing_adapter_files_is_an_error(tmp_path):
     with pytest.raises(SystemExit):
         pub.plan_upload(tmp_path)
+
+
+def test_card_leads_with_the_header_rule_number():
+    results = json.loads((ROOT / "eval/results.json").read_text(encoding="utf-8"))
+    log = json.loads((ROOT / "eval/train_log.json").read_text(encoding="utf-8"))
+    card = pub.build_model_card("someone/repo", results, log)
+    hr = results["systems"]["header_rule"]["strict"]["mean_of_fields"]["mean"]
+    assert card.index(f"scores {hr:.2f}") < card.index("## How to use")
