@@ -1,5 +1,5 @@
 {
-  "title": "AI/LLM Application Engineer",
+  "title": "AI / LLM Application Engineer",
   "company": "OMMAX",
   "location": "Munich, Germany",
   "work_model": "hybrid",
@@ -8,14 +8,17 @@
     "Python",
     "LangChain",
     "LangGraph",
+    "LlamaIndex",
     "RAG",
-    "React",
-    "FastAPI"
-  ],
-  "nice_to_have": [
+    "AWS",
+    "Azure",
+    "GCP",
     "Docker",
-    "Kubernetes"
+    "CI/CD",
+    "React",
+    "Next.js"
   ],
+  "nice_to_have": [],
   "salary": "",
   "language": "English"
 }

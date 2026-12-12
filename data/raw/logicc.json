@@ -2,14 +2,16 @@
   "title": "AI Engineer",
   "company": "Logicc",
   "location": "Hamburg, Germany",
-  "work_model": "remote/hybrid/onsite",
+  "work_model": "flexible",
   "seniority": "mid-level",
   "required_skills": [
     "Python",
+    "AI/ML ecosystem tools",
     "LLM integration",
     "RAG",
+    "tool use",
+    "evals",
     "agentic systems",
-    "model evaluation",
     "coding agents"
   ],
   "nice_to_have": [

@@ -7,15 +7,14 @@
   "required_skills": [
     "Python",
     "TypeScript",
+    "machine learning",
     "LLM applications",
     "transformer models",
-    "machine learning"
-  ],
-  "nice_to_have": [
     "RAG",
     "prompt engineering",
     "agentic workflows"
   ],
+  "nice_to_have": [],
   "salary": "107,360-152,900 USD",
   "language": "English"
 }

@@ -3,18 +3,20 @@
   "company": "Pinnipedia Technologies GmbH",
   "location": "Berlin / Ketzin, Germany",
   "work_model": "hybrid",
-  "seniority": "mid-level",
+  "seniority": "",
   "required_skills": [
     "Python",
+    "data engineering",
     "knowledge graphs",
-    "ontology design",
-    "SPARQL/Cypher",
+    "graph database",
     "RAG",
-    "evaluation metrics"
+    "pytest",
+    "version control"
   ],
   "nice_to_have": [
-    "ML/LLM observability",
-    "AWS/Azure",
+    "observability for ML/LLM systems",
+    "AWS",
+    "Azure",
     "Docker",
     "CI/CD"
   ],

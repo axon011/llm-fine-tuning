@@ -3,21 +3,20 @@
   "company": "Lovehoney Group",
   "location": "Berlin, Germany",
   "work_model": "hybrid",
-  "seniority": "junior",
+  "seniority": "entry-level",
   "required_skills": [
     "Python",
-    "LLMs",
-    "RAG",
+    "PyTorch",
+    "TensorFlow",
     "LangChain",
     "LlamaIndex",
     "SQL",
-    "Docker"
+    "Git",
+    "Docker",
+    "cloud platforms",
+    "Cursor"
   ],
-  "nice_to_have": [
-    "n8n",
-    "BigQuery",
-    "Snowflake"
-  ],
+  "nice_to_have": [],
   "salary": "",
   "language": "English"
 }

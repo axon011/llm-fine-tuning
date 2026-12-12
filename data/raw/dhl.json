@@ -1,19 +1,23 @@
 {
   "title": "Associate Data Scientist AI",
-  "company": "DHL",
+  "company": "DHL Data & AI",
   "location": "Bonn, Germany",
   "work_model": "hybrid",
   "seniority": "entry-level",
   "required_skills": [
     "Python",
+    "R",
     "SQL",
     "RAG",
     "agent orchestration",
-    "ML fundamentals"
+    "machine learning",
+    "statistical analysis"
   ],
   "nice_to_have": [
     "Java",
-    "AWS"
+    "version control",
+    "testing",
+    "code reviews"
   ],
   "salary": "",
   "language": "English"

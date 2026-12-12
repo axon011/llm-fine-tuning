@@ -1,23 +1,26 @@
 {
   "title": "AI Engineer for OSS AI Startup",
   "company": "Rhesis AI GmbH",
-  "location": "Berlin / Potsdam, Germany",
+  "location": "Berlin, Germany",
   "work_model": "hybrid",
-  "seniority": "mid-level",
+  "seniority": "",
   "required_skills": [
-    "Python",
     "LLMs",
-    "PyTorch",
+    "generative AI",
+    "Python",
     "JAX",
+    "PyTorch",
     "TensorFlow",
-    "HuggingFace",
+    "HuggingFace Transformers",
+    "Scikit-Learn",
     "MLOps",
     "NLP"
   ],
   "nice_to_have": [
     "deep learning fine-tuning",
-    "cloud-native (GCP/Azure/AWS)",
-    "system design"
+    "GCP",
+    "Azure",
+    "AWS"
   ],
   "salary": "",
   "language": "English"

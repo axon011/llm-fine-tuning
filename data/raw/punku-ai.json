@@ -1,15 +1,17 @@
 {
   "title": "AI SWE",
   "company": "PUNKU.AI",
-  "location": "Heilbronn, Germany",
-  "work_model": "on-site",
+  "location": "Cottbus, Germany",
+  "work_model": "",
   "seniority": "entry-level",
   "required_skills": [
+    "TypeScript",
     "Python",
-    "AI agents",
-    "LLMs"
+    "AWS"
   ],
-  "nice_to_have": [],
+  "nice_to_have": [
+    "LangChain"
+  ],
   "salary": "",
-  "language": "English"
+  "language": "German"
 }

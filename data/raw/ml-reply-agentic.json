@@ -7,17 +7,20 @@
   "required_skills": [
     "Python",
     "Java",
-    "agentic AI",
-    "multi-step workflows",
-    "cloud platforms",
-    "FastAPI",
-    "SQL/NoSQL"
+    "Rust",
+    "JavaScript",
+    "SQL",
+    "NoSQL",
+    "AWS",
+    "GCP",
+    "Azure",
+    "ML model deployment"
   ],
   "nice_to_have": [
     "LLM frameworks",
+    "agentic workflows",
     "Docker",
-    "Kubernetes",
-    "client-facing skills"
+    "Kubernetes"
   ],
   "salary": "",
   "language": "English"

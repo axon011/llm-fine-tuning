@@ -1,16 +1,22 @@
 {
   "title": "AI Engineer",
   "company": "Reflow",
-  "location": "Berlin / Remote",
+  "location": "Berlin, Germany",
   "work_model": "remote",
   "seniority": "entry-level",
   "required_skills": [
     "Python",
-    "agentic AI",
     "LLMs",
-    "software engineering"
+    "agentic architectures",
+    "prompt engineering",
+    "context optimization",
+    "AI pipeline design"
   ],
-  "nice_to_have": [],
+  "nice_to_have": [
+    "LangChain",
+    "OpenAI API",
+    "automation systems"
+  ],
   "salary": "",
   "language": "English"
 }

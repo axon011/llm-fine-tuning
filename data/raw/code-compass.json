@@ -1,16 +1,22 @@
 {
   "title": "AI Software Engineer",
   "company": "Code Compass",
-  "location": "Hamburg / Remote, Germany",
-  "work_model": "remote",
+  "location": "Hamburg, Germany",
+  "work_model": "flexible",
   "seniority": "mid-level",
   "required_skills": [
     "Python",
+    "TypeScript",
+    "Node.js",
     "PyTorch",
+    "TensorFlow",
+    "REST APIs",
     "LLMs",
-    "Docker"
+    "Transformers",
+    "NLP",
+    "machine learning"
   ],
   "nice_to_have": [],
   "salary": "55,000-85,000 EUR",
-  "language": "English"
+  "language": "German"
 }

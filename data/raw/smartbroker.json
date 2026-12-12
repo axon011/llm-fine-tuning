@@ -2,17 +2,20 @@
   "title": "AI Engineer",
   "company": "Smartbroker AG",
   "location": "Berlin, Germany",
-  "work_model": "hybrid",
-  "seniority": "mid-level",
+  "work_model": "",
+  "seniority": "",
   "required_skills": [
     "Python",
+    "SQL",
+    "machine learning",
+    "generative AI",
     "LLMs",
     "RAG",
-    "agentic systems"
+    "AI agents",
+    "GCP",
+    "AWS"
   ],
-  "nice_to_have": [
-    "fintech domain"
-  ],
+  "nice_to_have": [],
   "salary": "",
   "language": "English"
 }

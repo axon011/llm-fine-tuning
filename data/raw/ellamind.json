@@ -6,14 +6,14 @@
   "seniority": "entry-level",
   "required_skills": [
     "Python",
-    "LLM evaluation",
-    "RAG",
-    "prompt engineering"
+    "LLM APIs",
+    "API design",
+    "data modeling",
+    "async processing",
+    "AI evaluation",
+    "software engineering"
   ],
-  "nice_to_have": [
-    "TypeScript",
-    "React"
-  ],
+  "nice_to_have": [],
   "salary": "60,000-100,000 EUR",
   "language": "English"
 }

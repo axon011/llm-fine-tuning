@@ -2,19 +2,20 @@
   "title": "AI Engineer",
   "company": "Flank",
   "location": "Berlin, Germany",
-  "work_model": "on-site",
-  "seniority": "mid-level",
+  "work_model": "",
+  "seniority": "",
   "required_skills": [
     "Python",
-    "LLM agents",
+    "LangChain",
+    "LangGraph",
+    "agentic AI",
+    "multi-agent systems",
     "RAG",
-    "document processing",
+    "Docker",
+    "Kubernetes",
     "evaluation frameworks"
   ],
-  "nice_to_have": [
-    "legal domain",
-    "contract automation"
-  ],
+  "nice_to_have": [],
   "salary": "",
   "language": "English"
 }

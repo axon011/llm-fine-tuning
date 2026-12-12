@@ -2,20 +2,17 @@
   "title": "Junior AI Engineer",
   "company": "top.legal",
   "location": "Germany",
-  "work_model": "remote/hybrid",
-  "seniority": "junior",
+  "work_model": "flexible",
+  "seniority": "entry-level",
   "required_skills": [
+    "LangChain",
     "Python",
     "PyTorch",
-    "LangChain",
+    "JavaScript",
     "NLP",
-    "LLM fine-tuning",
-    "RAG",
-    "PEFT/QLoRA"
+    "machine learning"
   ],
-  "nice_to_have": [
-    "JavaScript"
-  ],
+  "nice_to_have": [],
   "salary": "",
   "language": "English"
 }

@@ -5,20 +5,19 @@
   "work_model": "hybrid",
   "seniority": "mid-level",
   "required_skills": [
+    "machine learning",
+    "deep learning",
+    "generative AI",
     "Python",
     "LangChain",
     "LangGraph",
     "AutoGen",
-    "RAG",
-    "multi-agent systems",
+    "Azure AI Foundry",
     "Transformer architectures",
-    "prompt engineering",
-    "Docker",
-    "CI/CD",
-    "Azure/AWS/GCP"
+    "prompt engineering"
   ],
   "nice_to_have": [
-    "Vision Language Models",
+    "vision language models",
     "small language models"
   ],
   "salary": "",

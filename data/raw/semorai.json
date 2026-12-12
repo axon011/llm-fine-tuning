@@ -1,21 +1,21 @@
 {
-  "title": "AI Engineer",
+  "title": "Software Engineer – AI Engineer",
   "company": "Semorai GmbH",
   "location": "Heilbronn / Munich, Germany",
   "work_model": "hybrid",
   "seniority": "entry-level",
   "required_skills": [
     "Python",
-    "LLMs",
-    "multi-agent architectures",
+    "Docker",
+    "software architecture",
+    "microservices",
+    "vector stores",
     "Neo4j",
     "Qdrant",
     "gRPC",
-    "Docker"
+    "REST APIs"
   ],
-  "nice_to_have": [
-    "microservices"
-  ],
+  "nice_to_have": [],
   "salary": "",
-  "language": ""
+  "language": "English"
 }

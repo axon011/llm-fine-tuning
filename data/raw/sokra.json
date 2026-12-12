@@ -1,5 +1,5 @@
 {
-  "title": "Founding Engineer (Full-Stack AI/ML)",
+  "title": "Founding Engineer (Full-Stack · AI/ML)",
   "company": "Sokra",
   "location": "Berlin, Germany",
   "work_model": "hybrid",
@@ -9,10 +9,10 @@
     "React",
     "Next.js",
     "Python",
-    "LLM agents",
-    "RAG pipelines"
+    "LLMs",
+    "RAG"
   ],
   "nice_to_have": [],
-  "salary": "0.5-2% equity",
+  "salary": "",
   "language": "English"
 }

@@ -1,20 +1,21 @@
 {
-  "title": "Research Engineer Applied AI",
+  "title": "Research Engineer, Applied AI",
   "company": "kapa.ai",
-  "location": "Remote EU",
+  "location": "Remote within Europe",
   "work_model": "remote",
-  "seniority": "mid-level",
+  "seniority": "entry-level",
   "required_skills": [
-    "Python",
-    "RAG",
-    "LLM evaluation",
-    "information retrieval",
-    "embeddings"
-  ],
-  "nice_to_have": [
+    "deep learning",
+    "NLP",
+    "LLM training",
     "fine-tuning",
-    "TypeScript"
+    "deployment",
+    "vector databases",
+    "search indices",
+    "LLM evaluation",
+    "information retrieval"
   ],
+  "nice_to_have": [],
   "salary": "100,000-170,000 USD",
   "language": "English"
 }

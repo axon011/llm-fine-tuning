@@ -1,20 +1,23 @@
 {
   "title": "Founding AI Engineer",
   "company": "Omnora",
-  "location": "Frankfurt, Germany",
-  "work_model": "hybrid",
-  "seniority": "mid-level",
+  "location": "Cottbus, Germany",
+  "work_model": "",
+  "seniority": "",
   "required_skills": [
-    "Python",
+    "Next.js",
+    "LiveKit",
     "LangGraph",
     "LangChain",
-    "knowledge graphs",
-    "RAG"
+    "Azure",
+    "OpenAI",
+    "TypeScript",
+    "Python"
   ],
   "nice_to_have": [
-    "Neo4j",
-    "LiveKit"
+    "knowledge graphs",
+    "knowledge management"
   ],
   "salary": "",
-  "language": "English"
+  "language": "German"
 }

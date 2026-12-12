@@ -1,20 +1,25 @@
 {
-  "title": "AI Engineer II Agentic AI Platform",
-  "company": "Paiqo",
-  "location": "Paderborn / Remote DE",
-  "work_model": "remote",
+  "title": "AI Engineer II - Agentic AI Platform",
+  "company": "paiqo GmbH",
+  "location": "Paderborn and Frankfurt am Main, Germany",
+  "work_model": "flexible",
   "seniority": "mid-level",
   "required_skills": [
     "Python",
-    "Azure",
-    "agentic AI",
+    "Azure OpenAI Service",
+    "Azure AI Search",
     "RAG",
-    "Docker"
+    "LangChain",
+    "LangGraph",
+    "CrewAI",
+    "vector databases",
+    "prompt engineering",
+    "REST",
+    "OAuth2",
+    "RBAC",
+    "DevOps/MLOps"
   ],
-  "nice_to_have": [
-    "Kubernetes",
-    "CI/CD"
-  ],
+  "nice_to_have": [],
   "salary": "",
-  "language": "German (B2) + English"
+  "language": "German + English"
 }

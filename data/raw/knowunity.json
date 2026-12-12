@@ -2,18 +2,16 @@
   "title": "AI Engineer",
   "company": "Knowunity",
   "location": "Berlin, Germany",
-  "work_model": "hybrid",
-  "seniority": "mid-level",
+  "work_model": "on-site",
+  "seniority": "entry-level",
   "required_skills": [
-    "Python",
     "LLMs",
-    "fine-tuning",
-    "RAG",
-    "evaluation"
+    "prompt engineering",
+    "Go",
+    "TypeScript",
+    "Python"
   ],
-  "nice_to_have": [
-    "EdTech domain"
-  ],
+  "nice_to_have": [],
   "salary": "",
   "language": "English"
 }

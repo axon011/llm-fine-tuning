@@ -1,7 +1,7 @@
 {
   "title": "Applied AI Engineer, Fullstack Software Engineer",
   "company": "Mistral AI",
-  "location": "Paris / Marseille / London / Amsterdam",
+  "location": "Paris / Marseille / London / Luxembourg / Lausanne / Amsterdam",
   "work_model": "hybrid",
   "seniority": "mid-level",
   "required_skills": [
@@ -9,13 +9,15 @@
     "TypeScript",
     "React",
     "Next.js",
+    "Vue.js",
     "Node.js",
-    "full-stack development"
+    "design patterns",
+    "data structures",
+    "algorithms"
   ],
   "nice_to_have": [
-    "LLM/GenAI",
-    "open-source contributions",
-    "customer engineering"
+    "LLM/GenAI models",
+    "open-source contributions"
   ],
   "salary": "",
   "language": "English"

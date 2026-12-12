@@ -1,21 +1,24 @@
 {
   "title": "AI Engineer",
   "company": "TPE Consulting",
-  "location": "Germany (Berlin/Munich/Frankfurt/Hamburg/Remote)",
-  "work_model": "remote/hybrid",
+  "location": "Germany",
+  "work_model": "flexible",
   "seniority": "entry-level",
   "required_skills": [
     "Python",
     "TensorFlow",
     "PyTorch",
+    "AWS",
+    "GCP",
+    "Azure"
+  ],
+  "nice_to_have": [
     "LLMs",
-    "GenAI",
-    "AWS/GCP/Azure",
+    "generative AI",
     "MLOps",
     "Docker",
     "Kubernetes"
   ],
-  "nice_to_have": [],
   "salary": "90,000-150,000 EUR",
   "language": "English"
 }

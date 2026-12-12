@@ -2,15 +2,18 @@
   "title": "ML Engineer - Small Language Models",
   "company": "fastino.ai",
   "location": "Palo Alto, California",
-  "work_model": "hybrid/remote",
+  "work_model": "flexible",
   "seniority": "mid-level",
   "required_skills": [
     "Python",
+    "ML frameworks",
     "LLMs",
-    "AI/ML engineering",
+    "small language models",
+    "prompt engineering",
     "vector databases",
     "Kubernetes",
-    "prompt engineering"
+    "API design",
+    "cloud infrastructure"
   ],
   "nice_to_have": [],
   "salary": "",

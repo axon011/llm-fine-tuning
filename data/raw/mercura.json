@@ -3,14 +3,15 @@
   "company": "Mercura",
   "location": "Munich, Germany",
   "work_model": "on-site",
-  "seniority": "mid-level",
+  "seniority": "",
   "required_skills": [
     "Python",
-    "LLM-powered agentic systems",
-    "RAG",
-    "hybrid search",
-    "evaluation systems",
-    "data pipelines"
+    "LLM-powered systems",
+    "model serving",
+    "agent workflow orchestration",
+    "data pipelines",
+    "evaluation and feedback loops",
+    "monitoring"
   ],
   "nice_to_have": [
     "React",

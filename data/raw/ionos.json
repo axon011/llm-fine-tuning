@@ -1,22 +1,26 @@
 {
-  "title": "AI Developer with Python",
+  "title": "AI Developer with Python for Customer Care AI Platform team (hybrid)",
   "company": "IONOS",
-  "location": "Karlsruhe / Berlin, Germany",
+  "location": "Karlsruhe, Germany",
   "work_model": "hybrid",
   "seniority": "entry-level",
   "required_skills": [
     "Python",
     "FastAPI",
+    "asyncio",
     "LangChain",
+    "LlamaIndex",
     "LangGraph",
-    "RAG",
     "vector databases",
-    "Docker"
+    "RESTful API design",
+    "OAuth2",
+    "evaluation frameworks"
   ],
   "nice_to_have": [
-    "Speech-to-Speech",
-    "OAuth2",
-    "Java"
+    "streaming architecture",
+    "semantic search",
+    "embedding strategies",
+    "re-ranking"
   ],
   "salary": "",
   "language": "English"

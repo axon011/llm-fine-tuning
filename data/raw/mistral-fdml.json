@@ -1,21 +1,22 @@
 {
-  "title": "Forward Deployed Machine Learning Engineer",
+  "title": "Applied AI, Forward Deployed Machine Learning Engineer",
   "company": "Mistral AI",
-  "location": "Paris / London / Munich / Amsterdam",
+  "location": "Paris / London / Luxembourg / Marseille / Amsterdam / Munich / Lausanne",
   "work_model": "on-site",
   "seniority": "mid-level",
   "required_skills": [
     "Python",
-    "AI/ML products",
+    "machine learning",
+    "LLMs",
     "fine-tuning LLMs",
     "RAG",
-    "agentic systems",
+    "agentic use cases",
     "APIs"
   ],
   "nice_to_have": [
     "open-source contributions",
-    "customer engineering",
-    "PyTorch"
+    "PyTorch",
+    "deep learning"
   ],
   "salary": "",
   "language": "English"

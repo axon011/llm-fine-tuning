@@ -1,19 +1,27 @@
 {
   "title": "AI Engineer",
   "company": "NETCONOMY",
-  "location": "Berlin / Dortmund, Germany",
+  "location": "Berlin, Germany",
   "work_model": "hybrid",
   "seniority": "mid-level",
   "required_skills": [
-    "Python",
-    "LLMs",
-    "RAG",
-    "Azure",
-    "Docker"
+    "generative AI",
+    "agentic applications",
+    "LangGraph",
+    "Google ADK",
+    "Agno",
+    "cloud AI platforms",
+    "vector databases"
   ],
   "nice_to_have": [
-    "AWS",
-    "GCP"
+    "Vertex AI",
+    "Gemini",
+    "RAGAs",
+    "LangSmith",
+    "Docker",
+    "Kubernetes",
+    "CI/CD for MLOps",
+    "A/B testing"
   ],
   "salary": "50,000-90,000 EUR",
   "language": "English"

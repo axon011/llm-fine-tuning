@@ -2,18 +2,19 @@
   "title": "AI Engineer (Core Engine)",
   "company": "JetBrains",
   "location": "Berlin / Munich, Germany",
-  "work_model": "distributed",
-  "seniority": "senior",
+  "work_model": "",
+  "seniority": "mid-level",
   "required_skills": [
-    "Python",
-    "Kotlin",
     "NLP",
     "information retrieval",
     "LLM prompt engineering",
+    "tool engineering",
     "AI agents",
-    "semantic search"
+    "Python",
+    "Kotlin"
   ],
   "nice_to_have": [
+    "Kotlin",
     "Java",
     "code intelligence",
     "AST",
